@@ -86,11 +86,16 @@ class CodexModel:
                     return final_message
             elif method == 'model/rerouted':
                 raise CodexError('Codex rerouted the requested model')
+            elif method == 'item/agentMessage/delta':
+                log('codex_message_delta', item_id=params['itemId'], delta=params['delta'])
             elif method == 'item/reasoning/summaryTextDelta':
                 log('codex_summary_delta', item_id=params['itemId'],
                     summary_index=params['summaryIndex'], delta=params['delta'])
             elif method in ('item/started', 'item/completed'):
                 item = params['item']
+                if item['type'] == 'commandExecution':
+                    log('unexpected_codex_command', notification=method, item_id=item['id'])
+                    raise CodexError('Unexpected native shell command outside the benchmark sandbox')
                 if item['type'] == 'reasoning':
                     item = {key: value for key, value in item.items() if key != 'content'}
                 if item['type'] in ('agentMessage', 'reasoning', 'webSearch'):
@@ -101,6 +106,7 @@ class CodexModel:
                 log('codex_usage', usage=params.get('tokenUsage'))
             elif method == 'turn/completed':
                 turn = params['turn']
+                log('codex_turn', status=turn['status'])
                 if turn['status'] != 'completed':
                     error = turn.get('error') or {}
                     raise CodexError(error.get('message', f'Codex turn {turn["status"]}'))
