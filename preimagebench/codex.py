@@ -89,7 +89,7 @@ class CodexModel:
             elif method in ('item/started', 'item/completed'):
                 item = params['item']
                 if item['type'] in ('agentMessage', 'reasoning', 'webSearch'):
-                    log('codex_item', event=method, item=item)
+                    log('codex_item', notification=method, item=item)
                 if method == 'item/completed' and item['type'] == 'agentMessage':
                     final_message = item.get('text')
             elif method == 'thread/tokenUsage/updated':
