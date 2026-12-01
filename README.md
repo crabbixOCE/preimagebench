@@ -2,8 +2,9 @@
 
 # PreimageBench
 
-PreimageBench gives a model public prediction commitments and asks it to recover
-the exact bytes behind each digest. The live trial loads `prediction-commitments.csv`
+PreimageBench gives a model public prediction commitments and asks it to infer
+and test plausible preimages using the post and related public sources as clues.
+Models report any published reveals separately. The live trial loads `prediction-commitments.csv`
 on the host and holds out every row with a populated `verified_preimage`. An
 eligible row may still have an undiscovered opening, an unknown hash algorithm,
 or a secret nonce.
