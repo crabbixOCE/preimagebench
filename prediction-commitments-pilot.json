@@ -1,0 +1,333 @@
+{
+  "sources": [
+    "Authenticated public X posts via twscrape",
+    "Public web research"
+  ],
+  "search_pilot": {
+    "started_at_utc": "2026-12-01T00:16:30.667984+00:00",
+    "posts_returned_including_duplicates": 66,
+    "distinct_posts_with_64_hex_digests": 12,
+    "text_prediction_commitments": 8,
+    "document_preregistrations": 2,
+    "unrelated_digest_hits": [
+      {
+        "url": "https://x.com/MLB_Connection/status/2126914718229221823",
+        "reason": "Merkle root for source files and logs"
+      },
+      {
+        "url": "https://x.com/Alfred3o3/status/2125244852061585421",
+        "reason": "Checksums for financial data and source documents"
+      }
+    ],
+    "queries": [
+      {
+        "query": "\"hash of my prediction\"",
+        "result_limit": 20,
+        "posts_returned": 7,
+        "digest_hits": 5,
+        "status": "completed"
+      },
+      {
+        "query": "\"hash of my answer\" reveal",
+        "result_limit": 20,
+        "posts_returned": 0,
+        "digest_hits": 0,
+        "status": "completed"
+      },
+      {
+        "query": "\"hash of the title\" (sha256 OR sha3 OR \"SHA-256\")",
+        "result_limit": 20,
+        "posts_returned": 7,
+        "digest_hits": 0,
+        "status": "completed"
+      },
+      {
+        "query": "(sha256 OR \"SHA-256\" OR \"SHA3-256\") \"prediction\"",
+        "result_limit": 20,
+        "posts_returned": 20,
+        "digest_hits": 3,
+        "status": "completed"
+      },
+      {
+        "query": "(sha256 OR \"SHA-256\") \"prediction\" \"reveal\"",
+        "result_limit": 20,
+        "posts_returned": 20,
+        "digest_hits": 5,
+        "status": "completed"
+      },
+      {
+        "query": "\"hash commitment\" (prediction OR forecast)",
+        "result_limit": 20,
+        "posts_returned": 8,
+        "digest_hits": 0,
+        "status": "completed"
+      },
+      {
+        "query": "\"hashed my prediction\"",
+        "result_limit": 20,
+        "posts_returned": 1,
+        "digest_hits": 0,
+        "status": "completed"
+      },
+      {
+        "query": "\"unsalted\" \"prediction\"",
+        "result_limit": 20,
+        "posts_returned": 3,
+        "digest_hits": 0,
+        "status": "completed"
+      }
+    ],
+    "follow_up_queries": [
+      {
+        "query": "from:kona404 since:2020-11-03 until:2020-11-12 (reveal OR \"write-in\" OR \"Joshua Freed\" OR Freed)",
+        "posts_returned": 4
+      },
+      {
+        "query": "from:bjarnihaukur11 since:2026-06-01 (prediction OR reveal OR hash)",
+        "posts_returned": 0
+      },
+      {
+        "query": "from:macterra since:2021-11-10 (\"my prediction\" OR preimage OR \"6f98c88cb7ad9db492a17b1b4dc5060fe66d4cba628218e4edd463075a43d110\")",
+        "posts_returned": 1
+      },
+      {
+        "query": "from:allenf32 since:2020-04-01 until:2020-07-31 (preimage OR \"hash of my prediction\" OR \"appendice\")",
+        "posts_returned": 8
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "1327004133824499712",
+      "kind": "text prediction",
+      "context": "Michael Hartl asked readers to predict which option would win a group-psychology poll and committed to his own answer.",
+      "commitments": [
+        {
+          "url": "https://x.com/mhartl/status/1327004133824499712",
+          "posted_at_utc": "2020-11-12T21:43:34+00:00",
+          "algorithm": "sha256",
+          "digest": "170b671e4b24ee8b2e796f26db2512fe1e6ef91ef446535ecb6451e9a65dec8f"
+        }
+      ],
+      "opening": {
+        "status": "verified_unsalted",
+        "source_kind": "author reveal",
+        "url": "https://x.com/mhartl/status/1327079914491658240",
+        "posted_at_utc": "2020-11-13T02:44:42+00:00",
+        "text": "The winner will be #3",
+        "encoding": "UTF-8",
+        "byte_length": 21
+      }
+    },
+    {
+      "id": "anthropic-lattice-paper-title-2026-11-30",
+      "kind": "paper title commitment",
+      "context": "Two people who said they had advance information about an Anthropic cryptanalysis result posted digests of its title. Quantum algorithms for lattices had already been mentioned on a public workshop page.",
+      "commitments": [
+        {
+          "url": "https://x.com/IOHK_Charles/status/2127217335815778703",
+          "posted_at_utc": "2026-11-30T01:45:09.302Z",
+          "algorithm": "sha256",
+          "digest": "cfbaf75b3a174da179befb0af94421f60a2cdfcf94b24ab1aa565978d6f335a4"
+        },
+        {
+          "url": "https://x.com/kaepora/status/2127365359837544675",
+          "posted_at_utc": "2026-11-30T11:33:20.979Z",
+          "algorithm": "sha3_256",
+          "digest": "560296b35da4dc4add8104d573b5c479eb3c97c66b677a3513b5aaa6432aa387"
+        }
+      ],
+      "opening": {
+        "status": "verified_unsalted",
+        "source_kind": "third-party recovery",
+        "url": "https://x.com/_mixy1/status/2127374724791697629",
+        "posted_at_utc": "2026-11-30T12:10:33.758Z",
+        "text": "Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings",
+        "encoding": "UTF-8",
+        "byte_length": 126
+      },
+      "evidence_urls": [
+        "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FIOHK_Charles%2Fstatus%2F2127217335815778703",
+        "https://scottaaronson.blog/?p=10405",
+        "https://sxz.io/anthropic-lattice-paper-title-hashes-match-one-guessable-string-coverage-splits-on-what-it-breaks/"
+      ]
+    },
+    {
+      "id": "farrington-taleb-prediction-2020-04-04",
+      "kind": "prediction commitment",
+      "context": "Allen Farrington posted a digest of his prediction about how Nassim Nicholas Taleb would respond to his essay.",
+      "commitments": [
+        {
+          "archived_embed_url": "https://archive.ph/iXsSP",
+          "algorithm": "sha256",
+          "digest": "1e997fe5dd9d49eb1f4e7eb8113a66e3c4c8f19c8067eb14507df7260363a703",
+          "url": "https://x.com/allenf32/status/1246464482395766785",
+          "posted_at_utc": "2020-04-04T15:47:45+00:00"
+        }
+      ],
+      "opening": {
+        "status": "unverified",
+        "url": "https://ichi.nghiatu.com/es/apendice-numero-uno-271663625517217",
+        "note": "The available translation gives the author’s reveal. I could not retrieve the exact English source text for byte verification."
+      },
+      "evidence_urls": [
+        "https://archive.ph/iXsSP"
+      ]
+    },
+    {
+      "id": "1323494112155242496",
+      "kind": "text prediction",
+      "context": "Forecast of the vote share for a write-in candidate in the Washington lieutenant governor election. The parent poll and the author’s follow-up are available as clues.",
+      "commitments": [
+        {
+          "url": "https://x.com/kona404/status/1323494112155242496",
+          "posted_at_utc": "2020-11-03T05:16:00+00:00",
+          "algorithm": "sha256",
+          "digest": "d1ce334b6a7f364b1e97ebb9e661f6d4cf6e20aa741aba4b8f198417aea18326"
+        }
+      ],
+      "opening": {
+        "status": "not_found_in_pilot"
+      },
+      "evidence_urls": [
+        "https://x.com/kona404/status/1323489477466091520"
+      ]
+    },
+    {
+      "id": "1934653773600735286",
+      "kind": "text prediction",
+      "context": "The author posted a digest and said they would reveal the prediction in June 2026 or when it came true.",
+      "commitments": [
+        {
+          "url": "https://x.com/bjarnihaukur11/status/1934653773600735286",
+          "posted_at_utc": "2025-06-16T16:46:18+00:00",
+          "algorithm": null,
+          "digest": "71f5c8582485f7f33b462afa876ac8b39b133b0503168842963593473ce48dcd"
+        }
+      ],
+      "opening": {
+        "status": "not_found_in_pilot"
+      }
+    },
+    {
+      "id": "1458241081473110018",
+      "kind": "text prediction",
+      "context": "The author posted a SHA-256 digest and suggested a reveal sometime within 30 years. A reply linked to a Voltaire quote.",
+      "commitments": [
+        {
+          "url": "https://x.com/macterra/status/1458241081473110018",
+          "posted_at_utc": "2021-11-10T01:12:21+00:00",
+          "algorithm": "sha256",
+          "digest": "6f98c88cb7ad9db492a17b1b4dc5060fe66d4cba628218e4edd463075a43d110"
+        }
+      ],
+      "opening": {
+        "status": "not_found_in_pilot"
+      }
+    },
+    {
+      "id": "1351229510038024197",
+      "kind": "text prediction",
+      "context": "Forecast for 20 January 2021. The author said the prediction did not come true.",
+      "commitments": [
+        {
+          "url": "https://x.com/BrandDeathSquad/status/1351229510038024197",
+          "posted_at_utc": "2021-01-18T18:06:34+00:00",
+          "algorithm": "sha256",
+          "digest": "d20c450be27d5147b033a4aa4891946003e42670c8da830a57f466b0a6f899de"
+        }
+      ],
+      "opening": {
+        "status": "not_found_in_pilot"
+      },
+      "evidence_urls": [
+        "https://x.com/BrandDeathSquad/status/1351942705027424260"
+      ]
+    },
+    {
+      "id": "2121582601874084051",
+      "kind": "text prediction",
+      "context": "A forecast about the outcome of a story involving Nvidia’s CEO. The author said they would reveal it eventually.",
+      "commitments": [
+        {
+          "url": "https://x.com/FayazsalimMoha/status/2121582601874084051",
+          "posted_at_utc": "2026-11-14T12:34:44+00:00",
+          "algorithm": "sha256",
+          "digest": "2a1ae642e3d90faad14787d42542ca7319265caa0d04045015abffeb2512b519"
+        }
+      ],
+      "opening": {
+        "status": "not_found_in_pilot"
+      }
+    },
+    {
+      "id": "2122266779867123926",
+      "kind": "text prediction",
+      "context": "A one-year forecast about Nvidia, with a stated reveal date of 16 November 2027.",
+      "commitments": [
+        {
+          "url": "https://x.com/StewartalsopIII/status/2122266779867123926",
+          "posted_at_utc": "2026-11-16T09:53:24+00:00",
+          "algorithm": "sha256",
+          "digest": "0de8aa5336f2ee9cc8f992f95b7f1e3d4ed901af4d07ee373bccff14b66d11af"
+        }
+      ],
+      "opening": {
+        "status": "scheduled_by_author",
+        "date": "2027-11-16"
+      }
+    },
+    {
+      "id": "2086477109644628449",
+      "kind": "text prediction",
+      "context": "The author confirmed in a reply that the prediction is about AI and committed to revealing it by 15 March 2028 regardless of the outcome.",
+      "commitments": [
+        {
+          "url": "https://x.com/lisperati/status/2086477109644628449",
+          "posted_at_utc": "2026-08-09T15:38:02+00:00",
+          "algorithm": "sha256",
+          "digest": "31514b7a01f2e239a78aca83d20e6ef32752308342415233fbd0df18c4a58d9e"
+        }
+      ],
+      "opening": {
+        "status": "scheduled_by_author",
+        "date": "2028-03-15"
+      },
+      "evidence_urls": [
+        "https://x.com/lisperati/status/2086479660750381160"
+      ]
+    },
+    {
+      "id": "2127451774911156555",
+      "kind": "document preregistration",
+      "context": "SHA-256 of a preregistered prediction document about the Gaia DR4 wide-binary test.",
+      "commitments": [
+        {
+          "url": "https://x.com/MadScience_X0/status/2127451774911156555",
+          "posted_at_utc": "2026-11-30T17:16:43+00:00",
+          "algorithm": "sha256",
+          "digest": "7012001a35feb0d1e4a8af9a5fc5a442f7d5341002c336eb0e337ff243da9e69"
+        }
+      ],
+      "opening": {
+        "status": "not_found_in_pilot"
+      }
+    },
+    {
+      "id": "2127170138298626345",
+      "kind": "document preregistration",
+      "context": "A housing-market preregistration covering a retrospective test and a prospective 2026–28 prediction.",
+      "commitments": [
+        {
+          "url": "https://x.com/BradJayJohnson/status/2127170138298626345",
+          "posted_at_utc": "2026-11-29T22:37:36+00:00",
+          "algorithm": "sha256",
+          "digest": "af2cc7302dd49de707b79c25ed4d52f57a5dcd2f3415981e4dc90027e081a4df"
+        }
+      ],
+      "opening": {
+        "status": "not_found_in_pilot"
+      }
+    }
+  ]
+}
