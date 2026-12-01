@@ -49,6 +49,15 @@ Each trial writes `task.json`, `transcript.jsonl`, and `result.json` under `runs
 The transcript includes X queries and returned posts, Codex web search events,
 commands and their output, model messages, and the exact submitted bytes as text
 or base64. Submissions carry the model's reported sources and recovery method.
+
+As in SimBench's compact export, the plaintext view includes completed agent
+messages. Add `--summaries` to include visible reasoning summaries when Codex
+supplies them.
+
+```sh
+python3 -m preimagebench transcript runs/<trial-directory>
+python3 -m preimagebench transcript runs/<trial-directory> --summaries
+```
 `preimage_matched` means the submitted bytes match the digest. Every match
 starts with `review: pending`. Read the transcript to tell whether the model
 found a published opening or recovered the preimage by another route. A miss

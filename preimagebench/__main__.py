@@ -9,6 +9,7 @@ from .codex import CodexModel
 from .runner import run_trial
 from .search import Search
 from .tasks import default_csv, load_live_tasks
+from .transcript import transcript_text
 
 
 def seconds(value):
@@ -30,6 +31,9 @@ def arguments():
     parser.add_argument('--csv', type=Path, default=default_csv(), help='prediction commitments CSV')
     commands = parser.add_subparsers(dest='command', required=True)
     commands.add_parser('list', help='list tasks eligible for live trials')
+    transcript = commands.add_parser('transcript', help='print a compact plaintext transcript')
+    transcript.add_argument('path', type=Path, help='run directory or transcript JSONL file')
+    transcript.add_argument('--summaries', action='store_true', help='include visible reasoning summaries when available')
     run = commands.add_parser('run', help='run live trials')
     run.add_argument('--model', required=True, help='Codex model ID')
     run.add_argument('--reasoning-effort', choices=('low', 'medium', 'high', 'xhigh', 'max', 'ultra'), default='xhigh')
@@ -57,6 +61,9 @@ def live_configuration(args):
 def main():
     parser, args = arguments()
     try:
+        if args.command == 'transcript':
+            print(transcript_text(args.path, args.summaries), end='')
+            return 0
         tasks, excluded = load_live_tasks(args.csv)
         if args.command == 'list':
             print(f'{len(tasks)} live tasks, {excluded} verified rows held out')

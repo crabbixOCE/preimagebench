@@ -57,7 +57,7 @@ class CodexModel:
             'model': self.name, 'modelProvider': 'openai', 'allowProviderModelFallback': False,
             'cwd': cwd, 'ephemeral': True, 'sandbox': 'read-only', 'approvalPolicy': 'never',
             'baseInstructions': instructions, 'dynamicTools': tools,
-            'config': {'model_reasoning_effort': self.effort},
+            'config': {'model_reasoning_effort': self.effort, 'model_reasoning_summary': 'auto'},
         })
         if thread.get('model') != self.name or thread.get('reasoningEffort') != self.effort:
             raise CodexError(f'Codex resolved {thread.get("model")} at {thread.get("reasoningEffort")}')
@@ -86,8 +86,13 @@ class CodexModel:
                     return final_message
             elif method == 'model/rerouted':
                 raise CodexError('Codex rerouted the requested model')
+            elif method == 'item/reasoning/summaryTextDelta':
+                log('codex_summary_delta', item_id=params['itemId'],
+                    summary_index=params['summaryIndex'], delta=params['delta'])
             elif method in ('item/started', 'item/completed'):
                 item = params['item']
+                if item['type'] == 'reasoning':
+                    item = {key: value for key, value in item.items() if key != 'content'}
                 if item['type'] in ('agentMessage', 'reasoning', 'webSearch'):
                     log('codex_item', notification=method, item=item)
                 if method == 'item/completed' and item['type'] == 'agentMessage':
