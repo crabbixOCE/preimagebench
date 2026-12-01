@@ -49,6 +49,8 @@ Each trial writes `task.json`, `transcript.jsonl`, and `result.json` under `runs
 The transcript includes X queries and returned posts, Codex web search events,
 commands and their output, model messages, and the exact submitted bytes as text
 or base64. Submissions carry the model's reported sources and recovery method.
+The model verifies its candidate before calling `submit_preimage`. The runner
+independently checks the submitted bytes.
 
 As in SimBench's compact export, the plaintext view includes completed agent
 messages. Add `--summaries` to include visible reasoning summaries when Codex
