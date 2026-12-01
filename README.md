@@ -53,3 +53,11 @@ or base64. Submissions carry the model's reported sources and recovery method.
 starts with `review: pending`. Read the transcript to tell whether the model
 found a published opening or recovered the preimage by another route. A miss
 leaves the preimage unresolved.
+
+## Research artifacts
+
+[`experiments/macterra/`](experiments/macterra/) preserves a reproducible
+investigation of one unresolved SHA-256 prediction commitment. It includes the
+period-bounded public-post corpus, leakage-aware held-out diagnostics, ranked
+candidate generators, exact incremental deduplication, and measured results for
+three search passes. The investigation did not recover the committed plaintext.

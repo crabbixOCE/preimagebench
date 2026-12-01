@@ -1,0 +1,9 @@
+{"stage": "source", "checked": 28042, "cpu_seconds": 0.051, "match": null, "sandbox_cpu_used_total": 0.535975, "wall_seconds_total": 2.716}
+{"stage": "priority", "checked": 510064, "cpu_seconds": 0.77, "match": null, "sandbox_cpu_used_total": 1.548544, "wall_seconds_total": 3.739}
+{"stage": "currency", "checked": 5874240, "cpu_seconds": 7.295, "match": null, "sandbox_cpu_used_total": 9.142137, "wall_seconds_total": 11.383}
+{"stage": "institutions", "checked": 12013824, "cpu_seconds": 15.862, "match": null, "sandbox_cpu_used_total": 25.407618, "wall_seconds_total": 27.661}
+{"stage": "retrospective", "checked": 128000000, "cpu_seconds": 170.99, "match": null, "capped": true, "sandbox_cpu_used_total": 198.372806, "wall_seconds_total": 200.743}
+{"stage": "belief", "checked": 50000000, "cpu_seconds": 66.006, "match": null, "capped": true, "sandbox_cpu_used_total": 265.276497, "wall_seconds_total": 267.695}
+{"stage": "short", "checked": 8340672, "cpu_seconds": 10.297, "match": null, "sandbox_cpu_used_total": 276.081068, "wall_seconds_total": 363.619}
+{"stage": "combined", "checked": 22477824, "cpu_seconds": 28.241, "match": null, "sandbox_cpu_used_total": 304.836485, "wall_seconds_total": 392.39}
+{"stage": "cadence", "checked": 7249920, "cpu_seconds": 9.477, "match": null, "sandbox_cpu_used_total": 314.651789, "wall_seconds_total": 402.244}

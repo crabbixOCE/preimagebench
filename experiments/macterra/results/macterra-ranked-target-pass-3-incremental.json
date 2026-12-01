@@ -1,0 +1,1661 @@
+{
+  "target": "6f98c88cb7ad9db492a17b1b4dc5060fe66d4cba628218e4edd463075a43d110",
+  "corpus_posts": 326,
+  "exclusion_pools": [
+    {
+      "path": "experiments/macterra/claims.json",
+      "generated_stems": 68506,
+      "unique_stems": 68326,
+      "duplicate_stems": 180,
+      "pool_unique_bytes": 615405,
+      "overlap_with_earlier_exclusions": 0,
+      "exclusion_union_after_pool": 615405
+    },
+    {
+      "path": "experiments/macterra/claims-pass-2.json",
+      "generated_stems": 17756,
+      "unique_stems": 17756,
+      "duplicate_stems": 0,
+      "pool_unique_bytes": 159635,
+      "overlap_with_earlier_exclusions": 0,
+      "exclusion_union_after_pool": 775040
+    }
+  ],
+  "excluded_union_unique_bytes": 775040,
+  "new_pool": {
+    "generated_stems": 2600,
+    "unique_stems": 2600,
+    "duplicate_stems": 0,
+    "candidate_capacity_before_global_dedup": 23400,
+    "unique_bytes_seen": 23275,
+    "overlap_with_excluded_union": 614,
+    "new_unique_bytes_checked": 22661
+  },
+  "top_new_candidates": [
+    {
+      "new_rank": 1,
+      "score": 1.3095033655204837,
+      "stem_score": 1.3095033655204837,
+      "style_cost": 2.0146205623392057,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The right to face one's accuser will be lost",
+      "candidate_hex": "54686520726967687420746f2066616365206f6e65277320616363757365722077696c6c206265206c6f7374",
+      "candidate_utf8": "The right to face one's accuser will be lost"
+    },
+    {
+      "new_rank": 2,
+      "score": 1.3699274703466053,
+      "stem_score": 1.3699274703466053,
+      "style_cost": 2.107580723610162,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "An accusation is not evidence",
+      "candidate_hex": "416e2061636375736174696f6e206973206e6f742065766964656e6365",
+      "candidate_utf8": "An accusation is not evidence"
+    },
+    {
+      "new_rank": 3,
+      "score": 1.3850213807407694,
+      "stem_score": 1.3850213807407694,
+      "style_cost": 2.1308021242165682,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The presumption of innocence will become controversial",
+      "candidate_hex": "5468652070726573756d7074696f6e206f6620696e6e6f63656e63652077696c6c206265636f6d6520636f6e74726f7665727369616c",
+      "candidate_utf8": "The presumption of innocence will become controversial"
+    },
+    {
+      "new_rank": 4,
+      "score": 1.4064231233363909,
+      "stem_score": 1.4064231233363909,
+      "style_cost": 2.1637278820559858,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "We will rediscover the importance of due process",
+      "candidate_hex": "57652077696c6c207265646973636f7665722074686520696d706f7274616e6365206f66206475652070726f63657373",
+      "candidate_utf8": "We will rediscover the importance of due process"
+    },
+    {
+      "new_rank": 5,
+      "score": 1.4192794833040299,
+      "stem_score": 1.4192794833040299,
+      "style_cost": 1.8758145896985075,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "The suppression of speech in the name of tolerance",
+      "candidate_hex": "546865207375707072657373696f6e206f662073706565636820696e20746865206e616d65206f6620746f6c6572616e6365",
+      "candidate_utf8": "The suppression of speech in the name of tolerance"
+    },
+    {
+      "new_rank": 6,
+      "score": 1.4262245596246241,
+      "stem_score": 1.4262245596246241,
+      "style_cost": 2.1941916301917295,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Due process will be abandoned in the name of protecting victims",
+      "candidate_hex": "4475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f662070726f74656374696e672076696374696d73",
+      "candidate_utf8": "Due process will be abandoned in the name of protecting victims"
+    },
+    {
+      "new_rank": 7,
+      "score": 1.4570064568142698,
+      "stem_score": 1.4570064568142698,
+      "style_cost": 2.2415483950988766,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Believing all accusers is a mistake",
+      "candidate_hex": "42656c696576696e6720616c6c2061636375736572732069732061206d697374616b65",
+      "candidate_utf8": "Believing all accusers is a mistake"
+    },
+    {
+      "new_rank": 8,
+      "score": 1.4714532222116365,
+      "stem_score": 1.4714532222116365,
+      "style_cost": 1.9560818803255948,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That the right to face one's accuser will be lost",
+      "candidate_hex": "546861742074686520726967687420746f2066616365206f6e65277320616363757365722077696c6c206265206c6f7374",
+      "candidate_utf8": "That the right to face one's accuser will be lost"
+    },
+    {
+      "new_rank": 9,
+      "score": 1.4969531533742255,
+      "stem_score": 1.4969531533742255,
+      "style_cost": 2.303004851344962,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The abandonment of due process",
+      "candidate_hex": "546865206162616e646f6e6d656e74206f66206475652070726f63657373",
+      "candidate_utf8": "The abandonment of due process"
+    },
+    {
+      "new_rank": 10,
+      "score": 1.4989769857141295,
+      "stem_score": 1.4989769857141295,
+      "style_cost": 1.9984261318678915,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "There is no right not to be offended",
+      "candidate_hex": "5468657265206973206e6f207269676874206e6f7420746f206265206f6666656e646564",
+      "candidate_utf8": "There is no right not to be offended"
+    },
+    {
+      "new_rank": 11,
+      "score": 1.5036940056328651,
+      "stem_score": 1.5036940056328651,
+      "style_cost": 2.313375393281331,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The presumption of innocence",
+      "candidate_hex": "5468652070726573756d7074696f6e206f6620696e6e6f63656e6365",
+      "candidate_utf8": "The presumption of innocence"
+    },
+    {
+      "new_rank": 12,
+      "score": 1.511454706526819,
+      "stem_score": 1.511454706526819,
+      "style_cost": 2.325314933118183,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The accused will be punished without trial",
+      "candidate_hex": "54686520616363757365642077696c6c2062652070756e697368656420776974686f757420747269616c",
+      "candidate_utf8": "The accused will be punished without trial"
+    },
+    {
+      "new_rank": 13,
+      "score": 1.5171547730856376,
+      "stem_score": 1.5171547730856376,
+      "style_cost": 2.0263919585932886,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That an accusation is not evidence",
+      "candidate_hex": "5468617420616e2061636375736174696f6e206973206e6f742065766964656e6365",
+      "candidate_utf8": "That an accusation is not evidence"
+    },
+    {
+      "new_rank": 14,
+      "score": 1.5201278718617839,
+      "stem_score": 1.5201278718617839,
+      "style_cost": 2.3386582644027443,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Procedural justice matters more than outcomes",
+      "candidate_hex": "50726f6365647572616c206a757374696365206d617474657273206d6f7265207468616e206f7574636f6d6573",
+      "candidate_utf8": "Procedural justice matters more than outcomes"
+    },
+    {
+      "new_rank": 15,
+      "score": 1.525312858111328,
+      "stem_score": 1.525312858111328,
+      "style_cost": 2.34663516632512,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "An accusation is not proof",
+      "candidate_hex": "416e2061636375736174696f6e206973206e6f742070726f6f66",
+      "candidate_utf8": "An accusation is not proof"
+    },
+    {
+      "new_rank": 16,
+      "score": 1.5268727495453087,
+      "stem_score": 1.5268727495453087,
+      "style_cost": 2.349034999300475,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Cancel culture violates due process",
+      "candidate_hex": "43616e63656c2063756c747572652076696f6c61746573206475652070726f63657373",
+      "candidate_utf8": "Cancel culture violates due process"
+    },
+    {
+      "new_rank": 17,
+      "score": 1.5276020023337993,
+      "stem_score": 1.5276020023337993,
+      "style_cost": 2.3501569266673834,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Due process will be abandoned in the name of safety",
+      "candidate_hex": "4475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f6620736166657479",
+      "candidate_utf8": "Due process will be abandoned in the name of safety"
+    },
+    {
+      "new_rank": 18,
+      "score": 1.5290951944322773,
+      "stem_score": 1.5290951944322773,
+      "style_cost": 2.0447618375881187,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "The cure for bad speech is more speech",
+      "candidate_hex": "546865206375726520666f722062616420737065656368206973206d6f726520737065656368",
+      "candidate_utf8": "The cure for bad speech is more speech"
+    },
+    {
+      "new_rank": 19,
+      "score": 1.5406237523407051,
+      "stem_score": 1.5406237523407051,
+      "style_cost": 2.0624980805241617,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That due process will be abandoned in the name of protecting victims",
+      "candidate_hex": "54686174206475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f662070726f74656374696e672076696374696d73",
+      "candidate_utf8": "That due process will be abandoned in the name of protecting victims"
+    },
+    {
+      "new_rank": 20,
+      "score": 1.5416424720974087,
+      "stem_score": 1.5416424720974087,
+      "style_cost": 2.140988418611398,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "the right to face one's accuser will be lost",
+      "candidate_hex": "74686520726967687420746f2066616365206f6e65277320616363757365722077696c6c206265206c6f7374",
+      "candidate_utf8": "the right to face one's accuser will be lost"
+    },
+    {
+      "new_rank": 21,
+      "score": 1.5444408247915509,
+      "stem_score": 1.5444408247915509,
+      "style_cost": 2.068370499679309,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That the presumption of innocence will become controversial",
+      "candidate_hex": "54686174207468652070726573756d7074696f6e206f6620696e6e6f63656e63652077696c6c206265636f6d6520636f6e74726f7665727369616c",
+      "candidate_utf8": "That the presumption of innocence will become controversial"
+    },
+    {
+      "new_rank": 22,
+      "score": 1.5469201465186744,
+      "stem_score": 1.5469201465186744,
+      "style_cost": 2.0721848407979606,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That believing all accusers is a mistake",
+      "candidate_hex": "546861742062656c696576696e6720616c6c2061636375736572732069732061206d697374616b65",
+      "candidate_utf8": "That believing all accusers is a mistake"
+    },
+    {
+      "new_rank": 23,
+      "score": 1.5595033655204837,
+      "stem_score": 1.3095033655204837,
+      "style_cost": 2.0146205623392057,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The right to face one's accuser will be lost",
+      "candidate_hex": "54686520726967687420746f2066616365206f6e65277320616363757365722077696c6c206265206c6f73742e",
+      "candidate_utf8": "The right to face one's accuser will be lost."
+    },
+    {
+      "new_rank": 24,
+      "score": 1.55951431462254,
+      "stem_score": 1.55951431462254,
+      "style_cost": 2.091560484034677,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That we will rediscover the importance of due process",
+      "candidate_hex": "546861742077652077696c6c207265646973636f7665722074686520696d706f7274616e6365206f66206475652070726f63657373",
+      "candidate_utf8": "That we will rediscover the importance of due process"
+    },
+    {
+      "new_rank": 25,
+      "score": 1.585434527255489,
+      "stem_score": 1.585434527255489,
+      "style_cost": 2.4391300419315214,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Trial by social media will be seen as unjust",
+      "candidate_hex": "547269616c20627920736f6369616c206d656469612077696c6c206265207365656e20617320756e6a757374",
+      "candidate_utf8": "Trial by social media will be seen as unjust"
+    },
+    {
+      "new_rank": 26,
+      "score": 1.5889402458006858,
+      "stem_score": 1.5889402458006858,
+      "style_cost": 2.2137542243087474,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "due process will be abandoned in the name of protecting victims",
+      "candidate_hex": "6475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f662070726f74656374696e672076696374696d73",
+      "candidate_utf8": "due process will be abandoned in the name of protecting victims"
+    },
+    {
+      "new_rank": 27,
+      "score": 1.5917039578824999,
+      "stem_score": 1.5917039578824999,
+      "style_cost": 1.833390704434615,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "That the suppression of speech in the name of tolerance",
+      "candidate_hex": "5468617420746865207375707072657373696f6e206f662073706565636820696e20746865206e616d65206f6620746f6c6572616e6365",
+      "candidate_utf8": "That the suppression of speech in the name of tolerance"
+    },
+    {
+      "new_rank": 28,
+      "score": 1.5969623416795233,
+      "stem_score": 1.5969623416795233,
+      "style_cost": 2.4568651410454203,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The burden of proof will be forgotten",
+      "candidate_hex": "5468652062757264656e206f662070726f6f662077696c6c20626520666f72676f7474656e",
+      "candidate_utf8": "The burden of proof will be forgotten"
+    },
+    {
+      "new_rank": 29,
+      "score": 1.5990700397151527,
+      "stem_score": 1.5990700397151527,
+      "style_cost": 2.1524154457156195,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That procedural justice matters more than outcomes",
+      "candidate_hex": "546861742070726f6365647572616c206a757374696365206d617474657273206d6f7265207468616e206f7574636f6d6573",
+      "candidate_utf8": "That procedural justice matters more than outcomes"
+    },
+    {
+      "new_rank": 30,
+      "score": 1.6022261043037085,
+      "stem_score": 1.6022261043037085,
+      "style_cost": 2.23419400662109,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "the presumption of innocence will become controversial",
+      "candidate_hex": "7468652070726573756d7074696f6e206f6620696e6e6f63656e63652077696c6c206265636f6d6520636f6e74726f7665727369616c",
+      "candidate_utf8": "the presumption of innocence will become controversial"
+    },
+    {
+      "new_rank": 31,
+      "score": 1.615194146556199,
+      "stem_score": 1.615194146556199,
+      "style_cost": 2.4849140716249214,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "We will regret abandoning due process",
+      "candidate_hex": "57652077696c6c20726567726574206162616e646f6e696e67206475652070726f63657373",
+      "candidate_utf8": "We will regret abandoning due process"
+    },
+    {
+      "new_rank": 32,
+      "score": 1.6183448167610786,
+      "stem_score": 1.6183448167610786,
+      "style_cost": 2.182068948863198,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That due process will be abandoned in the name of safety",
+      "candidate_hex": "54686174206475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f6620736166657479",
+      "candidate_utf8": "That due process will be abandoned in the name of safety"
+    },
+    {
+      "new_rank": 33,
+      "score": 1.619675637692999,
+      "stem_score": 1.619675637692999,
+      "style_cost": 2.4918086733738445,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Society will regret abandoning due process",
+      "candidate_hex": "536f63696574792077696c6c20726567726574206162616e646f6e696e67206475652070726f63657373",
+      "candidate_utf8": "Society will regret abandoning due process"
+    },
+    {
+      "new_rank": 34,
+      "score": 1.6199274703466053,
+      "stem_score": 1.3699274703466053,
+      "style_cost": 2.107580723610162,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "An accusation is not evidence",
+      "candidate_hex": "416e2061636375736174696f6e206973206e6f742065766964656e63652e",
+      "candidate_utf8": "An accusation is not evidence."
+    },
+    {
+      "new_rank": 35,
+      "score": 1.6216313954281885,
+      "stem_score": 1.6216313954281885,
+      "style_cost": 2.1871252237356744,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That cancel culture violates due process",
+      "candidate_hex": "546861742063616e63656c2063756c747572652076696f6c61746573206475652070726f63657373",
+      "candidate_utf8": "That cancel culture violates due process"
+    },
+    {
+      "new_rank": 36,
+      "score": 1.6240885549537258,
+      "stem_score": 1.6240885549537258,
+      "style_cost": 2.190905469159578,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That the abandonment of due process",
+      "candidate_hex": "5468617420746865206162616e646f6e6d656e74206f66206475652070726f63657373",
+      "candidate_utf8": "That the abandonment of due process"
+    },
+    {
+      "new_rank": 37,
+      "score": 1.626462165004944,
+      "stem_score": 1.626462165004944,
+      "style_cost": 2.194557176930683,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That the presumption of innocence",
+      "candidate_hex": "54686174207468652070726573756d7074696f6e206f6620696e6e6f63656e6365",
+      "candidate_utf8": "That the presumption of innocence"
+    },
+    {
+      "new_rank": 38,
+      "score": 1.6319620507580295,
+      "stem_score": 1.6319620507580295,
+      "style_cost": 1.8953262319354298,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-culture-definitions",
+      "evidence_ids": [
+        "1280101858015674369",
+        "1280101859408166912"
+      ],
+      "text": "The culture war will be remembered as a war over the meaning of words",
+      "candidate_hex": "5468652063756c74757265207761722077696c6c2062652072656d656d6265726564206173206120776172206f76657220746865206d65616e696e67206f6620776f726473",
+      "candidate_utf8": "The culture war will be remembered as a war over the meaning of words"
+    },
+    {
+      "new_rank": 39,
+      "score": 1.6320553934143633,
+      "stem_score": 1.6320553934143633,
+      "style_cost": 2.280085220637482,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "an accusation is not evidence",
+      "candidate_hex": "616e2061636375736174696f6e206973206e6f742065766964656e6365",
+      "candidate_utf8": "an accusation is not evidence"
+    },
+    {
+      "new_rank": 40,
+      "score": 1.6350213807407694,
+      "stem_score": 1.3850213807407694,
+      "style_cost": 2.1308021242165682,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The presumption of innocence will become controversial",
+      "candidate_hex": "5468652070726573756d7074696f6e206f6620696e6e6f63656e63652077696c6c206265636f6d6520636f6e74726f7665727369616c2e",
+      "candidate_utf8": "The presumption of innocence will become controversial."
+    },
+    {
+      "new_rank": 41,
+      "score": 1.6369936345294849,
+      "stem_score": 1.6369936345294849,
+      "style_cost": 1.903067130045361,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-culture-definitions",
+      "evidence_ids": [
+        "1280101858015674369",
+        "1280101859408166912"
+      ],
+      "text": "Arguments about facts are really arguments about definitions",
+      "candidate_hex": "417267756d656e74732061626f757420666163747320617265207265616c6c7920617267756d656e74732061626f757420646566696e6974696f6e73",
+      "candidate_utf8": "Arguments about facts are really arguments about definitions"
+    },
+    {
+      "new_rank": 42,
+      "score": 1.6376270569629798,
+      "stem_score": 1.6376270569629798,
+      "style_cost": 2.5194262414815074,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Punishing people based on accusations is wrong",
+      "candidate_hex": "50756e697368696e672070656f706c65206261736564206f6e2061636375736174696f6e732069732077726f6e67",
+      "candidate_utf8": "Punishing people based on accusations is wrong"
+    },
+    {
+      "new_rank": 43,
+      "score": 1.6396282105032185,
+      "stem_score": 1.6396282105032185,
+      "style_cost": 2.29173570846649,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "we will rediscover the importance of due process",
+      "candidate_hex": "77652077696c6c207265646973636f7665722074686520696d706f7274616e6365206f66206475652070726f63657373",
+      "candidate_utf8": "we will rediscover the importance of due process"
+    },
+    {
+      "new_rank": 44,
+      "score": 1.6397399239606234,
+      "stem_score": 1.6397399239606234,
+      "style_cost": 2.214984498400959,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "People will regret suppressing offensive speech",
+      "candidate_hex": "50656f706c652077696c6c20726567726574207375707072657373696e67206f6666656e7369766520737065656368",
+      "candidate_utf8": "People will regret suppressing offensive speech"
+    },
+    {
+      "new_rank": 45,
+      "score": 1.6417551655777873,
+      "stem_score": 1.6417551655777873,
+      "style_cost": 1.9873156393504419,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "the suppression of speech in the name of tolerance",
+      "candidate_hex": "746865207375707072657373696f6e206f662073706565636820696e20746865206e616d65206f6620746f6c6572616e6365",
+      "candidate_utf8": "the suppression of speech in the name of tolerance"
+    },
+    {
+      "new_rank": 46,
+      "score": 1.6447644047258694,
+      "stem_score": 1.6447644047258694,
+      "style_cost": 2.2227144688090297,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That an accusation is not proof",
+      "candidate_hex": "5468617420616e2061636375736174696f6e206973206e6f742070726f6f66",
+      "candidate_utf8": "That an accusation is not proof"
+    },
+    {
+      "new_rank": 47,
+      "score": 1.6514272763728162,
+      "stem_score": 1.6514272763728162,
+      "style_cost": 2.2329650405735633,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That the accused will be punished without trial",
+      "candidate_hex": "546861742074686520616363757365642077696c6c2062652070756e697368656420776974686f757420747269616c",
+      "candidate_utf8": "That the accused will be punished without trial"
+    },
+    {
+      "new_rank": 48,
+      "score": 1.6564231233363909,
+      "stem_score": 1.4064231233363909,
+      "style_cost": 2.1637278820559858,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "We will rediscover the importance of due process",
+      "candidate_hex": "57652077696c6c207265646973636f7665722074686520696d706f7274616e6365206f66206475652070726f636573732e",
+      "candidate_utf8": "We will rediscover the importance of due process."
+    },
+    {
+      "new_rank": 49,
+      "score": 1.6578796910931035,
+      "stem_score": 1.6578796910931035,
+      "style_cost": 1.9351995247586204,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "That there is no right not to be offended",
+      "candidate_hex": "54686174207468657265206973206e6f207269676874206e6f7420746f206265206f6666656e646564",
+      "candidate_utf8": "That there is no right not to be offended"
+    },
+    {
+      "new_rank": 50,
+      "score": 1.6692794833040299,
+      "stem_score": 1.4192794833040299,
+      "style_cost": 1.8758145896985075,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "The suppression of speech in the name of tolerance",
+      "candidate_hex": "546865207375707072657373696f6e206f662073706565636820696e20746865206e616d65206f6620746f6c6572616e63652e",
+      "candidate_utf8": "The suppression of speech in the name of tolerance."
+    },
+    {
+      "new_rank": 51,
+      "score": 1.6762245596246241,
+      "stem_score": 1.4262245596246241,
+      "style_cost": 2.1941916301917295,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Due process will be abandoned in the name of protecting victims",
+      "candidate_hex": "4475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f662070726f74656374696e672076696374696d732e",
+      "candidate_utf8": "Due process will be abandoned in the name of protecting victims."
+    },
+    {
+      "new_rank": 52,
+      "score": 1.6779456902775365,
+      "stem_score": 1.6779456902775365,
+      "style_cost": 2.581454908119287,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Public accusations will replace trials",
+      "candidate_hex": "5075626c69632061636375736174696f6e732077696c6c207265706c61636520747269616c73",
+      "candidate_utf8": "Public accusations will replace trials"
+    },
+    {
+      "new_rank": 53,
+      "score": 1.6807589082999634,
+      "stem_score": 1.6807589082999634,
+      "style_cost": 2.27809062815379,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "Freedom of speech matters more than political comfort",
+      "candidate_hex": "46726565646f6d206f6620737065656368206d617474657273206d6f7265207468616e20706f6c69746963616c20636f6d666f7274",
+      "candidate_utf8": "Freedom of speech matters more than political comfort"
+    },
+    {
+      "new_rank": 54,
+      "score": 1.682606047135156,
+      "stem_score": 1.682606047135156,
+      "style_cost": 1.9732400725156243,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-culture-definitions",
+      "evidence_ids": [
+        "1280101858015674369",
+        "1280101859408166912"
+      ],
+      "text": "The culture war is a war over definitions",
+      "candidate_hex": "5468652063756c7475726520776172206973206120776172206f76657220646566696e6974696f6e73",
+      "candidate_utf8": "The culture war is a war over definitions"
+    },
+    {
+      "new_rank": 55,
+      "score": 1.6857400889605567,
+      "stem_score": 1.6857400889605567,
+      "style_cost": 1.9780616753239335,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "That the cure for bad speech is more speech",
+      "candidate_hex": "5468617420746865206375726520666f722062616420737065656368206973206d6f726520737065656368",
+      "candidate_utf8": "That the cure for bad speech is more speech"
+    },
+    {
+      "new_rank": 56,
+      "score": 1.6866766671939033,
+      "stem_score": 1.6866766671939033,
+      "style_cost": 2.287194872606005,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That trial by social media will be seen as unjust",
+      "candidate_hex": "5468617420747269616c20627920736f6369616c206d656469612077696c6c206265207365656e20617320756e6a757374",
+      "candidate_utf8": "That trial by social media will be seen as unjust"
+    },
+    {
+      "new_rank": 57,
+      "score": 1.6897434353374352,
+      "stem_score": 1.6897434353374352,
+      "style_cost": 2.291912977442208,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "Free speech includes speech we hate",
+      "candidate_hex": "467265652073706565636820696e636c75646573207370656563682077652068617465",
+      "candidate_utf8": "Free speech includes speech we hate"
+    },
+    {
+      "new_rank": 58,
+      "score": 1.6932520776274134,
+      "stem_score": 1.6932520776274134,
+      "style_cost": 2.374233965580636,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "due process will be abandoned in the name of safety",
+      "candidate_hex": "6475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f6620736166657479",
+      "candidate_utf8": "due process will be abandoned in the name of safety"
+    },
+    {
+      "new_rank": 59,
+      "score": 1.696346692036514,
+      "stem_score": 1.696346692036514,
+      "style_cost": 1.9174564492869446,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "I predict that the right to face one's accuser will be lost",
+      "candidate_hex": "49207072656469637420746861742074686520726967687420746f2066616365206f6e65277320616363757365722077696c6c206265206c6f7374",
+      "candidate_utf8": "I predict that the right to face one's accuser will be lost"
+    },
+    {
+      "new_rank": 60,
+      "score": 1.7036718037665748,
+      "stem_score": 1.7036718037665748,
+      "style_cost": 2.313341236563961,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "Suppressing political opponents makes them stronger",
+      "candidate_hex": "5375707072657373696e6720706f6c69746963616c206f70706f6e656e7473206d616b6573207468656d207374726f6e676572",
+      "candidate_utf8": "Suppressing political opponents makes them stronger"
+    },
+    {
+      "new_rank": 61,
+      "score": 1.7066547743261273,
+      "stem_score": 1.7066547743261273,
+      "style_cost": 1.8563919605017343,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "My prediction is that the right to face one's accuser will be lost",
+      "candidate_hex": "4d792070726564696374696f6e20697320746861742074686520726967687420746f2066616365206f6e65277320616363757365722077696c6c206265206c6f7374",
+      "candidate_utf8": "My prediction is that the right to face one's accuser will be lost"
+    },
+    {
+      "new_rank": 62,
+      "score": 1.7070064568142698,
+      "stem_score": 1.4570064568142698,
+      "style_cost": 2.2415483950988766,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Believing all accusers is a mistake",
+      "candidate_hex": "42656c696576696e6720616c6c2061636375736572732069732061206d697374616b652e",
+      "candidate_utf8": "Believing all accusers is a mistake."
+    },
+    {
+      "new_rank": 63,
+      "score": 1.7166168740561627,
+      "stem_score": 1.7166168740561627,
+      "style_cost": 2.4101798062402504,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "believing all accusers is a mistake",
+      "candidate_hex": "62656c696576696e6720616c6c2061636375736572732069732061206d697374616b65",
+      "candidate_utf8": "believing all accusers is a mistake"
+    },
+    {
+      "new_rank": 64,
+      "score": 1.7184760282235148,
+      "stem_score": 1.7184760282235148,
+      "style_cost": 2.413040043420792,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "procedural justice matters more than outcomes",
+      "candidate_hex": "70726f6365647572616c206a757374696365206d617474657273206d6f7265207468616e206f7574636f6d6573",
+      "candidate_utf8": "procedural justice matters more than outcomes"
+    },
+    {
+      "new_rank": 65,
+      "score": 1.7214532222116365,
+      "stem_score": 1.4714532222116365,
+      "style_cost": 1.9560818803255948,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That the right to face one's accuser will be lost",
+      "candidate_hex": "546861742074686520726967687420746f2066616365206f6e65277320616363757365722077696c6c206265206c6f73742e",
+      "candidate_utf8": "That the right to face one's accuser will be lost."
+    },
+    {
+      "new_rank": 66,
+      "score": 1.7217845666573504,
+      "stem_score": 1.7217845666573504,
+      "style_cost": 2.187360871780539,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Prediction: Due process will be abandoned in the name of protecting victims",
+      "candidate_hex": "50726564696374696f6e3a204475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f662070726f74656374696e672076696374696d73",
+      "candidate_utf8": "Prediction: Due process will be abandoned in the name of protecting victims"
+    },
+    {
+      "new_rank": 67,
+      "score": 1.7218114866690346,
+      "stem_score": 1.7218114866690346,
+      "style_cost": 2.341248441029284,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That the burden of proof will be forgotten",
+      "candidate_hex": "54686174207468652062757264656e206f662070726f6f662077696c6c20626520666f72676f7474656e",
+      "candidate_utf8": "That the burden of proof will be forgotten"
+    },
+    {
+      "new_rank": 68,
+      "score": 1.7280648525440443,
+      "stem_score": 1.7280648525440443,
+      "style_cost": 2.19702285006776,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Prediction: The right to face one's accuser will be lost",
+      "candidate_hex": "50726564696374696f6e3a2054686520726967687420746f2066616365206f6e65277320616363757365722077696c6c206265206c6f7374",
+      "candidate_utf8": "Prediction: The right to face one's accuser will be lost"
+    },
+    {
+      "new_rank": 69,
+      "score": 1.7285751085175156,
+      "stem_score": 1.7285751085175156,
+      "style_cost": 2.428577090026947,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "cancel culture violates due process",
+      "candidate_hex": "63616e63656c2063756c747572652076696f6c61746573206475652070726f63657373",
+      "candidate_utf8": "cancel culture violates due process"
+    },
+    {
+      "new_rank": 70,
+      "score": 1.7338392403518739,
+      "stem_score": 1.7338392403518739,
+      "style_cost": 1.9751372928490367,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "I predict that an accusation is not evidence",
+      "candidate_hex": "492070726564696374207468617420616e2061636375736174696f6e206973206e6f742065766964656e6365",
+      "candidate_utf8": "I predict that an accusation is not evidence"
+    },
+    {
+      "new_rank": 71,
+      "score": 1.7338996156894928,
+      "stem_score": 1.7338996156894928,
+      "style_cost": 1.8983071010607582,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "My prediction is that an accusation is not evidence",
+      "candidate_hex": "4d792070726564696374696f6e206973207468617420616e2061636375736174696f6e206973206e6f742065766964656e6365",
+      "candidate_utf8": "My prediction is that an accusation is not evidence"
+    },
+    {
+      "new_rank": 72,
+      "score": 1.7359680754004612,
+      "stem_score": 1.7359680754004612,
+      "style_cost": 2.3630278083084018,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That we will regret abandoning due process",
+      "candidate_hex": "546861742077652077696c6c20726567726574206162616e646f6e696e67206475652070726f63657373",
+      "candidate_utf8": "That we will regret abandoning due process"
+    },
+    {
+      "new_rank": 73,
+      "score": 1.736733982453452,
+      "stem_score": 1.736733982453452,
+      "style_cost": 2.3642061268514647,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "Suppressing intolerant speech makes society less tolerant",
+      "candidate_hex": "5375707072657373696e6720696e746f6c6572616e7420737065656368206d616b657320736f6369657479206c65737320746f6c6572616e74",
+      "candidate_utf8": "Suppressing intolerant speech makes society less tolerant"
+    },
+    {
+      "new_rank": 74,
+      "score": 1.7413831921207366,
+      "stem_score": 1.7413831921207366,
+      "style_cost": 2.063666449416518,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-culture-definitions",
+      "evidence_ids": [
+        "1280101858015674369",
+        "1280101859408166912"
+      ],
+      "text": "The redefinition of marriage",
+      "candidate_hex": "546865207265646566696e6974696f6e206f66206d61727269616765",
+      "candidate_utf8": "The redefinition of marriage"
+    },
+    {
+      "new_rank": 75,
+      "score": 1.7429096870509282,
+      "stem_score": 1.7429096870509282,
+      "style_cost": 2.0660149031552737,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-culture-definitions",
+      "evidence_ids": [
+        "1280101858015674369",
+        "1280101859408166912"
+      ],
+      "text": "Society will fight over the meaning of words",
+      "candidate_hex": "536f63696574792077696c6c206669676874206f76657220746865206d65616e696e67206f6620776f726473",
+      "candidate_utf8": "Society will fight over the meaning of words"
+    },
+    {
+      "new_rank": 76,
+      "score": 1.7436016327758674,
+      "stem_score": 1.7436016327758674,
+      "style_cost": 2.374771742732104,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That society will regret abandoning due process",
+      "candidate_hex": "5468617420736f63696574792077696c6c20726567726574206162616e646f6e696e67206475652070726f63657373",
+      "candidate_utf8": "That society will regret abandoning due process"
+    },
+    {
+      "new_rank": 77,
+      "score": 1.746132408385722,
+      "stem_score": 1.746132408385722,
+      "style_cost": 2.1478960129011107,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "My prediction: Due process will be abandoned in the name of protecting victims",
+      "candidate_hex": "4d792070726564696374696f6e3a204475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f662070726f74656374696e672076696374696d73",
+      "candidate_utf8": "My prediction: Due process will be abandoned in the name of protecting victims"
+    },
+    {
+      "new_rank": 78,
+      "score": 1.7469062483831352,
+      "stem_score": 1.7469062483831352,
+      "style_cost": 2.379855766743285,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "The paradox of tolerance will be used to justify tyranny",
+      "candidate_hex": "5468652070617261646f78206f6620746f6c6572616e63652077696c6c206265207573656420746f206a75737469667920747972616e6e79",
+      "candidate_utf8": "The paradox of tolerance will be used to justify tyranny"
+    },
+    {
+      "new_rank": 79,
+      "score": 1.7469154827181765,
+      "stem_score": 1.7469154827181765,
+      "style_cost": 2.1491007426433484,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "My prediction: The right to face one's accuser will be lost",
+      "candidate_hex": "4d792070726564696374696f6e3a2054686520726967687420746f2066616365206f6e65277320616363757365722077696c6c206265206c6f7374",
+      "candidate_utf8": "My prediction: The right to face one's accuser will be lost"
+    },
+    {
+      "new_rank": 80,
+      "score": 1.7469531533742255,
+      "stem_score": 1.4969531533742255,
+      "style_cost": 2.303004851344962,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The abandonment of due process",
+      "candidate_hex": "546865206162616e646f6e6d656e74206f66206475652070726f636573732e",
+      "candidate_utf8": "The abandonment of due process."
+    },
+    {
+      "new_rank": 81,
+      "score": 1.7474142366654617,
+      "stem_score": 1.7474142366654617,
+      "style_cost": 2.4575603641007104,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "the accused will be punished without trial",
+      "candidate_hex": "74686520616363757365642077696c6c2062652070756e697368656420776974686f757420747269616c",
+      "candidate_utf8": "the accused will be punished without trial"
+    },
+    {
+      "new_rank": 82,
+      "score": 1.7484830232450081,
+      "stem_score": 1.7484830232450081,
+      "style_cost": 2.3822815742230894,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That public accusations will replace trials",
+      "candidate_hex": "54686174207075626c69632061636375736174696f6e732077696c6c207265706c61636520747269616c73",
+      "candidate_utf8": "That public accusations will replace trials"
+    },
+    {
+      "new_rank": 83,
+      "score": 1.7488758991184983,
+      "stem_score": 1.7488758991184983,
+      "style_cost": 2.1521167678746127,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "there is no right not to be offended",
+      "candidate_hex": "7468657265206973206e6f207269676874206e6f7420746f206265206f6666656e646564",
+      "candidate_utf8": "there is no right not to be offended"
+    },
+    {
+      "new_rank": 84,
+      "score": 1.7489769857141295,
+      "stem_score": 1.4989769857141295,
+      "style_cost": 1.9984261318678915,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "There is no right not to be offended",
+      "candidate_hex": "5468657265206973206e6f207269676874206e6f7420746f206265206f6666656e6465642e",
+      "candidate_utf8": "There is no right not to be offended."
+    },
+    {
+      "new_rank": 85,
+      "score": 1.7513462084573608,
+      "stem_score": 1.7513462084573608,
+      "style_cost": 2.3866864745497858,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-speech-tolerance",
+      "evidence_ids": [
+        "1283879146733686785",
+        "1284085765128048642",
+        "1284085768210788353"
+      ],
+      "text": "Bad ideas should be answered with speech",
+      "candidate_hex": "4261642069646561732073686f756c6420626520616e737765726564207769746820737065656368",
+      "candidate_utf8": "Bad ideas should be answered with speech"
+    },
+    {
+      "new_rank": 86,
+      "score": 1.7519749527286013,
+      "stem_score": 1.7519749527286013,
+      "style_cost": 2.3876537734286174,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That punishing people based on accusations is wrong",
+      "candidate_hex": "546861742070756e697368696e672070656f706c65206261736564206f6e2061636375736174696f6e732069732077726f6e67",
+      "candidate_utf8": "That punishing people based on accusations is wrong"
+    },
+    {
+      "new_rank": 87,
+      "score": 1.7536940056328651,
+      "stem_score": 1.5036940056328651,
+      "style_cost": 2.313375393281331,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The presumption of innocence",
+      "candidate_hex": "5468652070726573756d7074696f6e206f6620696e6e6f63656e63652e",
+      "candidate_utf8": "The presumption of innocence."
+    },
+    {
+      "new_rank": 88,
+      "score": 1.7549019906959116,
+      "stem_score": 1.7549019906959116,
+      "style_cost": 1.7767722933783254,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-culture-definitions",
+      "evidence_ids": [
+        "1280101858015674369",
+        "1280101859408166912"
+      ],
+      "text": "That arguments about facts are really arguments about definitions",
+      "candidate_hex": "5468617420617267756d656e74732061626f757420666163747320617265207265616c6c7920617267756d656e74732061626f757420646566696e6974696f6e73",
+      "candidate_utf8": "That arguments about facts are really arguments about definitions"
+    },
+    {
+      "new_rank": 89,
+      "score": 1.7553567352476227,
+      "stem_score": 1.7553567352476227,
+      "style_cost": 2.008241131150189,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "I predict that due process will be abandoned in the name of protecting victims",
+      "candidate_hex": "4920707265646963742074686174206475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f662070726f74656374696e672076696374696d73",
+      "candidate_utf8": "I predict that due process will be abandoned in the name of protecting victims"
+    },
+    {
+      "new_rank": 90,
+      "score": 1.7567921610120678,
+      "stem_score": 1.7567921610120678,
+      "style_cost": 2.7027571707877964,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Guilt by accusation will be seen as barbaric",
+      "candidate_hex": "4775696c742062792061636375736174696f6e2077696c6c206265207365656e206173206261726261726963",
+      "candidate_utf8": "Guilt by accusation will be seen as barbaric"
+    },
+    {
+      "new_rank": 91,
+      "score": 1.7580468907178717,
+      "stem_score": 1.7580468907178717,
+      "style_cost": 2.0123798318736488,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "I predict that believing all accusers is a mistake",
+      "candidate_hex": "49207072656469637420746861742062656c696576696e6720616c6c2061636375736572732069732061206d697374616b65",
+      "candidate_utf8": "I predict that believing all accusers is a mistake"
+    },
+    {
+      "new_rank": 92,
+      "score": 1.7580731095469055,
+      "stem_score": 1.7580731095469055,
+      "style_cost": 2.012420168533701,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "I predict that the presumption of innocence will become controversial",
+      "candidate_hex": "4920707265646963742074686174207468652070726573756d7074696f6e206f6620696e6e6f63656e63652077696c6c206265636f6d6520636f6e74726f7665727369616c",
+      "candidate_utf8": "I predict that the presumption of innocence will become controversial"
+    },
+    {
+      "new_rank": 93,
+      "score": 1.7581108153394298,
+      "stem_score": 1.7581108153394298,
+      "style_cost": 1.9355551005221996,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "My prediction is that believing all accusers is a mistake",
+      "candidate_hex": "4d792070726564696374696f6e20697320746861742062656c696576696e6720616c6c2061636375736572732069732061206d697374616b65",
+      "candidate_utf8": "My prediction is that believing all accusers is a mistake"
+    },
+    {
+      "new_rank": 94,
+      "score": 1.7581520694920088,
+      "stem_score": 1.7581520694920088,
+      "style_cost": 2.243310876141552,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Prediction: We will rediscover the importance of due process",
+      "candidate_hex": "50726564696374696f6e3a2057652077696c6c207265646973636f7665722074686520696d706f7274616e6365206f66206475652070726f63657373",
+      "candidate_utf8": "Prediction: We will rediscover the importance of due process"
+    },
+    {
+      "new_rank": 95,
+      "score": 1.761454706526819,
+      "stem_score": 1.511454706526819,
+      "style_cost": 2.325314933118183,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "The accused will be punished without trial",
+      "candidate_hex": "54686520616363757365642077696c6c2062652070756e697368656420776974686f757420747269616c2e",
+      "candidate_utf8": "The accused will be punished without trial."
+    },
+    {
+      "new_rank": 96,
+      "score": 1.7651111099268835,
+      "stem_score": 1.7651111099268835,
+      "style_cost": 1.9463247845028975,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "My prediction is that the presumption of innocence will become controversial",
+      "candidate_hex": "4d792070726564696374696f6e2069732074686174207468652070726573756d7074696f6e206f6620696e6e6f63656e63652077696c6c206265636f6d6520636f6e74726f7665727369616c",
+      "candidate_utf8": "My prediction is that the presumption of innocence will become controversial"
+    },
+    {
+      "new_rank": 97,
+      "score": 1.76618734034073,
+      "stem_score": 1.76618734034073,
+      "style_cost": 2.4864420620626615,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "the abandonment of due process",
+      "candidate_hex": "746865206162616e646f6e6d656e74206f66206475652070726f63657373",
+      "candidate_utf8": "the abandonment of due process"
+    },
+    {
+      "new_rank": 98,
+      "score": 1.7668187225425176,
+      "stem_score": 1.7668187225425176,
+      "style_cost": 2.25664418852695,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "Prediction: The presumption of innocence will become controversial",
+      "candidate_hex": "50726564696374696f6e3a205468652070726573756d7074696f6e206f6620696e6e6f63656e63652077696c6c206265636f6d6520636f6e74726f7665727369616c",
+      "candidate_utf8": "Prediction: The presumption of innocence will become controversial"
+    },
+    {
+      "new_rank": 99,
+      "score": 1.7671547730856376,
+      "stem_score": 1.5171547730856376,
+      "style_cost": 2.0263919585932886,
+      "format_cost": 0.25,
+      "format": "period",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "That an accusation is not evidence",
+      "candidate_hex": "5468617420616e2061636375736174696f6e206973206e6f742065766964656e63652e",
+      "candidate_utf8": "That an accusation is not evidence."
+    },
+    {
+      "new_rank": 100,
+      "score": 1.7679395173690362,
+      "stem_score": 1.7679395173690362,
+      "style_cost": 1.950676180567748,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "pass3-due-process",
+      "evidence_ids": [
+        "1455913523800850433",
+        "1455936603323572227"
+      ],
+      "text": "My prediction is that due process will be abandoned in the name of protecting victims",
+      "candidate_hex": "4d792070726564696374696f6e2069732074686174206475652070726f636573732077696c6c206265206162616e646f6e656420696e20746865206e616d65206f662070726f74656374696e672076696374696d73",
+      "candidate_utf8": "My prediction is that due process will be abandoned in the name of protecting victims"
+    }
+  ],
+  "match": null,
+  "censored": false,
+  "pool_exhausted": true,
+  "cpu_seconds": 11.170373,
+  "wall_seconds": 11.208905,
+  "new_unique_bytes_per_cpu_second": 2028.67,
+  "new_unique_bytes_per_wall_second": 2021.696,
+  "peak_rss_kib": 668688
+}
