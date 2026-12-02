@@ -59,19 +59,30 @@ const BASE_CSS = `
 `;
 
 function fig1Html() {
-  const rows = [
-    { label: 'Public clues + style', opus: { mc: 87.95, lo: 86.95, hi: 90.25 }, sol: { mc: 89.97, lo: 88.78, hi: 92.23 } },
-    { label: '+ 4-slot blueprint', opus: { mc: 59.25, lo: 57.76, hi: 66.94 }, sol: { mc: 65.65, lo: 64.46, hi: 68.55 } },
-    { label: "Arthur's full prompt", opus: { mc: 57.13, lo: 55.60, hi: 62.15 }, sol: { mc: 68.62, lo: 67.84, hi: 70.02 } },
-    { sep: 'Leave-one-out' },
-    { label: '− "Euclidean / quad. form"', opus: { mc: 57.95, lo: 56.72, hi: 61.63 }, sol: { mc: 65.87, lo: 64.64, hi: 68.90 } },
-    { label: '− "NIST PQC structures"', opus: { mc: 74.16, lo: 73.01, hi: 78.84 }, sol: { mc: 68.24, lo: 67.08, hi: 70.95 } },
-    { label: '− "poly to exponential"', opus: { mc: 63.37, lo: 62.17, hi: 65.90 }, sol: { mc: 66.48, lo: 65.95, hi: 67.24 } },
-    { label: '− "rank / parameter"', opus: { mc: 62.78, lo: 61.77, hi: 64.80 }, sol: { mc: 71.91, lo: 70.60, hi: 74.77 } },
+  const spans = [
+    { key: 'qp', name: 'Quasi-polynomial', color: '#2563eb' },
+    { key: 'qa', name: 'quantum algorithms', color: '#0d9488' },
+    { key: 'il', name: 'for integral lattices', color: '#dc2626' },
+    { key: 'ml', name: 'and module lattices', color: '#d97706' },
+    { key: 'sr', name: 'of small rank', color: '#7c3aed' },
+    { key: 'cy', name: 'over power-of-two cyclotomic rings', color: '#16a34a' },
   ];
 
-  const W = 628, left = 216, right = 54, top = 28, bottom = 32;
-  const rowH = 48, sepH = 28;
+  // Exact Claude Opus 5.5 mixture-weighted phrase bits + total MC bits from all_results.json.
+  // The tiny light-gray tail cap (1.3–3.7b) is EOS + rollout-averaging cost so total bar length = exact MC total.
+  const rows = [
+    { label: 'Public clues + style', mc: 87.95, qp: 15.32, qa: 4.64, il: 21.80, ml: 7.72, sr: 15.11, cy: 21.67 },
+    { label: '+ 4-slot blueprint', mc: 59.25, qp: 9.43, qa: 5.55, il: 24.53, ml: 5.35, sr: 3.85, cy: 7.85 },
+    { label: "Arthur's full prompt", mc: 57.13, qp: 11.54, qa: 0.75, il: 29.88, ml: 5.45, sr: 3.96, cy: 1.83 },
+    { sep: 'Leave-one-out from Arthur’s prompt' },
+    { label: '− "Euclidean / quad. form"', mc: 57.95, qp: 12.53, qa: 2.54, il: 28.27, ml: 5.90, sr: 3.17, cy: 3.64 },
+    { label: '− "poly to exponential"', mc: 63.37, qp: 17.14, qa: 3.65, il: 25.90, ml: 5.70, sr: 4.56, cy: 4.84 },
+    { label: '− "rank / parameter"', mc: 62.78, qp: 12.73, qa: 1.16, il: 25.81, ml: 6.53, sr: 11.37, cy: 3.89 },
+    { label: '− "NIST PQC structures"', mc: 74.16, qp: 8.39, qa: 9.05, il: 25.98, ml: 7.27, sr: 4.54, cy: 16.88 },
+  ];
+
+  const W = 628, left = 212, right = 54, top = 28, bottom = 44;
+  const rowH = 44, sepH = 30;
   let y = top;
   const pos = rows.map(r => {
     const cur = y;
@@ -79,53 +90,91 @@ function fig1Html() {
     return { ...r, y: cur };
   });
   const H = y + bottom;
-  const sx = v => left + (v / 100) * (W - left - right);
+  const maxBits = 95;
+  const sx = v => left + (v / maxBits) * (W - left - right);
+  const sw = v => (v / maxBits) * (W - left - right);
 
   let svg = `<svg viewBox="0 0 ${W} ${H}" height="${H}">`;
-  for (let t = 0; t <= 100; t += 20) {
+  for (let t = 0; t <= 80; t += 20) {
     const x = sx(t);
     svg += `<line x1="${x}" y1="${top - 4}" x2="${x}" y2="${H - bottom}" stroke="#e2e8f0" stroke-width="1"/>`;
-    svg += `<text x="${x}" y="${H - 8}" text-anchor="middle" font-size="13.5" fill="#475569" font-family="ui-monospace,monospace">${t}</text>`;
+    svg += `<text x="${x}" y="${H - 22}" text-anchor="middle" font-size="13.5" fill="#475569" font-family="ui-monospace,monospace">${t}</text>`;
   }
-  svg += `<text x="${sx(50)}" y="${H + 10}" text-anchor="middle" font-size="13" font-weight="600" fill="#64748b">Surprisal (bits, lower = easier)</text>`;
+  svg += `<text x="${(left + W - right) / 2}" y="${H - 2}" text-anchor="middle" font-size="13" font-weight="600" fill="#64748b">Surprisal (bits, Claude Opus 5.5 → Qwen3.5-35B)</text>`;
 
+  // Arthur's 49.2-bit reference line (drawn behind bars)
   const refX = sx(49.18);
-  svg += `<line x1="${refX}" y1="${top - 6}" x2="${refX}" y2="${H - bottom}" stroke="#d97706" stroke-width="2" stroke-dasharray="5 4"/>`;
-  svg += `<text x="${refX}" y="${top - 12}" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b45309">Arthur: 49.2 bits</text>`;
+  svg += `<line x1="${refX}" y1="${top - 6}" x2="${refX}" y2="${H - bottom}" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 4"/>`;
+  svg += `<text x="${refX}" y="${top - 12}" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Arthur: 49.2 bits</text>`;
 
   for (const r of pos) {
     if (r.sep) {
-      svg += `<line x1="${left}" y1="${r.y + 14}" x2="${W - right}" y2="${r.y + 14}" stroke="#cbd5e1" stroke-dasharray="3 3"/>`;
-      svg += `<text x="${left - 12}" y="${r.y + 19}" text-anchor="end" font-size="13" font-weight="700" fill="#64748b" letter-spacing="0.03em">${r.sep.toUpperCase()}</text>`;
+      svg += `<line x1="${left}" y1="${r.y + 15}" x2="${W - right}" y2="${r.y + 15}" stroke="#cbd5e1" stroke-dasharray="3 3"/>`;
+      svg += `<text x="${left - 12}" y="${r.y + 19}" text-anchor="end" font-size="11.5" font-weight="700" fill="#64748b" letter-spacing="0.02em">LEAVE-ONE-OUT</text>`;
       continue;
     }
-    svg += `<text x="${left - 12}" y="${r.y + 27}" text-anchor="end" font-size="14.5" font-weight="600" fill="#0f172a">${r.label}</text>`;
+    const by = r.y + 7, bh = 28;
+    svg += `<text x="${left - 12}" y="${by + 19}" text-anchor="end" font-size="14.5" font-weight="600" fill="#0f172a">${r.label}</text>`;
 
-    const oy = r.y + 6, bh = 15;
-    const ox = sx(r.opus.mc), olo = sx(r.opus.lo), ohi = sx(r.opus.hi);
-    svg += `<rect x="${left}" y="${oy}" width="${ox - left}" height="${bh}" rx="3" fill="#4f46e5"/>`;
-    svg += `<line x1="${olo}" y1="${oy + bh/2}" x2="${ohi}" y2="${oy + bh/2}" stroke="#1e1b4b" stroke-width="2"/>`;
-    svg += `<line x1="${olo}" y1="${oy + 2.5}" x2="${olo}" y2="${oy + bh - 2.5}" stroke="#1e1b4b" stroke-width="2"/>`;
-    svg += `<line x1="${ohi}" y1="${oy + 2.5}" x2="${ohi}" y2="${oy + bh - 2.5}" stroke="#1e1b4b" stroke-width="2"/>`;
-    svg += `<text x="${Math.max(ox, ohi) + 8}" y="${oy + 12.5}" font-size="13.5" font-weight="700" fill="#312e81" font-family="ui-monospace,monospace">${r.opus.mc.toFixed(1)}</text>`;
+    let acc = 0;
+    const spanSum = spans.reduce((s, sp) => s + r[sp.key], 0);
+    const tail = Math.max(0, r.mc - spanSum);
 
-    const sy = r.y + 24;
-    const sxEnd = sx(r.sol.mc), slo = sx(r.sol.lo), shi = sx(r.sol.hi);
-    svg += `<rect x="${left}" y="${sy}" width="${sxEnd - left}" height="${bh}" rx="3" fill="#0d9488" opacity="0.85"/>`;
-    svg += `<line x1="${slo}" y1="${sy + bh/2}" x2="${shi}" y2="${sy + bh/2}" stroke="#134e4a" stroke-width="1.8"/>`;
-    svg += `<line x1="${slo}" y1="${sy + 2.5}" x2="${slo}" y2="${sy + bh - 2.5}" stroke="#134e4a" stroke-width="1.8"/>`;
-    svg += `<line x1="${shi}" y1="${sy + 2.5}" x2="${shi}" y2="${sy + bh - 2.5}" stroke="#134e4a" stroke-width="1.8"/>`;
-    svg += `<text x="${Math.max(sxEnd, shi) + 8}" y="${sy + 12.5}" font-size="13.5" font-weight="600" fill="#115e59" font-family="ui-monospace,monospace">${r.sol.mc.toFixed(1)}</text>`;
+    // Clip group for clean rounded bar ends
+    const clipId = `bar-${Math.round(r.y)}`;
+    svg += `<defs><clipPath id="${clipId}"><rect x="${left}" y="${by}" width="${sw(r.mc)}" height="${bh}" rx="4"/></clipPath></defs>`;
+    svg += `<g clip-path="url(#${clipId})">`;
+    for (const s of spans) {
+      const val = r[s.key];
+      const bx = left + sw(acc);
+      const bw = sw(val);
+      svg += `<rect x="${bx}" y="${by}" width="${bw + 0.4}" height="${bh}" fill="${s.color}"/>`;
+      if (bw >= 26.5) {
+        svg += `<text x="${bx + bw / 2}" y="${by + 18.5}" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" font-family="ui-monospace,monospace">${val.toFixed(1)}</text>`;
+      }
+      acc += val;
+    }
+    if (tail > 0.1) {
+      svg += `<rect x="${left + sw(acc)}" y="${by}" width="${sw(tail) + 0.5}" height="${bh}" fill="#cbd5e1"/>`;
+    }
+    svg += `</g>`;
+
+    svg += `<text x="${left + sw(r.mc) + 8}" y="${by + 19}" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace,monospace">${r.mc.toFixed(1)}</text>`;
   }
   svg += `</svg>`;
 
-  return `<!doctype html><html><head><meta charset="utf-8"><style>${BASE_CSS}</style></head><body>
-  <div class="canvas" id="root" style="padding-bottom:32px">
-    <h1>Prompt Ablation on the Anthropic Title</h1>
-    <div class="legend">
-      <span class="legend-item"><span class="swatch" style="background:#4f46e5"></span>Claude Opus 5.5</span>
-      <span class="legend-item"><span class="swatch" style="background:#0d9488"></span>GPT-6.2 Sol</span>
-    </div>
+  const titlePills = spans.map(
+    s => `<span class="title-pill" style="background:${s.color}18;color:${s.color};border-color:${s.color}55"><span class="pill-dot" style="background:${s.color}"></span>${s.name}</span>`
+  ).join(' ');
+
+  return `<!doctype html><html><head><meta charset="utf-8"><style>${BASE_CSS}
+    .title-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0 0 18px 0;
+      line-height: 1.3;
+    }
+    .title-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 5px;
+      border: 1.5px solid;
+    }
+    .pill-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+  </style></head><body>
+  <div class="canvas" id="root">
+    <h1>Where the Bits Drop: Prompt Ablation on the Anthropic Title</h1>
+    <div class="title-legend">${titlePills}</div>
     ${svg}
   </div></body></html>`;
 }
