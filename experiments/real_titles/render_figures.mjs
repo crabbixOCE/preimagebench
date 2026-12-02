@@ -58,6 +58,83 @@ const BASE_CSS = `
   svg { display: block; width: 100%; overflow: visible; }
 `;
 
+function fig1aHtml() {
+  return `<!doctype html><html><head><meta charset="utf-8"><style>${BASE_CSS}
+    .prompt-box {
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 18px 20px;
+      font-size: 15.5px;
+      line-height: 1.9;
+      color: #1e293b;
+    }
+    .hl {
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .hl-bp {
+      background: #eef2ff;
+      border: 1.5px dashed #6366f1;
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: #1e1b4b;
+      font-weight: 600;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+    .hl-red    { background: #fee2e2; color: #991b1b; border-bottom: 2px solid #dc2626; }
+    .hl-green  { background: #dcfce7; color: #166534; border-bottom: 2px solid #16a34a; }
+    .hl-blue   { background: #dbeafe; color: #1e40af; border-bottom: 2px solid #2563eb; }
+    .hl-purple { background: #ede9fe; color: #5b21b6; border-bottom: 2px solid #7c3aed; padding: 1px 5px; border-radius: 4px; white-space: nowrap; }
+    .paren-wrap {
+      background: #fffbeb;
+      border: 1.5px dashed #d97706;
+      padding: 2px 6px;
+      border-radius: 6px;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+    .key {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin-top: 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #334155;
+    }
+    .key-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .k-box {
+      width: 14px;
+      height: 14px;
+      border-radius: 4px;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+  </style></head><body>
+  <div class="canvas" id="root">
+    <h1>Arthur’s Prompt &amp; Ablated Clauses</h1>
+    <div class="prompt-box">
+      Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles <span class="hl-bp">specifying the complexity regime, lattice family, <span class="hl-purple">rank/parameter regime</span>, and algebraic ring structure</span>. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible <span class="paren-wrap">(considering known barriers for general LWE vs <span class="hl hl-red">Euclidean/quadratic-form</span> and structured/algebraic lattices, <span class="hl hl-green">NIST PQC algebraic structures</span>, and realistic complexity regimes <span class="hl hl-blue">between polynomial and exponential</span>)</span>, list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes.
+    </div>
+    <div class="key">
+      <span class="key-item"><span class="k-box" style="background:#eef2ff;border:1.5px dashed #6366f1"></span>4-slot blueprint</span>
+      <span class="key-item"><span class="k-box" style="background:#fffbeb;border:1.5px dashed #d97706"></span>Technical parenthetical</span>
+      <span class="key-item"><span class="k-box" style="background:#dc2626"></span>Euclidean / quad. form</span>
+      <span class="key-item"><span class="k-box" style="background:#16a34a"></span>NIST PQC structures</span>
+      <span class="key-item"><span class="k-box" style="background:#2563eb"></span>poly to exponential</span>
+      <span class="key-item"><span class="k-box" style="background:#7c3aed"></span>rank / parameter</span>
+    </div>
+  </div></body></html>`;
+}
+
 function fig1Html() {
   const spans = [
     { key: 'qp', name: 'Quasi-polynomial', color: '#2563eb' },
@@ -318,6 +395,7 @@ async function renderAll() {
   const page = await context.newPage();
 
   const figs = [
+    ['fig1a_prompt_anatomy.png', fig1aHtml()],
     ['fig1_prompt_ablation.png', fig1Html()],
     ['fig2_4gram_prompt_sensitivity.png', fig2Html()],
     ['fig3_blind_arxiv_stress_test.png', fig3Html()],
