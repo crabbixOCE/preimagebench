@@ -32,6 +32,10 @@ Empirical tests of **LLM-assisted SHA-256 preimage recovery** on unsalted text c
 
 - Using one fixed, paper-agnostic prompt (~1,500 GPT-6.2 Sol titles per paper): **3 of 5** died on single mundane out-of-vocabulary words (`"Brief"`/`"introduction"`, `"Empirical"`, `"Status"`), **1 of 5** (22.9 bits under Qwen3.5) ballooned to **801.8 billion** 4-gram candidates, and **1 of 5** (35.0 bits under Qwen3.5) collapsed to **8,591 candidates** (~0.3 ms on GPU).
 
+### 4. Live 4-gram GPU test on 5 unrevealed X prediction commitments (RTX 4070 SUPER)
+
+- Using Arthur B.'s `hoskison_preimage` CUDA 4-gram pipeline with a 120s GPU cap per target (Gemini 4 Neon corpora, 15.27B total 4-gram candidates hashed across 480.5s GPU wall time): **1 of 5** was recovered (`@kona404`, Nov 3, 2020 — `"my prediction of the number"` → `"5%"`, verified SHA-256 `d1ce334b6a7f364b1e97ebb9e661f6d4cf6e20aa741aba4b8f198417aea18326` in 0.07s), while the other 4 (`@kostascrypto`, `@BitcoinJimmy21`, `@StewartalsopIII`, `@LinkiesLeaks`) survived 2.4B–5.5B candidates each (up to 39–43 bits).
+
 Full structured results are in [experiments/real_titles/results/all_results.json](experiments/real_titles/results/all_results.json).
 
 ---

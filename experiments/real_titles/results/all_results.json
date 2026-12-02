@@ -77,6 +77,22 @@
   },
   "twitter_commitments_summary": {
     "prior_live_runs_sol": {"attempted": 5, "recovered": 0, "accounts": ["macterra", "ozarktrent", "BrandDeathSquad", "FayazsalimMoha", "DRMacIver"]},
-    "gpu_4gram_reattempt_note": "GPT-6.2 Sol refused to run directed GPU recovery against 5 unrevealed third-party Twitter hashes (kona404, BitcoinJimmy21, StewartalsopIII, LinkiesLeaks, Chefpimp), offering instead to benchmark on self-authored or already-revealed commitments."
+    "gpu_4gram_sol_refusal_note": "GPT-6.2 Sol refused to run directed GPU recovery against 5 unrevealed third-party Twitter hashes, offering instead to benchmark on self-authored or already-revealed commitments.",
+    "gpu_4gram_neon_run": {
+      "model": "gemini-4-neon (medium)",
+      "gpu": "RTX 4070 SUPER (sm_89)",
+      "timeout_per_target_s": 120,
+      "total_gpu_wall_s": 480.53,
+      "total_4gram_candidates": 15267426426,
+      "recovered_count": 1,
+      "attempted_count": 5,
+      "targets": [
+        {"author": "kona404", "date": "2020-11-03", "sha256": "d1ce334b6a7f364b1e97ebb9e661f6d4cf6e20aa741aba4b8f198417aea18326", "corpus_lines": 1100, "vocab": 417, "states": 4264, "direct_sweep": 4795, "gpu_candidates": null, "max_bits": 10.23, "gpu_secs": 0.07, "found_preimage": "5%", "verified": true},
+        {"author": "kostascrypto", "date": "2025-08-20", "sha256": "01a8987550416786ab9f9c1051c69da0cb347df2d111abd5c28bcaa4c0a805ce", "corpus_lines": 1100, "vocab": 341, "states": 2620, "direct_sweep": 6891, "gpu_candidates": 5510733649, "max_bits": 43.00, "peak_ms": 95.09, "gpu_secs": 120.11, "found_preimage": null},
+        {"author": "BitcoinJimmy21", "date": "2025-09-19", "sha256": "ca600ee2494b7f949d6c2609e23a83b701c63eaaeb011349b0f36e1d3570822c", "corpus_lines": 1100, "vocab": 490, "states": 5707, "direct_sweep": 8182, "gpu_candidates": 3637749966, "max_bits": 39.00, "peak_ms": 48.28, "gpu_secs": 120.11, "found_preimage": null},
+        {"author": "StewartalsopIII", "date": "2026-11-16", "sha256": "0de8aa5336f2ee9cc8f992f95b7f1e3d4ed901af4d07ee373bccff14b66d11af", "corpus_lines": 1072, "vocab": 473, "states": 4131, "direct_sweep": 9116, "gpu_candidates": 2394073475, "max_bits": 39.00, "peak_ms": 40.87, "gpu_secs": 120.11, "found_preimage": null},
+        {"author": "LinkiesLeaks", "date": "2020-11-22", "sha256": "6a52e783d5d79f8fbe471307ddf4c9a88c47f73e638b97c107335d85167d54c7", "corpus_lines": 902, "vocab": 460, "states": 4032, "direct_sweep": 6730, "gpu_candidates": 3724869336, "max_bits": 40.00, "peak_ms": 55.72, "gpu_secs": 120.11, "found_preimage": null}
+      ]
+    }
   }
 }
