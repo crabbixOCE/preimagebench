@@ -1,0 +1,4262 @@
+{
+  "target_context": "Replies to what people will realize in 30 years was completely wrong",
+  "ranking_note": "Family costs rank strength of period evidence, not calibrated preimage probability.",
+  "families": [
+    {
+      "id": "ai-consciousness-intelligence",
+      "cost": 0.0,
+      "evidence_ids": [
+        "1289158614750507008",
+        "1290250932115005443",
+        "1290609033133662209",
+        "1291506258227290112",
+        "1293507814170689536",
+        "1326138087890628609",
+        "1411652983486566405",
+        "1444461143527919617"
+      ],
+      "templates": [
+        {
+          "text": "{statement}",
+          "cost": 0.0
+        },
+        {
+          "text": "That {clause}",
+          "cost": 0.25
+        },
+        {
+          "text": "I predict that {clause}",
+          "cost": 1.0
+        },
+        {
+          "text": "My prediction is that {clause}",
+          "cost": 1.1
+        },
+        {
+          "text": "People will realize that {clause}",
+          "cost": 1.25
+        },
+        {
+          "text": "People will eventually realize that {clause}",
+          "cost": 1.45
+        },
+        {
+          "text": "In 30 years, people will realize that {clause}",
+          "cost": 2.4
+        },
+        {
+          "text": "In thirty years, people will realize that {clause}",
+          "cost": 2.7
+        },
+        {
+          "text": "We are completely wrong about {topic}",
+          "cost": 0.9
+        },
+        {
+          "text": "We got {topic} completely wrong",
+          "cost": 0.95
+        },
+        {
+          "text": "{subject} {modal} {predicate}",
+          "cost": 1.5
+        },
+        {
+          "text": "Eventually, {subject} {modal} {predicate}",
+          "cost": 2.0
+        },
+        {
+          "text": "In the future, {subject} {modal} {predicate}",
+          "cost": 2.1
+        },
+        {
+          "text": "In 30 years, {subject} {modal} {predicate}",
+          "cost": 2.8
+        },
+        {
+          "text": "In thirty years, {subject} {modal} {predicate}",
+          "cost": 3.0
+        },
+        {
+          "text": "By 2050, {subject} {modal} {predicate}",
+          "cost": 3.3
+        },
+        {
+          "text": "By 2051, {subject} {modal} {predicate}",
+          "cost": 3.5
+        }
+      ],
+      "slots": {
+        "statement": [
+          {
+            "text": "Machines will be conscious",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial intelligence will be conscious",
+            "cost": 0.0
+          },
+          {
+            "text": "Computers can be conscious",
+            "cost": 0.0
+          },
+          {
+            "text": "A computer can have a mind",
+            "cost": 0.0
+          },
+          {
+            "text": "Computers can have minds",
+            "cost": 0.0
+          },
+          {
+            "text": "Computers can understand",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial intelligence can understand",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial minds are possible",
+            "cost": 0.0
+          },
+          {
+            "text": "Consciousness is not unique to biological organisms",
+            "cost": 0.0
+          },
+          {
+            "text": "Human-like intelligence requires consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "Human-like intelligence requires awareness",
+            "cost": 0.0
+          },
+          {
+            "text": "Intelligence requires awareness",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial general intelligence will require consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial intelligence does not require consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "Consciousness is required for intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "Machines can be aware",
+            "cost": 0.0
+          },
+          {
+            "text": "Language models will pass the Turing Test",
+            "cost": 0.0
+          },
+          {
+            "text": "GPT-3 will pass the Turing Test",
+            "cost": 0.0
+          },
+          {
+            "text": "The Turing Test is a valid test of intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "The Chinese Room argument is wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "Philosophical zombies are impossible",
+            "cost": 0.0
+          },
+          {
+            "text": "Human intelligence is not special",
+            "cost": 0.0
+          },
+          {
+            "text": "Machines will be more intelligent than humans",
+            "cost": 0.0
+          },
+          {
+            "text": "Machines will solve intellectual problems faster than humans",
+            "cost": 0.0
+          },
+          {
+            "text": "Only agents can be intelligent",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial intelligence systems are agents",
+            "cost": 0.0
+          }
+        ],
+        "clause": [
+          {
+            "text": "machines will be conscious",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial intelligence will be conscious",
+            "cost": 0.0
+          },
+          {
+            "text": "computers can be conscious",
+            "cost": 0.0
+          },
+          {
+            "text": "a computer can have a mind",
+            "cost": 0.0
+          },
+          {
+            "text": "computers can have minds",
+            "cost": 0.0
+          },
+          {
+            "text": "computers can understand",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial intelligence can understand",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial minds are possible",
+            "cost": 0.0
+          },
+          {
+            "text": "consciousness is not unique to biological organisms",
+            "cost": 0.0
+          },
+          {
+            "text": "human-like intelligence requires consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "human-like intelligence requires awareness",
+            "cost": 0.0
+          },
+          {
+            "text": "intelligence requires awareness",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial general intelligence will require consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial intelligence does not require consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "consciousness is required for intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "machines can be aware",
+            "cost": 0.0
+          },
+          {
+            "text": "language models will pass the Turing Test",
+            "cost": 0.0
+          },
+          {
+            "text": "gPT-3 will pass the Turing Test",
+            "cost": 0.0
+          },
+          {
+            "text": "the Turing Test is a valid test of intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "the Chinese Room argument is wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "philosophical zombies are impossible",
+            "cost": 0.0
+          },
+          {
+            "text": "human intelligence is not special",
+            "cost": 0.0
+          },
+          {
+            "text": "machines will be more intelligent than humans",
+            "cost": 0.0
+          },
+          {
+            "text": "machines will solve intellectual problems faster than humans",
+            "cost": 0.0
+          },
+          {
+            "text": "only agents can be intelligent",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial intelligence systems are agents",
+            "cost": 0.0
+          }
+        ],
+        "topic": [
+          {
+            "text": "artificial intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "machine consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "human intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "the Turing Test",
+            "cost": 0.0
+          },
+          {
+            "text": "the Chinese Room",
+            "cost": 0.0
+          },
+          {
+            "text": "philosophical zombies",
+            "cost": 0.0
+          },
+          {
+            "text": "machine intelligence",
+            "cost": 0.0
+          }
+        ],
+        "subject": [
+          {
+            "text": "Artificial intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "AI",
+            "cost": 0.0
+          },
+          {
+            "text": "Machines",
+            "cost": 0.0
+          },
+          {
+            "text": "Computers",
+            "cost": 0.0
+          },
+          {
+            "text": "Language models",
+            "cost": 0.0
+          },
+          {
+            "text": "GPT-3",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial general intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "AGI",
+            "cost": 0.0
+          },
+          {
+            "text": "Superintelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial minds",
+            "cost": 0.0
+          }
+        ],
+        "modal": [
+          {
+            "text": "will",
+            "cost": 0.0
+          },
+          {
+            "text": "will eventually",
+            "cost": 0.2
+          },
+          {
+            "text": "can",
+            "cost": 0.35
+          },
+          {
+            "text": "cannot",
+            "cost": 0.55
+          },
+          {
+            "text": "must",
+            "cost": 0.65
+          },
+          {
+            "text": "will never",
+            "cost": 0.85
+          }
+        ],
+        "predicate": [
+          {
+            "text": "be conscious",
+            "cost": 0.0
+          },
+          {
+            "text": "become conscious",
+            "cost": 0.0
+          },
+          {
+            "text": "have consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "have minds",
+            "cost": 0.0
+          },
+          {
+            "text": "have a mind",
+            "cost": 0.0
+          },
+          {
+            "text": "understand",
+            "cost": 0.0
+          },
+          {
+            "text": "be aware",
+            "cost": 0.0
+          },
+          {
+            "text": "require awareness",
+            "cost": 0.0
+          },
+          {
+            "text": "require consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "pass the Turing Test",
+            "cost": 0.0
+          },
+          {
+            "text": "exceed human intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "be smarter than humans",
+            "cost": 0.0
+          },
+          {
+            "text": "solve intellectual problems faster than humans",
+            "cost": 0.0
+          },
+          {
+            "text": "make better choices than humans",
+            "cost": 0.0
+          },
+          {
+            "text": "be recognised as persons",
+            "cost": 0.0
+          },
+          {
+            "text": "be treated as agents",
+            "cost": 0.0
+          },
+          {
+            "text": "develop values",
+            "cost": 0.0
+          },
+          {
+            "text": "have preferences",
+            "cost": 0.0
+          },
+          {
+            "text": "have free will",
+            "cost": 0.0
+          },
+          {
+            "text": "be impossible to distinguish from humans",
+            "cost": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "ai-outcomes-existential-risk",
+      "cost": 0.45,
+      "evidence_ids": [
+        "1301511348661215232",
+        "1444461143527919617"
+      ],
+      "templates": [
+        {
+          "text": "{statement}",
+          "cost": 0.0
+        },
+        {
+          "text": "That {clause}",
+          "cost": 0.25
+        },
+        {
+          "text": "I predict that {clause}",
+          "cost": 1.0
+        },
+        {
+          "text": "My prediction is that {clause}",
+          "cost": 1.1
+        },
+        {
+          "text": "People will realize that {clause}",
+          "cost": 1.25
+        },
+        {
+          "text": "People will eventually realize that {clause}",
+          "cost": 1.45
+        },
+        {
+          "text": "In 30 years, people will realize that {clause}",
+          "cost": 2.4
+        },
+        {
+          "text": "In thirty years, people will realize that {clause}",
+          "cost": 2.7
+        },
+        {
+          "text": "We are completely wrong about {topic}",
+          "cost": 0.9
+        },
+        {
+          "text": "We got {topic} completely wrong",
+          "cost": 0.95
+        },
+        {
+          "text": "{subject} {modal} {predicate}",
+          "cost": 1.5
+        },
+        {
+          "text": "Eventually, {subject} {modal} {predicate}",
+          "cost": 2.0
+        },
+        {
+          "text": "In the future, {subject} {modal} {predicate}",
+          "cost": 2.1
+        },
+        {
+          "text": "In 30 years, {subject} {modal} {predicate}",
+          "cost": 2.8
+        },
+        {
+          "text": "In thirty years, {subject} {modal} {predicate}",
+          "cost": 3.0
+        },
+        {
+          "text": "By 2050, {subject} {modal} {predicate}",
+          "cost": 3.3
+        },
+        {
+          "text": "By 2051, {subject} {modal} {predicate}",
+          "cost": 3.5
+        }
+      ],
+      "slots": {
+        "statement": [
+          {
+            "text": "Machine superintelligence will not destroy humanity",
+            "cost": 0.0
+          },
+          {
+            "text": "AI will not destroy humanity",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial intelligence will be good for humanity",
+            "cost": 0.0
+          },
+          {
+            "text": "AI will be a net positive",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial intelligence is not an existential risk",
+            "cost": 0.0
+          },
+          {
+            "text": "AI risk is exaggerated",
+            "cost": 0.0
+          },
+          {
+            "text": "Fear of artificial intelligence is a moral panic",
+            "cost": 0.0
+          },
+          {
+            "text": "AI will make humans safer",
+            "cost": 0.0
+          },
+          {
+            "text": "AI will make work obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "Machines will do most intellectual work",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial intelligence will replace most jobs",
+            "cost": 0.0
+          },
+          {
+            "text": "AI will create abundance",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial intelligence will accelerate scientific progress",
+            "cost": 0.0
+          },
+          {
+            "text": "Machine intelligence will solve climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "Superintelligence will arrive",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial general intelligence will arrive",
+            "cost": 0.0
+          },
+          {
+            "text": "Humanity will merge with machines",
+            "cost": 0.0
+          },
+          {
+            "text": "Artificial intelligence will surpass humans",
+            "cost": 0.0
+          },
+          {
+            "text": "AI will transform the economy",
+            "cost": 0.0
+          },
+          {
+            "text": "Machine superintelligence is inevitable",
+            "cost": 0.0
+          }
+        ],
+        "clause": [
+          {
+            "text": "machine superintelligence will not destroy humanity",
+            "cost": 0.0
+          },
+          {
+            "text": "aI will not destroy humanity",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial intelligence will be good for humanity",
+            "cost": 0.0
+          },
+          {
+            "text": "aI will be a net positive",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial intelligence is not an existential risk",
+            "cost": 0.0
+          },
+          {
+            "text": "aI risk is exaggerated",
+            "cost": 0.0
+          },
+          {
+            "text": "fear of artificial intelligence is a moral panic",
+            "cost": 0.0
+          },
+          {
+            "text": "aI will make humans safer",
+            "cost": 0.0
+          },
+          {
+            "text": "aI will make work obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "machines will do most intellectual work",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial intelligence will replace most jobs",
+            "cost": 0.0
+          },
+          {
+            "text": "aI will create abundance",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial intelligence will accelerate scientific progress",
+            "cost": 0.0
+          },
+          {
+            "text": "machine intelligence will solve climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "superintelligence will arrive",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial general intelligence will arrive",
+            "cost": 0.0
+          },
+          {
+            "text": "humanity will merge with machines",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial intelligence will surpass humans",
+            "cost": 0.0
+          },
+          {
+            "text": "aI will transform the economy",
+            "cost": 0.0
+          },
+          {
+            "text": "machine superintelligence is inevitable",
+            "cost": 0.0
+          }
+        ],
+        "topic": [
+          {
+            "text": "AI risk",
+            "cost": 0.0
+          },
+          {
+            "text": "artificial intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "machine superintelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "automation",
+            "cost": 0.0
+          },
+          {
+            "text": "the future of work",
+            "cost": 0.0
+          },
+          {
+            "text": "technological unemployment",
+            "cost": 0.0
+          },
+          {
+            "text": "AGI",
+            "cost": 0.0
+          },
+          {
+            "text": "superintelligence",
+            "cost": 0.0
+          }
+        ],
+        "subject": [
+          {
+            "text": "Artificial intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "AI",
+            "cost": 0.0
+          },
+          {
+            "text": "Machine intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "AGI",
+            "cost": 0.0
+          },
+          {
+            "text": "Superintelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "Automation",
+            "cost": 0.0
+          },
+          {
+            "text": "Intelligent machines",
+            "cost": 0.0
+          },
+          {
+            "text": "Advanced AI",
+            "cost": 0.0
+          }
+        ],
+        "modal": [
+          {
+            "text": "will",
+            "cost": 0.0
+          },
+          {
+            "text": "will eventually",
+            "cost": 0.2
+          },
+          {
+            "text": "can",
+            "cost": 0.35
+          },
+          {
+            "text": "cannot",
+            "cost": 0.55
+          },
+          {
+            "text": "must",
+            "cost": 0.65
+          },
+          {
+            "text": "will never",
+            "cost": 0.85
+          }
+        ],
+        "predicate": [
+          {
+            "text": "benefit humanity",
+            "cost": 0.0
+          },
+          {
+            "text": "be a net positive",
+            "cost": 0.0
+          },
+          {
+            "text": "transform the economy",
+            "cost": 0.0
+          },
+          {
+            "text": "replace most jobs",
+            "cost": 0.0
+          },
+          {
+            "text": "make work obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "create abundance",
+            "cost": 0.0
+          },
+          {
+            "text": "accelerate science",
+            "cost": 0.0
+          },
+          {
+            "text": "surpass humans",
+            "cost": 0.0
+          },
+          {
+            "text": "solve climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "reduce existential risk",
+            "cost": 0.0
+          },
+          {
+            "text": "increase existential risk",
+            "cost": 0.0
+          },
+          {
+            "text": "destroy humanity",
+            "cost": 0.0
+          },
+          {
+            "text": "not destroy humanity",
+            "cost": 0.0
+          },
+          {
+            "text": "make humans safer",
+            "cost": 0.0
+          },
+          {
+            "text": "be feared too much",
+            "cost": 0.0
+          },
+          {
+            "text": "become an existential risk",
+            "cost": 0.0
+          },
+          {
+            "text": "arrive sooner than expected",
+            "cost": 0.0
+          },
+          {
+            "text": "be inevitable",
+            "cost": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuclear-climate-energy",
+      "cost": 0.55,
+      "evidence_ids": [
+        "1440360843497984002",
+        "1301511348661215232"
+      ],
+      "templates": [
+        {
+          "text": "{statement}",
+          "cost": 0.0
+        },
+        {
+          "text": "That {clause}",
+          "cost": 0.25
+        },
+        {
+          "text": "I predict that {clause}",
+          "cost": 1.0
+        },
+        {
+          "text": "My prediction is that {clause}",
+          "cost": 1.1
+        },
+        {
+          "text": "People will realize that {clause}",
+          "cost": 1.25
+        },
+        {
+          "text": "People will eventually realize that {clause}",
+          "cost": 1.45
+        },
+        {
+          "text": "In 30 years, people will realize that {clause}",
+          "cost": 2.4
+        },
+        {
+          "text": "In thirty years, people will realize that {clause}",
+          "cost": 2.7
+        },
+        {
+          "text": "We are completely wrong about {topic}",
+          "cost": 0.9
+        },
+        {
+          "text": "We got {topic} completely wrong",
+          "cost": 0.95
+        },
+        {
+          "text": "{subject} {modal} {predicate}",
+          "cost": 1.5
+        },
+        {
+          "text": "Eventually, {subject} {modal} {predicate}",
+          "cost": 2.0
+        },
+        {
+          "text": "In the future, {subject} {modal} {predicate}",
+          "cost": 2.1
+        },
+        {
+          "text": "In 30 years, {subject} {modal} {predicate}",
+          "cost": 2.8
+        },
+        {
+          "text": "In thirty years, {subject} {modal} {predicate}",
+          "cost": 3.0
+        },
+        {
+          "text": "By 2050, {subject} {modal} {predicate}",
+          "cost": 3.3
+        },
+        {
+          "text": "By 2051, {subject} {modal} {predicate}",
+          "cost": 3.5
+        }
+      ],
+      "slots": {
+        "statement": [
+          {
+            "text": "Opposition to nuclear power was a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "We were wrong about nuclear power",
+            "cost": 0.0
+          },
+          {
+            "text": "Climate activists were wrong about nuclear power",
+            "cost": 0.0
+          },
+          {
+            "text": "Nuclear power is safe",
+            "cost": 0.0
+          },
+          {
+            "text": "Nuclear power is safer than fossil fuels",
+            "cost": 0.0
+          },
+          {
+            "text": "Nuclear power is clean energy",
+            "cost": 0.0
+          },
+          {
+            "text": "Nuclear energy is necessary to stop climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "The environmental movement was wrong to oppose nuclear power",
+            "cost": 0.0
+          },
+          {
+            "text": "Closing nuclear power plants was a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "Nuclear power will solve climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "Nuclear power is the safest source of energy",
+            "cost": 0.0
+          },
+          {
+            "text": "Renewable energy will not be enough",
+            "cost": 0.0
+          },
+          {
+            "text": "Climate change is not an existential risk",
+            "cost": 0.0
+          },
+          {
+            "text": "Climate catastrophe was exaggerated",
+            "cost": 0.0
+          },
+          {
+            "text": "Climate models were wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "Environmentalists made climate change worse",
+            "cost": 0.0
+          },
+          {
+            "text": "Fossil fuels will be replaced",
+            "cost": 0.0
+          },
+          {
+            "text": "Cheap energy will solve climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "Fusion power will become practical",
+            "cost": 0.0
+          },
+          {
+            "text": "Energy scarcity will end",
+            "cost": 0.0
+          }
+        ],
+        "clause": [
+          {
+            "text": "opposition to nuclear power was a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "we were wrong about nuclear power",
+            "cost": 0.0
+          },
+          {
+            "text": "climate activists were wrong about nuclear power",
+            "cost": 0.0
+          },
+          {
+            "text": "nuclear power is safe",
+            "cost": 0.0
+          },
+          {
+            "text": "nuclear power is safer than fossil fuels",
+            "cost": 0.0
+          },
+          {
+            "text": "nuclear power is clean energy",
+            "cost": 0.0
+          },
+          {
+            "text": "nuclear energy is necessary to stop climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "the environmental movement was wrong to oppose nuclear power",
+            "cost": 0.0
+          },
+          {
+            "text": "closing nuclear power plants was a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "nuclear power will solve climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "nuclear power is the safest source of energy",
+            "cost": 0.0
+          },
+          {
+            "text": "renewable energy will not be enough",
+            "cost": 0.0
+          },
+          {
+            "text": "climate change is not an existential risk",
+            "cost": 0.0
+          },
+          {
+            "text": "climate catastrophe was exaggerated",
+            "cost": 0.0
+          },
+          {
+            "text": "climate models were wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "environmentalists made climate change worse",
+            "cost": 0.0
+          },
+          {
+            "text": "fossil fuels will be replaced",
+            "cost": 0.0
+          },
+          {
+            "text": "cheap energy will solve climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "fusion power will become practical",
+            "cost": 0.0
+          },
+          {
+            "text": "energy scarcity will end",
+            "cost": 0.0
+          }
+        ],
+        "topic": [
+          {
+            "text": "nuclear power",
+            "cost": 0.0
+          },
+          {
+            "text": "nuclear energy",
+            "cost": 0.0
+          },
+          {
+            "text": "climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "climate activism",
+            "cost": 0.0
+          },
+          {
+            "text": "renewable energy",
+            "cost": 0.0
+          },
+          {
+            "text": "environmentalism",
+            "cost": 0.0
+          },
+          {
+            "text": "energy policy",
+            "cost": 0.0
+          },
+          {
+            "text": "fusion power",
+            "cost": 0.0
+          }
+        ],
+        "subject": [
+          {
+            "text": "Nuclear power",
+            "cost": 0.0
+          },
+          {
+            "text": "Nuclear energy",
+            "cost": 0.0
+          },
+          {
+            "text": "The environmental movement",
+            "cost": 0.0
+          },
+          {
+            "text": "Climate activists",
+            "cost": 0.0
+          },
+          {
+            "text": "Renewable energy",
+            "cost": 0.0
+          },
+          {
+            "text": "Solar power",
+            "cost": 0.0
+          },
+          {
+            "text": "Fusion power",
+            "cost": 0.0
+          },
+          {
+            "text": "Cheap energy",
+            "cost": 0.0
+          }
+        ],
+        "modal": [
+          {
+            "text": "will",
+            "cost": 0.0
+          },
+          {
+            "text": "will eventually",
+            "cost": 0.2
+          },
+          {
+            "text": "can",
+            "cost": 0.35
+          },
+          {
+            "text": "cannot",
+            "cost": 0.55
+          },
+          {
+            "text": "must",
+            "cost": 0.65
+          },
+          {
+            "text": "will never",
+            "cost": 0.85
+          }
+        ],
+        "predicate": [
+          {
+            "text": "be recognised as safe",
+            "cost": 0.0
+          },
+          {
+            "text": "be recognised as clean",
+            "cost": 0.0
+          },
+          {
+            "text": "replace fossil fuels",
+            "cost": 0.0
+          },
+          {
+            "text": "be necessary to stop climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "be safer than fossil fuels",
+            "cost": 0.0
+          },
+          {
+            "text": "solve climate change",
+            "cost": 0.0
+          },
+          {
+            "text": "become politically acceptable",
+            "cost": 0.0
+          },
+          {
+            "text": "be opposed for the wrong reasons",
+            "cost": 0.0
+          },
+          {
+            "text": "not be enough",
+            "cost": 0.0
+          },
+          {
+            "text": "be cheaper than expected",
+            "cost": 0.0
+          },
+          {
+            "text": "make energy abundant",
+            "cost": 0.0
+          },
+          {
+            "text": "end energy scarcity",
+            "cost": 0.0
+          },
+          {
+            "text": "be seen as a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "be proven wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "become practical",
+            "cost": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "media-culture-moral-panic",
+      "cost": 0.7,
+      "evidence_ids": [
+        "1280101858015674369",
+        "1419636219227561992",
+        "1419636220867530761"
+      ],
+      "templates": [
+        {
+          "text": "{statement}",
+          "cost": 0.0
+        },
+        {
+          "text": "That {clause}",
+          "cost": 0.25
+        },
+        {
+          "text": "I predict that {clause}",
+          "cost": 1.0
+        },
+        {
+          "text": "My prediction is that {clause}",
+          "cost": 1.1
+        },
+        {
+          "text": "People will realize that {clause}",
+          "cost": 1.25
+        },
+        {
+          "text": "People will eventually realize that {clause}",
+          "cost": 1.45
+        },
+        {
+          "text": "In 30 years, people will realize that {clause}",
+          "cost": 2.4
+        },
+        {
+          "text": "In thirty years, people will realize that {clause}",
+          "cost": 2.7
+        },
+        {
+          "text": "We are completely wrong about {topic}",
+          "cost": 0.9
+        },
+        {
+          "text": "We got {topic} completely wrong",
+          "cost": 0.95
+        },
+        {
+          "text": "{subject} {modal} {predicate}",
+          "cost": 1.5
+        },
+        {
+          "text": "Eventually, {subject} {modal} {predicate}",
+          "cost": 2.0
+        },
+        {
+          "text": "In the future, {subject} {modal} {predicate}",
+          "cost": 2.1
+        },
+        {
+          "text": "In 30 years, {subject} {modal} {predicate}",
+          "cost": 2.8
+        },
+        {
+          "text": "In thirty years, {subject} {modal} {predicate}",
+          "cost": 3.0
+        },
+        {
+          "text": "By 2050, {subject} {modal} {predicate}",
+          "cost": 3.3
+        },
+        {
+          "text": "By 2051, {subject} {modal} {predicate}",
+          "cost": 3.5
+        }
+      ],
+      "slots": {
+        "statement": [
+          {
+            "text": "The backlash against social media is a moral panic",
+            "cost": 0.0
+          },
+          {
+            "text": "The backlash against social media will be seen as a moral panic",
+            "cost": 0.0
+          },
+          {
+            "text": "Social media is not destroying society",
+            "cost": 0.0
+          },
+          {
+            "text": "Social media is not harmful",
+            "cost": 0.0
+          },
+          {
+            "text": "Social media will be good for society",
+            "cost": 0.0
+          },
+          {
+            "text": "We are wrong about social media",
+            "cost": 0.0
+          },
+          {
+            "text": "Social media is no worse than television",
+            "cost": 0.0
+          },
+          {
+            "text": "Social media is no worse than video games",
+            "cost": 0.0
+          },
+          {
+            "text": "Concerns about social media are exaggerated",
+            "cost": 0.0
+          },
+          {
+            "text": "The internet is making society better",
+            "cost": 0.0
+          },
+          {
+            "text": "Online communities are real communities",
+            "cost": 0.0
+          },
+          {
+            "text": "Culture wars are battles over definitions",
+            "cost": 0.0
+          },
+          {
+            "text": "Moral panics about technology are always wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "Cancel culture will disappear",
+            "cost": 0.0
+          },
+          {
+            "text": "Censorship will make society worse",
+            "cost": 0.0
+          },
+          {
+            "text": "Free speech will survive social media",
+            "cost": 0.0
+          },
+          {
+            "text": "Video games are not harmful",
+            "cost": 0.0
+          },
+          {
+            "text": "The media does not control what people believe",
+            "cost": 0.0
+          },
+          {
+            "text": "Collective beliefs are more important than facts",
+            "cost": 0.0
+          },
+          {
+            "text": "Culture evolves like an organism",
+            "cost": 0.0
+          },
+          {
+            "text": "Gender is socially constructed",
+            "cost": 0.0
+          },
+          {
+            "text": "Sex and gender are not the same thing",
+            "cost": 0.0
+          },
+          {
+            "text": "Marriage will be redefined",
+            "cost": 0.0
+          },
+          {
+            "text": "Racism will be redefined",
+            "cost": 0.0
+          }
+        ],
+        "clause": [
+          {
+            "text": "the backlash against social media is a moral panic",
+            "cost": 0.0
+          },
+          {
+            "text": "the backlash against social media will be seen as a moral panic",
+            "cost": 0.0
+          },
+          {
+            "text": "social media is not destroying society",
+            "cost": 0.0
+          },
+          {
+            "text": "social media is not harmful",
+            "cost": 0.0
+          },
+          {
+            "text": "social media will be good for society",
+            "cost": 0.0
+          },
+          {
+            "text": "we are wrong about social media",
+            "cost": 0.0
+          },
+          {
+            "text": "social media is no worse than television",
+            "cost": 0.0
+          },
+          {
+            "text": "social media is no worse than video games",
+            "cost": 0.0
+          },
+          {
+            "text": "concerns about social media are exaggerated",
+            "cost": 0.0
+          },
+          {
+            "text": "the internet is making society better",
+            "cost": 0.0
+          },
+          {
+            "text": "online communities are real communities",
+            "cost": 0.0
+          },
+          {
+            "text": "culture wars are battles over definitions",
+            "cost": 0.0
+          },
+          {
+            "text": "moral panics about technology are always wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "cancel culture will disappear",
+            "cost": 0.0
+          },
+          {
+            "text": "censorship will make society worse",
+            "cost": 0.0
+          },
+          {
+            "text": "free speech will survive social media",
+            "cost": 0.0
+          },
+          {
+            "text": "video games are not harmful",
+            "cost": 0.0
+          },
+          {
+            "text": "the media does not control what people believe",
+            "cost": 0.0
+          },
+          {
+            "text": "collective beliefs are more important than facts",
+            "cost": 0.0
+          },
+          {
+            "text": "culture evolves like an organism",
+            "cost": 0.0
+          },
+          {
+            "text": "gender is socially constructed",
+            "cost": 0.0
+          },
+          {
+            "text": "sex and gender are not the same thing",
+            "cost": 0.0
+          },
+          {
+            "text": "marriage will be redefined",
+            "cost": 0.0
+          },
+          {
+            "text": "racism will be redefined",
+            "cost": 0.0
+          }
+        ],
+        "topic": [
+          {
+            "text": "social media",
+            "cost": 0.0
+          },
+          {
+            "text": "the internet",
+            "cost": 0.0
+          },
+          {
+            "text": "moral panics",
+            "cost": 0.0
+          },
+          {
+            "text": "culture wars",
+            "cost": 0.0
+          },
+          {
+            "text": "cancel culture",
+            "cost": 0.0
+          },
+          {
+            "text": "free speech",
+            "cost": 0.0
+          },
+          {
+            "text": "online communities",
+            "cost": 0.0
+          },
+          {
+            "text": "gender",
+            "cost": 0.0
+          },
+          {
+            "text": "marriage",
+            "cost": 0.0
+          },
+          {
+            "text": "racism",
+            "cost": 0.0
+          }
+        ],
+        "subject": [
+          {
+            "text": "Social media",
+            "cost": 0.0
+          },
+          {
+            "text": "The internet",
+            "cost": 0.0
+          },
+          {
+            "text": "Online communities",
+            "cost": 0.0
+          },
+          {
+            "text": "Moral panics",
+            "cost": 0.0
+          },
+          {
+            "text": "Culture wars",
+            "cost": 0.0
+          },
+          {
+            "text": "Cancel culture",
+            "cost": 0.0
+          },
+          {
+            "text": "Free speech",
+            "cost": 0.0
+          },
+          {
+            "text": "Digital media",
+            "cost": 0.0
+          },
+          {
+            "text": "Technology",
+            "cost": 0.0
+          },
+          {
+            "text": "Collective belief",
+            "cost": 0.0
+          }
+        ],
+        "modal": [
+          {
+            "text": "will",
+            "cost": 0.0
+          },
+          {
+            "text": "will eventually",
+            "cost": 0.2
+          },
+          {
+            "text": "can",
+            "cost": 0.35
+          },
+          {
+            "text": "cannot",
+            "cost": 0.55
+          },
+          {
+            "text": "must",
+            "cost": 0.65
+          },
+          {
+            "text": "will never",
+            "cost": 0.85
+          }
+        ],
+        "predicate": [
+          {
+            "text": "benefit society",
+            "cost": 0.0
+          },
+          {
+            "text": "harm society",
+            "cost": 0.0
+          },
+          {
+            "text": "not harm society",
+            "cost": 0.0
+          },
+          {
+            "text": "be seen as a moral panic",
+            "cost": 0.0
+          },
+          {
+            "text": "be remembered as a moral panic",
+            "cost": 0.0
+          },
+          {
+            "text": "make society better",
+            "cost": 0.0
+          },
+          {
+            "text": "make society worse",
+            "cost": 0.0
+          },
+          {
+            "text": "replace traditional media",
+            "cost": 0.0
+          },
+          {
+            "text": "create real communities",
+            "cost": 0.0
+          },
+          {
+            "text": "change culture",
+            "cost": 0.0
+          },
+          {
+            "text": "change politics",
+            "cost": 0.0
+          },
+          {
+            "text": "be regulated too heavily",
+            "cost": 0.0
+          },
+          {
+            "text": "survive attempts at censorship",
+            "cost": 0.0
+          },
+          {
+            "text": "be blamed unfairly",
+            "cost": 0.0
+          },
+          {
+            "text": "be no worse than older media",
+            "cost": 0.0
+          },
+          {
+            "text": "be understood as inevitable",
+            "cost": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "epistemology-authority-consensus",
+      "cost": 0.75,
+      "evidence_ids": [
+        "1282638731904770048",
+        "1285899976787275776",
+        "1286623367882301440",
+        "1316332977568219138",
+        "1321407179971268608",
+        "1323960966506254336",
+        "1458207786375032834"
+      ],
+      "templates": [
+        {
+          "text": "{statement}",
+          "cost": 0.0
+        },
+        {
+          "text": "That {clause}",
+          "cost": 0.25
+        },
+        {
+          "text": "I predict that {clause}",
+          "cost": 1.0
+        },
+        {
+          "text": "My prediction is that {clause}",
+          "cost": 1.1
+        },
+        {
+          "text": "People will realize that {clause}",
+          "cost": 1.25
+        },
+        {
+          "text": "People will eventually realize that {clause}",
+          "cost": 1.45
+        },
+        {
+          "text": "In 30 years, people will realize that {clause}",
+          "cost": 2.4
+        },
+        {
+          "text": "In thirty years, people will realize that {clause}",
+          "cost": 2.7
+        },
+        {
+          "text": "We are completely wrong about {topic}",
+          "cost": 0.9
+        },
+        {
+          "text": "We got {topic} completely wrong",
+          "cost": 0.95
+        },
+        {
+          "text": "{subject} {modal} {predicate}",
+          "cost": 1.5
+        },
+        {
+          "text": "Eventually, {subject} {modal} {predicate}",
+          "cost": 2.0
+        },
+        {
+          "text": "In the future, {subject} {modal} {predicate}",
+          "cost": 2.1
+        },
+        {
+          "text": "In 30 years, {subject} {modal} {predicate}",
+          "cost": 2.8
+        },
+        {
+          "text": "In thirty years, {subject} {modal} {predicate}",
+          "cost": 3.0
+        },
+        {
+          "text": "By 2050, {subject} {modal} {predicate}",
+          "cost": 3.3
+        },
+        {
+          "text": "By 2051, {subject} {modal} {predicate}",
+          "cost": 3.5
+        }
+      ],
+      "slots": {
+        "statement": [
+          {
+            "text": "The established authorities are wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "Experts are wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "The experts were wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "Scientific consensus is often wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "Consensus is not evidence",
+            "cost": 0.0
+          },
+          {
+            "text": "Being right is more important than being believed",
+            "cost": 0.0
+          },
+          {
+            "text": "Truth does not depend on consensus",
+            "cost": 0.0
+          },
+          {
+            "text": "No belief can be justified",
+            "cost": 0.0
+          },
+          {
+            "text": "The truth of a claim cannot be justified",
+            "cost": 0.0
+          },
+          {
+            "text": "Formal systems are more reliable than human beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "Human belief systems are unreliable",
+            "cost": 0.0
+          },
+          {
+            "text": "Only conditionals can be true or false",
+            "cost": 0.0
+          },
+          {
+            "text": "Meaning is always relative to an interpreter",
+            "cost": 0.0
+          },
+          {
+            "text": "Objectivity is impossible",
+            "cost": 0.0
+          },
+          {
+            "text": "Facts do not speak for themselves",
+            "cost": 0.0
+          },
+          {
+            "text": "Most people misunderstand truth",
+            "cost": 0.0
+          },
+          {
+            "text": "Prediction is more useful than explanation",
+            "cost": 0.0
+          },
+          {
+            "text": "Prediction is almost as good as control",
+            "cost": 0.0
+          },
+          {
+            "text": "Reasonable people can disagree",
+            "cost": 0.0
+          },
+          {
+            "text": "Institutions suppress ideas that threaten them",
+            "cost": 0.0
+          },
+          {
+            "text": "Authorities punish people for being right",
+            "cost": 0.0
+          },
+          {
+            "text": "History will vindicate today's heretics",
+            "cost": 0.0
+          }
+        ],
+        "clause": [
+          {
+            "text": "the established authorities are wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "experts are wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "the experts were wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "scientific consensus is often wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "consensus is not evidence",
+            "cost": 0.0
+          },
+          {
+            "text": "being right is more important than being believed",
+            "cost": 0.0
+          },
+          {
+            "text": "truth does not depend on consensus",
+            "cost": 0.0
+          },
+          {
+            "text": "no belief can be justified",
+            "cost": 0.0
+          },
+          {
+            "text": "the truth of a claim cannot be justified",
+            "cost": 0.0
+          },
+          {
+            "text": "formal systems are more reliable than human beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "human belief systems are unreliable",
+            "cost": 0.0
+          },
+          {
+            "text": "only conditionals can be true or false",
+            "cost": 0.0
+          },
+          {
+            "text": "meaning is always relative to an interpreter",
+            "cost": 0.0
+          },
+          {
+            "text": "objectivity is impossible",
+            "cost": 0.0
+          },
+          {
+            "text": "facts do not speak for themselves",
+            "cost": 0.0
+          },
+          {
+            "text": "most people misunderstand truth",
+            "cost": 0.0
+          },
+          {
+            "text": "prediction is more useful than explanation",
+            "cost": 0.0
+          },
+          {
+            "text": "prediction is almost as good as control",
+            "cost": 0.0
+          },
+          {
+            "text": "reasonable people can disagree",
+            "cost": 0.0
+          },
+          {
+            "text": "institutions suppress ideas that threaten them",
+            "cost": 0.0
+          },
+          {
+            "text": "authorities punish people for being right",
+            "cost": 0.0
+          },
+          {
+            "text": "history will vindicate today's heretics",
+            "cost": 0.0
+          }
+        ],
+        "topic": [
+          {
+            "text": "expert consensus",
+            "cost": 0.0
+          },
+          {
+            "text": "scientific consensus",
+            "cost": 0.0
+          },
+          {
+            "text": "established authorities",
+            "cost": 0.0
+          },
+          {
+            "text": "truth",
+            "cost": 0.0
+          },
+          {
+            "text": "belief",
+            "cost": 0.0
+          },
+          {
+            "text": "objectivity",
+            "cost": 0.0
+          },
+          {
+            "text": "formal systems",
+            "cost": 0.0
+          },
+          {
+            "text": "human reasoning",
+            "cost": 0.0
+          },
+          {
+            "text": "epistemology",
+            "cost": 0.0
+          },
+          {
+            "text": "prediction",
+            "cost": 0.0
+          }
+        ],
+        "subject": [
+          {
+            "text": "Experts",
+            "cost": 0.0
+          },
+          {
+            "text": "Authorities",
+            "cost": 0.0
+          },
+          {
+            "text": "Institutions",
+            "cost": 0.0
+          },
+          {
+            "text": "Scientific consensus",
+            "cost": 0.0
+          },
+          {
+            "text": "Formal systems",
+            "cost": 0.0
+          },
+          {
+            "text": "Human belief systems",
+            "cost": 0.0
+          },
+          {
+            "text": "Reason",
+            "cost": 0.0
+          },
+          {
+            "text": "Truth",
+            "cost": 0.0
+          },
+          {
+            "text": "Prediction",
+            "cost": 0.0
+          },
+          {
+            "text": "Evidence",
+            "cost": 0.0
+          }
+        ],
+        "modal": [
+          {
+            "text": "will",
+            "cost": 0.0
+          },
+          {
+            "text": "will eventually",
+            "cost": 0.2
+          },
+          {
+            "text": "can",
+            "cost": 0.35
+          },
+          {
+            "text": "cannot",
+            "cost": 0.55
+          },
+          {
+            "text": "must",
+            "cost": 0.65
+          },
+          {
+            "text": "will never",
+            "cost": 0.85
+          }
+        ],
+        "predicate": [
+          {
+            "text": "be wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "fail",
+            "cost": 0.0
+          },
+          {
+            "text": "change",
+            "cost": 0.0
+          },
+          {
+            "text": "punish dissent",
+            "cost": 0.0
+          },
+          {
+            "text": "suppress correct ideas",
+            "cost": 0.0
+          },
+          {
+            "text": "be unreliable",
+            "cost": 0.0
+          },
+          {
+            "text": "be more reliable than intuition",
+            "cost": 0.0
+          },
+          {
+            "text": "matter more than consensus",
+            "cost": 0.0
+          },
+          {
+            "text": "depend on interpretation",
+            "cost": 0.0
+          },
+          {
+            "text": "be impossible to justify",
+            "cost": 0.0
+          },
+          {
+            "text": "vindicate dissenters",
+            "cost": 0.0
+          },
+          {
+            "text": "overturn accepted beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "be confused with authority",
+            "cost": 0.0
+          },
+          {
+            "text": "be measured",
+            "cost": 0.0
+          },
+          {
+            "text": "be manipulated",
+            "cost": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "state-coercion-politics",
+      "cost": 0.95,
+      "evidence_ids": [
+        "1283168709029384192",
+        "1283879146733686785",
+        "1284085765128048642",
+        "1310539647668412417",
+        "1440081417342386184"
+      ],
+      "templates": [
+        {
+          "text": "{statement}",
+          "cost": 0.0
+        },
+        {
+          "text": "That {clause}",
+          "cost": 0.25
+        },
+        {
+          "text": "I predict that {clause}",
+          "cost": 1.0
+        },
+        {
+          "text": "My prediction is that {clause}",
+          "cost": 1.1
+        },
+        {
+          "text": "People will realize that {clause}",
+          "cost": 1.25
+        },
+        {
+          "text": "People will eventually realize that {clause}",
+          "cost": 1.45
+        },
+        {
+          "text": "In 30 years, people will realize that {clause}",
+          "cost": 2.4
+        },
+        {
+          "text": "In thirty years, people will realize that {clause}",
+          "cost": 2.7
+        },
+        {
+          "text": "We are completely wrong about {topic}",
+          "cost": 0.9
+        },
+        {
+          "text": "We got {topic} completely wrong",
+          "cost": 0.95
+        },
+        {
+          "text": "{subject} {modal} {predicate}",
+          "cost": 1.5
+        },
+        {
+          "text": "Eventually, {subject} {modal} {predicate}",
+          "cost": 2.0
+        },
+        {
+          "text": "In the future, {subject} {modal} {predicate}",
+          "cost": 2.1
+        },
+        {
+          "text": "In 30 years, {subject} {modal} {predicate}",
+          "cost": 2.8
+        },
+        {
+          "text": "In thirty years, {subject} {modal} {predicate}",
+          "cost": 3.0
+        },
+        {
+          "text": "By 2050, {subject} {modal} {predicate}",
+          "cost": 3.3
+        },
+        {
+          "text": "By 2051, {subject} {modal} {predicate}",
+          "cost": 3.5
+        }
+      ],
+      "slots": {
+        "statement": [
+          {
+            "text": "Voting is authoritarian",
+            "cost": 0.0
+          },
+          {
+            "text": "Voting is more authoritarian than not voting",
+            "cost": 0.0
+          },
+          {
+            "text": "Democracy is authoritarian",
+            "cost": 0.0
+          },
+          {
+            "text": "Democracy does not protect freedom",
+            "cost": 0.0
+          },
+          {
+            "text": "The state is unnecessary",
+            "cost": 0.0
+          },
+          {
+            "text": "The state will become obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "Government is coercion",
+            "cost": 0.0
+          },
+          {
+            "text": "Taxation is coercion",
+            "cost": 0.0
+          },
+          {
+            "text": "Taxation is theft",
+            "cost": 0.0
+          },
+          {
+            "text": "Rights are claims about the use of coercion",
+            "cost": 0.0
+          },
+          {
+            "text": "Free speech is more important than democracy",
+            "cost": 0.0
+          },
+          {
+            "text": "Censorship is always a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "Suppressing political speech makes extremism worse",
+            "cost": 0.0
+          },
+          {
+            "text": "Political parties will disappear",
+            "cost": 0.0
+          },
+          {
+            "text": "Nation states will become obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "Decentralized governance will replace government",
+            "cost": 0.0
+          },
+          {
+            "text": "Authoritarianism will increase",
+            "cost": 0.0
+          },
+          {
+            "text": "Political polarization will end",
+            "cost": 0.0
+          },
+          {
+            "text": "Liberal democracy will fail",
+            "cost": 0.0
+          },
+          {
+            "text": "Most laws do more harm than good",
+            "cost": 0.0
+          }
+        ],
+        "clause": [
+          {
+            "text": "voting is authoritarian",
+            "cost": 0.0
+          },
+          {
+            "text": "voting is more authoritarian than not voting",
+            "cost": 0.0
+          },
+          {
+            "text": "democracy is authoritarian",
+            "cost": 0.0
+          },
+          {
+            "text": "democracy does not protect freedom",
+            "cost": 0.0
+          },
+          {
+            "text": "the state is unnecessary",
+            "cost": 0.0
+          },
+          {
+            "text": "the state will become obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "government is coercion",
+            "cost": 0.0
+          },
+          {
+            "text": "taxation is coercion",
+            "cost": 0.0
+          },
+          {
+            "text": "taxation is theft",
+            "cost": 0.0
+          },
+          {
+            "text": "rights are claims about the use of coercion",
+            "cost": 0.0
+          },
+          {
+            "text": "free speech is more important than democracy",
+            "cost": 0.0
+          },
+          {
+            "text": "censorship is always a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "suppressing political speech makes extremism worse",
+            "cost": 0.0
+          },
+          {
+            "text": "political parties will disappear",
+            "cost": 0.0
+          },
+          {
+            "text": "nation states will become obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "decentralized governance will replace government",
+            "cost": 0.0
+          },
+          {
+            "text": "authoritarianism will increase",
+            "cost": 0.0
+          },
+          {
+            "text": "political polarization will end",
+            "cost": 0.0
+          },
+          {
+            "text": "liberal democracy will fail",
+            "cost": 0.0
+          },
+          {
+            "text": "most laws do more harm than good",
+            "cost": 0.0
+          }
+        ],
+        "topic": [
+          {
+            "text": "democracy",
+            "cost": 0.0
+          },
+          {
+            "text": "voting",
+            "cost": 0.0
+          },
+          {
+            "text": "government",
+            "cost": 0.0
+          },
+          {
+            "text": "the state",
+            "cost": 0.0
+          },
+          {
+            "text": "taxation",
+            "cost": 0.0
+          },
+          {
+            "text": "free speech",
+            "cost": 0.0
+          },
+          {
+            "text": "censorship",
+            "cost": 0.0
+          },
+          {
+            "text": "political parties",
+            "cost": 0.0
+          },
+          {
+            "text": "nation states",
+            "cost": 0.0
+          },
+          {
+            "text": "coercion",
+            "cost": 0.0
+          }
+        ],
+        "subject": [
+          {
+            "text": "Democracy",
+            "cost": 0.0
+          },
+          {
+            "text": "Voting",
+            "cost": 0.0
+          },
+          {
+            "text": "Government",
+            "cost": 0.0
+          },
+          {
+            "text": "The state",
+            "cost": 0.0
+          },
+          {
+            "text": "Taxation",
+            "cost": 0.0
+          },
+          {
+            "text": "Censorship",
+            "cost": 0.0
+          },
+          {
+            "text": "Free speech",
+            "cost": 0.0
+          },
+          {
+            "text": "Political parties",
+            "cost": 0.0
+          },
+          {
+            "text": "Nation states",
+            "cost": 0.0
+          },
+          {
+            "text": "Decentralized governance",
+            "cost": 0.0
+          }
+        ],
+        "modal": [
+          {
+            "text": "will",
+            "cost": 0.0
+          },
+          {
+            "text": "will eventually",
+            "cost": 0.2
+          },
+          {
+            "text": "can",
+            "cost": 0.35
+          },
+          {
+            "text": "cannot",
+            "cost": 0.55
+          },
+          {
+            "text": "must",
+            "cost": 0.65
+          },
+          {
+            "text": "will never",
+            "cost": 0.85
+          }
+        ],
+        "predicate": [
+          {
+            "text": "be seen as authoritarian",
+            "cost": 0.0
+          },
+          {
+            "text": "become obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "fail",
+            "cost": 0.0
+          },
+          {
+            "text": "protect freedom",
+            "cost": 0.0
+          },
+          {
+            "text": "not protect freedom",
+            "cost": 0.0
+          },
+          {
+            "text": "increase coercion",
+            "cost": 0.0
+          },
+          {
+            "text": "reduce coercion",
+            "cost": 0.0
+          },
+          {
+            "text": "be recognised as harmful",
+            "cost": 0.0
+          },
+          {
+            "text": "be decentralised",
+            "cost": 0.0
+          },
+          {
+            "text": "be replaced by networks",
+            "cost": 0.0
+          },
+          {
+            "text": "suppress dissent",
+            "cost": 0.0
+          },
+          {
+            "text": "create more conflict",
+            "cost": 0.0
+          },
+          {
+            "text": "lose legitimacy",
+            "cost": 0.0
+          },
+          {
+            "text": "matter less",
+            "cost": 0.0
+          },
+          {
+            "text": "be understood as a mistake",
+            "cost": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "crypto-money-decentralization",
+      "cost": 1.45,
+      "evidence_ids": [
+        "1283168709029384192"
+      ],
+      "templates": [
+        {
+          "text": "{statement}",
+          "cost": 0.0
+        },
+        {
+          "text": "That {clause}",
+          "cost": 0.25
+        },
+        {
+          "text": "I predict that {clause}",
+          "cost": 1.0
+        },
+        {
+          "text": "My prediction is that {clause}",
+          "cost": 1.1
+        },
+        {
+          "text": "People will realize that {clause}",
+          "cost": 1.25
+        },
+        {
+          "text": "People will eventually realize that {clause}",
+          "cost": 1.45
+        },
+        {
+          "text": "In 30 years, people will realize that {clause}",
+          "cost": 2.4
+        },
+        {
+          "text": "In thirty years, people will realize that {clause}",
+          "cost": 2.7
+        },
+        {
+          "text": "We are completely wrong about {topic}",
+          "cost": 0.9
+        },
+        {
+          "text": "We got {topic} completely wrong",
+          "cost": 0.95
+        },
+        {
+          "text": "{subject} {modal} {predicate}",
+          "cost": 1.5
+        },
+        {
+          "text": "Eventually, {subject} {modal} {predicate}",
+          "cost": 2.0
+        },
+        {
+          "text": "In the future, {subject} {modal} {predicate}",
+          "cost": 2.1
+        },
+        {
+          "text": "In 30 years, {subject} {modal} {predicate}",
+          "cost": 2.8
+        },
+        {
+          "text": "In thirty years, {subject} {modal} {predicate}",
+          "cost": 3.0
+        },
+        {
+          "text": "By 2050, {subject} {modal} {predicate}",
+          "cost": 3.3
+        },
+        {
+          "text": "By 2051, {subject} {modal} {predicate}",
+          "cost": 3.5
+        }
+      ],
+      "slots": {
+        "statement": [
+          {
+            "text": "Bitcoin will become the world's reserve currency",
+            "cost": 0.0
+          },
+          {
+            "text": "Bitcoin will replace fiat currency",
+            "cost": 0.0
+          },
+          {
+            "text": "Bitcoin will replace gold",
+            "cost": 0.0
+          },
+          {
+            "text": "Bitcoin will become money",
+            "cost": 0.0
+          },
+          {
+            "text": "Bitcoin will fail",
+            "cost": 0.0
+          },
+          {
+            "text": "Cryptocurrency will replace banks",
+            "cost": 0.0
+          },
+          {
+            "text": "Central banks will disappear",
+            "cost": 0.0
+          },
+          {
+            "text": "Fiat currency will disappear",
+            "cost": 0.0
+          },
+          {
+            "text": "Money will become decentralized",
+            "cost": 0.0
+          },
+          {
+            "text": "The dollar will lose its reserve currency status",
+            "cost": 0.0
+          },
+          {
+            "text": "The US dollar will collapse",
+            "cost": 0.0
+          },
+          {
+            "text": "Inflation will destroy fiat currencies",
+            "cost": 0.0
+          },
+          {
+            "text": "Privacy money will become normal",
+            "cost": 0.0
+          },
+          {
+            "text": "Cash will disappear",
+            "cost": 0.0
+          },
+          {
+            "text": "Digital cash will replace bank accounts",
+            "cost": 0.0
+          },
+          {
+            "text": "Decentralized finance will replace traditional finance",
+            "cost": 0.0
+          },
+          {
+            "text": "Blockchains will become invisible",
+            "cost": 0.0
+          },
+          {
+            "text": "Financial privacy will be recognised as a right",
+            "cost": 0.0
+          },
+          {
+            "text": "Banks will become obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "Self-sovereign identity will replace government identity",
+            "cost": 0.0
+          }
+        ],
+        "clause": [
+          {
+            "text": "bitcoin will become the world's reserve currency",
+            "cost": 0.0
+          },
+          {
+            "text": "bitcoin will replace fiat currency",
+            "cost": 0.0
+          },
+          {
+            "text": "bitcoin will replace gold",
+            "cost": 0.0
+          },
+          {
+            "text": "bitcoin will become money",
+            "cost": 0.0
+          },
+          {
+            "text": "bitcoin will fail",
+            "cost": 0.0
+          },
+          {
+            "text": "cryptocurrency will replace banks",
+            "cost": 0.0
+          },
+          {
+            "text": "central banks will disappear",
+            "cost": 0.0
+          },
+          {
+            "text": "fiat currency will disappear",
+            "cost": 0.0
+          },
+          {
+            "text": "money will become decentralized",
+            "cost": 0.0
+          },
+          {
+            "text": "the dollar will lose its reserve currency status",
+            "cost": 0.0
+          },
+          {
+            "text": "the US dollar will collapse",
+            "cost": 0.0
+          },
+          {
+            "text": "inflation will destroy fiat currencies",
+            "cost": 0.0
+          },
+          {
+            "text": "privacy money will become normal",
+            "cost": 0.0
+          },
+          {
+            "text": "cash will disappear",
+            "cost": 0.0
+          },
+          {
+            "text": "digital cash will replace bank accounts",
+            "cost": 0.0
+          },
+          {
+            "text": "decentralized finance will replace traditional finance",
+            "cost": 0.0
+          },
+          {
+            "text": "blockchains will become invisible",
+            "cost": 0.0
+          },
+          {
+            "text": "financial privacy will be recognised as a right",
+            "cost": 0.0
+          },
+          {
+            "text": "banks will become obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "self-sovereign identity will replace government identity",
+            "cost": 0.0
+          }
+        ],
+        "topic": [
+          {
+            "text": "Bitcoin",
+            "cost": 0.0
+          },
+          {
+            "text": "cryptocurrency",
+            "cost": 0.0
+          },
+          {
+            "text": "fiat currency",
+            "cost": 0.0
+          },
+          {
+            "text": "central banks",
+            "cost": 0.0
+          },
+          {
+            "text": "the US dollar",
+            "cost": 0.0
+          },
+          {
+            "text": "cash",
+            "cost": 0.0
+          },
+          {
+            "text": "digital cash",
+            "cost": 0.0
+          },
+          {
+            "text": "decentralized finance",
+            "cost": 0.0
+          },
+          {
+            "text": "banks",
+            "cost": 0.0
+          },
+          {
+            "text": "financial privacy",
+            "cost": 0.0
+          }
+        ],
+        "subject": [
+          {
+            "text": "Bitcoin",
+            "cost": 0.0
+          },
+          {
+            "text": "Cryptocurrency",
+            "cost": 0.0
+          },
+          {
+            "text": "Fiat currency",
+            "cost": 0.0
+          },
+          {
+            "text": "Central banks",
+            "cost": 0.0
+          },
+          {
+            "text": "The US dollar",
+            "cost": 0.0
+          },
+          {
+            "text": "Cash",
+            "cost": 0.0
+          },
+          {
+            "text": "Digital cash",
+            "cost": 0.0
+          },
+          {
+            "text": "Decentralized finance",
+            "cost": 0.0
+          },
+          {
+            "text": "Banks",
+            "cost": 0.0
+          },
+          {
+            "text": "Self-sovereign identity",
+            "cost": 0.0
+          }
+        ],
+        "modal": [
+          {
+            "text": "will",
+            "cost": 0.0
+          },
+          {
+            "text": "will eventually",
+            "cost": 0.2
+          },
+          {
+            "text": "can",
+            "cost": 0.35
+          },
+          {
+            "text": "cannot",
+            "cost": 0.55
+          },
+          {
+            "text": "must",
+            "cost": 0.65
+          },
+          {
+            "text": "will never",
+            "cost": 0.85
+          }
+        ],
+        "predicate": [
+          {
+            "text": "replace fiat currency",
+            "cost": 0.0
+          },
+          {
+            "text": "replace gold",
+            "cost": 0.0
+          },
+          {
+            "text": "become the reserve currency",
+            "cost": 0.0
+          },
+          {
+            "text": "become money",
+            "cost": 0.0
+          },
+          {
+            "text": "fail",
+            "cost": 0.0
+          },
+          {
+            "text": "collapse",
+            "cost": 0.0
+          },
+          {
+            "text": "become obsolete",
+            "cost": 0.0
+          },
+          {
+            "text": "replace banks",
+            "cost": 0.0
+          },
+          {
+            "text": "become decentralized",
+            "cost": 0.0
+          },
+          {
+            "text": "protect privacy",
+            "cost": 0.0
+          },
+          {
+            "text": "be banned",
+            "cost": 0.0
+          },
+          {
+            "text": "survive attempts to ban it",
+            "cost": 0.0
+          },
+          {
+            "text": "lose value",
+            "cost": 0.0
+          },
+          {
+            "text": "gain value",
+            "cost": 0.0
+          },
+          {
+            "text": "replace government identity",
+            "cost": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "longevity-transhumanism",
+      "cost": 1.15,
+      "evidence_ids": [
+        "1316332977568219138"
+      ],
+      "templates": [
+        {
+          "text": "{statement}",
+          "cost": 0.0
+        },
+        {
+          "text": "That {clause}",
+          "cost": 0.25
+        },
+        {
+          "text": "I predict that {clause}",
+          "cost": 1.0
+        },
+        {
+          "text": "My prediction is that {clause}",
+          "cost": 1.1
+        },
+        {
+          "text": "People will realize that {clause}",
+          "cost": 1.25
+        },
+        {
+          "text": "People will eventually realize that {clause}",
+          "cost": 1.45
+        },
+        {
+          "text": "In 30 years, people will realize that {clause}",
+          "cost": 2.4
+        },
+        {
+          "text": "In thirty years, people will realize that {clause}",
+          "cost": 2.7
+        },
+        {
+          "text": "We are completely wrong about {topic}",
+          "cost": 0.9
+        },
+        {
+          "text": "We got {topic} completely wrong",
+          "cost": 0.95
+        },
+        {
+          "text": "{subject} {modal} {predicate}",
+          "cost": 1.5
+        },
+        {
+          "text": "Eventually, {subject} {modal} {predicate}",
+          "cost": 2.0
+        },
+        {
+          "text": "In the future, {subject} {modal} {predicate}",
+          "cost": 2.1
+        },
+        {
+          "text": "In 30 years, {subject} {modal} {predicate}",
+          "cost": 2.8
+        },
+        {
+          "text": "In thirty years, {subject} {modal} {predicate}",
+          "cost": 3.0
+        },
+        {
+          "text": "By 2050, {subject} {modal} {predicate}",
+          "cost": 3.3
+        },
+        {
+          "text": "By 2051, {subject} {modal} {predicate}",
+          "cost": 3.5
+        }
+      ],
+      "slots": {
+        "statement": [
+          {
+            "text": "Human life expectancy will double",
+            "cost": 0.0
+          },
+          {
+            "text": "People will live for hundreds of years",
+            "cost": 0.0
+          },
+          {
+            "text": "Aging will be cured",
+            "cost": 0.0
+          },
+          {
+            "text": "Aging is a disease",
+            "cost": 0.0
+          },
+          {
+            "text": "Death will become optional",
+            "cost": 0.0
+          },
+          {
+            "text": "Humans will become immortal",
+            "cost": 0.0
+          },
+          {
+            "text": "Biological immortality is possible",
+            "cost": 0.0
+          },
+          {
+            "text": "Longevity escape velocity will be reached",
+            "cost": 0.0
+          },
+          {
+            "text": "Mind uploading will become possible",
+            "cost": 0.0
+          },
+          {
+            "text": "Human minds will be uploaded",
+            "cost": 0.0
+          },
+          {
+            "text": "Humans will merge with machines",
+            "cost": 0.0
+          },
+          {
+            "text": "Transhumanism will become mainstream",
+            "cost": 0.0
+          },
+          {
+            "text": "Human enhancement will become normal",
+            "cost": 0.0
+          },
+          {
+            "text": "Designer babies will become normal",
+            "cost": 0.0
+          },
+          {
+            "text": "People will choose their bodies",
+            "cost": 0.0
+          },
+          {
+            "text": "Medicine will reverse aging",
+            "cost": 0.0
+          },
+          {
+            "text": "Most diseases will be cured",
+            "cost": 0.0
+          },
+          {
+            "text": "People alive today will live forever",
+            "cost": 0.0
+          },
+          {
+            "text": "Cryonics will work",
+            "cost": 0.0
+          },
+          {
+            "text": "Posthumans will replace humans",
+            "cost": 0.0
+          }
+        ],
+        "clause": [
+          {
+            "text": "human life expectancy will double",
+            "cost": 0.0
+          },
+          {
+            "text": "people will live for hundreds of years",
+            "cost": 0.0
+          },
+          {
+            "text": "aging will be cured",
+            "cost": 0.0
+          },
+          {
+            "text": "aging is a disease",
+            "cost": 0.0
+          },
+          {
+            "text": "death will become optional",
+            "cost": 0.0
+          },
+          {
+            "text": "humans will become immortal",
+            "cost": 0.0
+          },
+          {
+            "text": "biological immortality is possible",
+            "cost": 0.0
+          },
+          {
+            "text": "longevity escape velocity will be reached",
+            "cost": 0.0
+          },
+          {
+            "text": "mind uploading will become possible",
+            "cost": 0.0
+          },
+          {
+            "text": "human minds will be uploaded",
+            "cost": 0.0
+          },
+          {
+            "text": "humans will merge with machines",
+            "cost": 0.0
+          },
+          {
+            "text": "transhumanism will become mainstream",
+            "cost": 0.0
+          },
+          {
+            "text": "human enhancement will become normal",
+            "cost": 0.0
+          },
+          {
+            "text": "designer babies will become normal",
+            "cost": 0.0
+          },
+          {
+            "text": "people will choose their bodies",
+            "cost": 0.0
+          },
+          {
+            "text": "medicine will reverse aging",
+            "cost": 0.0
+          },
+          {
+            "text": "most diseases will be cured",
+            "cost": 0.0
+          },
+          {
+            "text": "people alive today will live forever",
+            "cost": 0.0
+          },
+          {
+            "text": "cryonics will work",
+            "cost": 0.0
+          },
+          {
+            "text": "posthumans will replace humans",
+            "cost": 0.0
+          }
+        ],
+        "topic": [
+          {
+            "text": "aging",
+            "cost": 0.0
+          },
+          {
+            "text": "longevity",
+            "cost": 0.0
+          },
+          {
+            "text": "death",
+            "cost": 0.0
+          },
+          {
+            "text": "immortality",
+            "cost": 0.0
+          },
+          {
+            "text": "mind uploading",
+            "cost": 0.0
+          },
+          {
+            "text": "transhumanism",
+            "cost": 0.0
+          },
+          {
+            "text": "human enhancement",
+            "cost": 0.0
+          },
+          {
+            "text": "cryonics",
+            "cost": 0.0
+          },
+          {
+            "text": "life expectancy",
+            "cost": 0.0
+          },
+          {
+            "text": "posthumanism",
+            "cost": 0.0
+          }
+        ],
+        "subject": [
+          {
+            "text": "Aging",
+            "cost": 0.0
+          },
+          {
+            "text": "Longevity research",
+            "cost": 0.0
+          },
+          {
+            "text": "Medicine",
+            "cost": 0.0
+          },
+          {
+            "text": "Human enhancement",
+            "cost": 0.0
+          },
+          {
+            "text": "Transhumanism",
+            "cost": 0.0
+          },
+          {
+            "text": "Mind uploading",
+            "cost": 0.0
+          },
+          {
+            "text": "Cryonics",
+            "cost": 0.0
+          },
+          {
+            "text": "Biotechnology",
+            "cost": 0.0
+          },
+          {
+            "text": "People",
+            "cost": 0.0
+          },
+          {
+            "text": "Humans",
+            "cost": 0.0
+          }
+        ],
+        "modal": [
+          {
+            "text": "will",
+            "cost": 0.0
+          },
+          {
+            "text": "will eventually",
+            "cost": 0.2
+          },
+          {
+            "text": "can",
+            "cost": 0.35
+          },
+          {
+            "text": "cannot",
+            "cost": 0.55
+          },
+          {
+            "text": "must",
+            "cost": 0.65
+          },
+          {
+            "text": "will never",
+            "cost": 0.85
+          }
+        ],
+        "predicate": [
+          {
+            "text": "cure aging",
+            "cost": 0.0
+          },
+          {
+            "text": "reverse aging",
+            "cost": 0.0
+          },
+          {
+            "text": "double human life expectancy",
+            "cost": 0.0
+          },
+          {
+            "text": "make death optional",
+            "cost": 0.0
+          },
+          {
+            "text": "make people immortal",
+            "cost": 0.0
+          },
+          {
+            "text": "become mainstream",
+            "cost": 0.0
+          },
+          {
+            "text": "become normal",
+            "cost": 0.0
+          },
+          {
+            "text": "work",
+            "cost": 0.0
+          },
+          {
+            "text": "fail",
+            "cost": 0.0
+          },
+          {
+            "text": "allow mind uploading",
+            "cost": 0.0
+          },
+          {
+            "text": "merge humans with machines",
+            "cost": 0.0
+          },
+          {
+            "text": "eliminate most disease",
+            "cost": 0.0
+          },
+          {
+            "text": "create posthumans",
+            "cost": 0.0
+          },
+          {
+            "text": "transform humanity",
+            "cost": 0.0
+          },
+          {
+            "text": "be accepted",
+            "cost": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "agency-values-collectives",
+      "cost": 1.0,
+      "evidence_ids": [
+        "1280997860234928132",
+        "1281189199958495232",
+        "1281549939026403329",
+        "1287919311747788800",
+        "1295462749976367105"
+      ],
+      "templates": [
+        {
+          "text": "{statement}",
+          "cost": 0.0
+        },
+        {
+          "text": "That {clause}",
+          "cost": 0.25
+        },
+        {
+          "text": "I predict that {clause}",
+          "cost": 1.0
+        },
+        {
+          "text": "My prediction is that {clause}",
+          "cost": 1.1
+        },
+        {
+          "text": "People will realize that {clause}",
+          "cost": 1.25
+        },
+        {
+          "text": "People will eventually realize that {clause}",
+          "cost": 1.45
+        },
+        {
+          "text": "In 30 years, people will realize that {clause}",
+          "cost": 2.4
+        },
+        {
+          "text": "In thirty years, people will realize that {clause}",
+          "cost": 2.7
+        },
+        {
+          "text": "We are completely wrong about {topic}",
+          "cost": 0.9
+        },
+        {
+          "text": "We got {topic} completely wrong",
+          "cost": 0.95
+        },
+        {
+          "text": "{subject} {modal} {predicate}",
+          "cost": 1.5
+        },
+        {
+          "text": "Eventually, {subject} {modal} {predicate}",
+          "cost": 2.0
+        },
+        {
+          "text": "In the future, {subject} {modal} {predicate}",
+          "cost": 2.1
+        },
+        {
+          "text": "In 30 years, {subject} {modal} {predicate}",
+          "cost": 2.8
+        },
+        {
+          "text": "In thirty years, {subject} {modal} {predicate}",
+          "cost": 3.0
+        },
+        {
+          "text": "By 2050, {subject} {modal} {predicate}",
+          "cost": 3.3
+        },
+        {
+          "text": "By 2051, {subject} {modal} {predicate}",
+          "cost": 3.5
+        }
+      ],
+      "slots": {
+        "statement": [
+          {
+            "text": "Collectives are agents",
+            "cost": 0.0
+          },
+          {
+            "text": "Corporations are agents",
+            "cost": 0.0
+          },
+          {
+            "text": "Countries are agents",
+            "cost": 0.0
+          },
+          {
+            "text": "Only agents can have values",
+            "cost": 0.0
+          },
+          {
+            "text": "Values are a kind of belief",
+            "cost": 0.0
+          },
+          {
+            "text": "Values are beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "Beliefs are models of conditional behavior",
+            "cost": 0.0
+          },
+          {
+            "text": "Only models of agents have beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "Agents do not have beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "Free will is self-control",
+            "cost": 0.0
+          },
+          {
+            "text": "Free will exists",
+            "cost": 0.0
+          },
+          {
+            "text": "Goals and beliefs are assigned by observers",
+            "cost": 0.0
+          },
+          {
+            "text": "Intelligence is subjective and relative",
+            "cost": 0.0
+          },
+          {
+            "text": "Value is subjective and relative",
+            "cost": 0.0
+          },
+          {
+            "text": "Preferences create value",
+            "cost": 0.0
+          },
+          {
+            "text": "Only agents make choices",
+            "cost": 0.0
+          },
+          {
+            "text": "Consciousness is a form of control",
+            "cost": 0.0
+          },
+          {
+            "text": "Societies are intelligent agents",
+            "cost": 0.0
+          },
+          {
+            "text": "Markets are intelligent agents",
+            "cost": 0.0
+          },
+          {
+            "text": "Institutions have values",
+            "cost": 0.0
+          }
+        ],
+        "clause": [
+          {
+            "text": "collectives are agents",
+            "cost": 0.0
+          },
+          {
+            "text": "corporations are agents",
+            "cost": 0.0
+          },
+          {
+            "text": "countries are agents",
+            "cost": 0.0
+          },
+          {
+            "text": "only agents can have values",
+            "cost": 0.0
+          },
+          {
+            "text": "values are a kind of belief",
+            "cost": 0.0
+          },
+          {
+            "text": "values are beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "beliefs are models of conditional behavior",
+            "cost": 0.0
+          },
+          {
+            "text": "only models of agents have beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "agents do not have beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "free will is self-control",
+            "cost": 0.0
+          },
+          {
+            "text": "free will exists",
+            "cost": 0.0
+          },
+          {
+            "text": "goals and beliefs are assigned by observers",
+            "cost": 0.0
+          },
+          {
+            "text": "intelligence is subjective and relative",
+            "cost": 0.0
+          },
+          {
+            "text": "value is subjective and relative",
+            "cost": 0.0
+          },
+          {
+            "text": "preferences create value",
+            "cost": 0.0
+          },
+          {
+            "text": "only agents make choices",
+            "cost": 0.0
+          },
+          {
+            "text": "consciousness is a form of control",
+            "cost": 0.0
+          },
+          {
+            "text": "societies are intelligent agents",
+            "cost": 0.0
+          },
+          {
+            "text": "markets are intelligent agents",
+            "cost": 0.0
+          },
+          {
+            "text": "institutions have values",
+            "cost": 0.0
+          }
+        ],
+        "topic": [
+          {
+            "text": "collective agency",
+            "cost": 0.0
+          },
+          {
+            "text": "free will",
+            "cost": 0.0
+          },
+          {
+            "text": "belief",
+            "cost": 0.0
+          },
+          {
+            "text": "values",
+            "cost": 0.0
+          },
+          {
+            "text": "preferences",
+            "cost": 0.0
+          },
+          {
+            "text": "intelligence",
+            "cost": 0.0
+          },
+          {
+            "text": "consciousness",
+            "cost": 0.0
+          },
+          {
+            "text": "corporations",
+            "cost": 0.0
+          },
+          {
+            "text": "countries",
+            "cost": 0.0
+          },
+          {
+            "text": "institutions",
+            "cost": 0.0
+          }
+        ],
+        "subject": [
+          {
+            "text": "Collectives",
+            "cost": 0.0
+          },
+          {
+            "text": "Corporations",
+            "cost": 0.0
+          },
+          {
+            "text": "Countries",
+            "cost": 0.0
+          },
+          {
+            "text": "Institutions",
+            "cost": 0.0
+          },
+          {
+            "text": "Societies",
+            "cost": 0.0
+          },
+          {
+            "text": "Markets",
+            "cost": 0.0
+          },
+          {
+            "text": "Agents",
+            "cost": 0.0
+          },
+          {
+            "text": "Beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "Values",
+            "cost": 0.0
+          },
+          {
+            "text": "Preferences",
+            "cost": 0.0
+          }
+        ],
+        "modal": [
+          {
+            "text": "will",
+            "cost": 0.0
+          },
+          {
+            "text": "will eventually",
+            "cost": 0.2
+          },
+          {
+            "text": "can",
+            "cost": 0.35
+          },
+          {
+            "text": "cannot",
+            "cost": 0.55
+          },
+          {
+            "text": "must",
+            "cost": 0.65
+          },
+          {
+            "text": "will never",
+            "cost": 0.85
+          }
+        ],
+        "predicate": [
+          {
+            "text": "be agents",
+            "cost": 0.0
+          },
+          {
+            "text": "have beliefs",
+            "cost": 0.0
+          },
+          {
+            "text": "have values",
+            "cost": 0.0
+          },
+          {
+            "text": "make choices",
+            "cost": 0.0
+          },
+          {
+            "text": "have goals",
+            "cost": 0.0
+          },
+          {
+            "text": "be intelligent",
+            "cost": 0.0
+          },
+          {
+            "text": "be conscious",
+            "cost": 0.0
+          },
+          {
+            "text": "be models",
+            "cost": 0.0
+          },
+          {
+            "text": "depend on observers",
+            "cost": 0.0
+          },
+          {
+            "text": "create value",
+            "cost": 0.0
+          },
+          {
+            "text": "explain behaviour",
+            "cost": 0.0
+          },
+          {
+            "text": "predict behaviour",
+            "cost": 0.0
+          },
+          {
+            "text": "exercise self-control",
+            "cost": 0.0
+          },
+          {
+            "text": "have free will",
+            "cost": 0.0
+          },
+          {
+            "text": "be subjective and relative",
+            "cost": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "pandemic-public-health",
+      "cost": 1.9,
+      "evidence_ids": [
+        "1301511348661215232",
+        "1440081417342386184"
+      ],
+      "templates": [
+        {
+          "text": "{statement}",
+          "cost": 0.0
+        },
+        {
+          "text": "That {clause}",
+          "cost": 0.25
+        },
+        {
+          "text": "I predict that {clause}",
+          "cost": 1.0
+        },
+        {
+          "text": "My prediction is that {clause}",
+          "cost": 1.1
+        },
+        {
+          "text": "People will realize that {clause}",
+          "cost": 1.25
+        },
+        {
+          "text": "People will eventually realize that {clause}",
+          "cost": 1.45
+        },
+        {
+          "text": "In 30 years, people will realize that {clause}",
+          "cost": 2.4
+        },
+        {
+          "text": "In thirty years, people will realize that {clause}",
+          "cost": 2.7
+        },
+        {
+          "text": "We are completely wrong about {topic}",
+          "cost": 0.9
+        },
+        {
+          "text": "We got {topic} completely wrong",
+          "cost": 0.95
+        },
+        {
+          "text": "{subject} {modal} {predicate}",
+          "cost": 1.5
+        },
+        {
+          "text": "Eventually, {subject} {modal} {predicate}",
+          "cost": 2.0
+        },
+        {
+          "text": "In the future, {subject} {modal} {predicate}",
+          "cost": 2.1
+        },
+        {
+          "text": "In 30 years, {subject} {modal} {predicate}",
+          "cost": 2.8
+        },
+        {
+          "text": "In thirty years, {subject} {modal} {predicate}",
+          "cost": 3.0
+        },
+        {
+          "text": "By 2050, {subject} {modal} {predicate}",
+          "cost": 3.3
+        },
+        {
+          "text": "By 2051, {subject} {modal} {predicate}",
+          "cost": 3.5
+        }
+      ],
+      "slots": {
+        "statement": [
+          {
+            "text": "The pandemic response did more harm than the pandemic",
+            "cost": 0.0
+          },
+          {
+            "text": "Lockdowns were a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "Lockdowns did more harm than good",
+            "cost": 0.0
+          },
+          {
+            "text": "Vaccine mandates were a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "Pandemic restrictions were authoritarian",
+            "cost": 0.0
+          },
+          {
+            "text": "COVID restrictions will be seen as a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "Public health authorities were wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "Masks did not work",
+            "cost": 0.0
+          },
+          {
+            "text": "Masks worked",
+            "cost": 0.0
+          },
+          {
+            "text": "The lab leak theory was right",
+            "cost": 0.0
+          },
+          {
+            "text": "COVID-19 came from a laboratory",
+            "cost": 0.0
+          },
+          {
+            "text": "The next pandemic will be worse",
+            "cost": 0.0
+          },
+          {
+            "text": "Pandemics are not an existential risk",
+            "cost": 0.0
+          },
+          {
+            "text": "Society overreacted to COVID-19",
+            "cost": 0.0
+          },
+          {
+            "text": "Society underreacted to COVID-19",
+            "cost": 0.0
+          },
+          {
+            "text": "Natural immunity was ignored",
+            "cost": 0.0
+          },
+          {
+            "text": "Experts exaggerated COVID-19 risk",
+            "cost": 0.0
+          },
+          {
+            "text": "Remote work will become permanent",
+            "cost": 0.0
+          },
+          {
+            "text": "Cities will recover from the pandemic",
+            "cost": 0.0
+          },
+          {
+            "text": "Pandemic policy will make governments more authoritarian",
+            "cost": 0.0
+          }
+        ],
+        "clause": [
+          {
+            "text": "the pandemic response did more harm than the pandemic",
+            "cost": 0.0
+          },
+          {
+            "text": "lockdowns were a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "lockdowns did more harm than good",
+            "cost": 0.0
+          },
+          {
+            "text": "vaccine mandates were a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "pandemic restrictions were authoritarian",
+            "cost": 0.0
+          },
+          {
+            "text": "cOVID restrictions will be seen as a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "public health authorities were wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "masks did not work",
+            "cost": 0.0
+          },
+          {
+            "text": "masks worked",
+            "cost": 0.0
+          },
+          {
+            "text": "the lab leak theory was right",
+            "cost": 0.0
+          },
+          {
+            "text": "cOVID-19 came from a laboratory",
+            "cost": 0.0
+          },
+          {
+            "text": "the next pandemic will be worse",
+            "cost": 0.0
+          },
+          {
+            "text": "pandemics are not an existential risk",
+            "cost": 0.0
+          },
+          {
+            "text": "society overreacted to COVID-19",
+            "cost": 0.0
+          },
+          {
+            "text": "society underreacted to COVID-19",
+            "cost": 0.0
+          },
+          {
+            "text": "natural immunity was ignored",
+            "cost": 0.0
+          },
+          {
+            "text": "experts exaggerated COVID-19 risk",
+            "cost": 0.0
+          },
+          {
+            "text": "remote work will become permanent",
+            "cost": 0.0
+          },
+          {
+            "text": "cities will recover from the pandemic",
+            "cost": 0.0
+          },
+          {
+            "text": "pandemic policy will make governments more authoritarian",
+            "cost": 0.0
+          }
+        ],
+        "topic": [
+          {
+            "text": "lockdowns",
+            "cost": 0.0
+          },
+          {
+            "text": "the pandemic response",
+            "cost": 0.0
+          },
+          {
+            "text": "COVID-19",
+            "cost": 0.0
+          },
+          {
+            "text": "vaccine mandates",
+            "cost": 0.0
+          },
+          {
+            "text": "masks",
+            "cost": 0.0
+          },
+          {
+            "text": "public health authorities",
+            "cost": 0.0
+          },
+          {
+            "text": "the lab leak theory",
+            "cost": 0.0
+          },
+          {
+            "text": "pandemic restrictions",
+            "cost": 0.0
+          },
+          {
+            "text": "remote work",
+            "cost": 0.0
+          }
+        ],
+        "subject": [
+          {
+            "text": "Lockdowns",
+            "cost": 0.0
+          },
+          {
+            "text": "Pandemic restrictions",
+            "cost": 0.0
+          },
+          {
+            "text": "Vaccine mandates",
+            "cost": 0.0
+          },
+          {
+            "text": "Masks",
+            "cost": 0.0
+          },
+          {
+            "text": "Public health authorities",
+            "cost": 0.0
+          },
+          {
+            "text": "The lab leak theory",
+            "cost": 0.0
+          },
+          {
+            "text": "COVID-19 policy",
+            "cost": 0.0
+          },
+          {
+            "text": "Remote work",
+            "cost": 0.0
+          },
+          {
+            "text": "Cities",
+            "cost": 0.0
+          }
+        ],
+        "modal": [
+          {
+            "text": "will",
+            "cost": 0.0
+          },
+          {
+            "text": "will eventually",
+            "cost": 0.2
+          },
+          {
+            "text": "can",
+            "cost": 0.35
+          },
+          {
+            "text": "cannot",
+            "cost": 0.55
+          },
+          {
+            "text": "must",
+            "cost": 0.65
+          },
+          {
+            "text": "will never",
+            "cost": 0.85
+          }
+        ],
+        "predicate": [
+          {
+            "text": "be seen as a mistake",
+            "cost": 0.0
+          },
+          {
+            "text": "do more harm than good",
+            "cost": 0.0
+          },
+          {
+            "text": "be recognised as authoritarian",
+            "cost": 0.0
+          },
+          {
+            "text": "be proven right",
+            "cost": 0.0
+          },
+          {
+            "text": "be proven wrong",
+            "cost": 0.0
+          },
+          {
+            "text": "become permanent",
+            "cost": 0.0
+          },
+          {
+            "text": "end",
+            "cost": 0.0
+          },
+          {
+            "text": "increase authoritarianism",
+            "cost": 0.0
+          },
+          {
+            "text": "reduce freedom",
+            "cost": 0.0
+          },
+          {
+            "text": "save lives",
+            "cost": 0.0
+          },
+          {
+            "text": "fail",
+            "cost": 0.0
+          },
+          {
+            "text": "be exaggerated",
+            "cost": 0.0
+          },
+          {
+            "text": "be ignored",
+            "cost": 0.0
+          },
+          {
+            "text": "change society",
+            "cost": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

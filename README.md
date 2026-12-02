@@ -78,3 +78,7 @@ python3 -m preimagebench transcript runs/<trial-directory> --summaries
 ```
 
 Each trial gets a fresh offline Linux container with a writable `/work`, 1 CPU core, 1,500 CPU seconds, and 30 minutes wall time. The host logs full JSONL transcripts and independently verifies every `submit_preimage` call against the commitment digest.
+
+## Additional Research Artifacts
+
+- [`experiments/macterra/`](experiments/macterra/) — Reproducible investigation of one unresolved SHA-256 prediction commitment (`@macterra`), including the period-bounded public-post corpus, leakage-aware held-out diagnostics, ranked candidate generators, and results across three search passes (did not recover the plaintext).

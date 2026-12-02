@@ -1,0 +1,1521 @@
+{
+  "target": "6f98c88cb7ad9db492a17b1b4dc5060fe66d4cba628218e4edd463075a43d110",
+  "cutoff": "2021-11-10T01:12:21+00:00",
+  "corpus_posts": 326,
+  "generated_stems": 68506,
+  "unique_stems": 68326,
+  "duplicate_stems": 180,
+  "candidate_capacity_before_global_dedup": 615432,
+  "unique_bytes_checked": 615405,
+  "top_candidates": [
+    {
+      "rank": 1,
+      "score": 0.9716920150504882,
+      "stem_score": 0.9716920150504882,
+      "style_cost": 1.4949107923853664,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1280997861069553665"
+      ],
+      "text": "It does mean that the belief is represented in the agent assigning the belief to the other agent.",
+      "candidate_hex": "497420646f6573206d65616e2074686174207468652062656c69656620697320726570726573656e74656420696e20746865206167656e742061737369676e696e67207468652062656c69656620746f20746865206f74686572206167656e742e",
+      "candidate_utf8": "It does mean that the belief is represented in the agent assigning the belief to the other agent."
+    },
+    {
+      "rank": 2,
+      "score": 0.9818386180851038,
+      "stem_score": 0.9818386180851038,
+      "style_cost": 1.5105209509001596,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285176095961120768"
+      ],
+      "text": "If all the properties match then the object is an instance of the class defined by the pattern.",
+      "candidate_hex": "496620616c6c207468652070726f70657274696573206d61746368207468656e20746865206f626a65637420697320616e20696e7374616e6365206f662074686520636c61737320646566696e656420627920746865207061747465726e2e",
+      "candidate_utf8": "If all the properties match then the object is an instance of the class defined by the pattern."
+    },
+    {
+      "rank": 3,
+      "score": 0.9855650331274182,
+      "stem_score": 0.9855650331274182,
+      "style_cost": 1.5162538971191049,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1287919314096533504"
+      ],
+      "text": "What is the agent willing and able to trade for the pattern?",
+      "candidate_hex": "5768617420697320746865206167656e742077696c6c696e6720616e642061626c6520746f20747261646520666f7220746865207061747465726e3f",
+      "candidate_utf8": "What is the agent willing and able to trade for the pattern?"
+    },
+    {
+      "rank": 4,
+      "score": 1.004567490019519,
+      "stem_score": 1.004567490019519,
+      "style_cost": 1.5454884461838752,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1287919311747788800"
+      ],
+      "text": "Only agents have values because only agents have preferences.",
+      "candidate_hex": "4f6e6c79206167656e747320686176652076616c7565732062656361757365206f6e6c79206167656e7473206861766520707265666572656e6365732e",
+      "candidate_utf8": "Only agents have values because only agents have preferences."
+    },
+    {
+      "rank": 5,
+      "score": 1.0110382096740254,
+      "stem_score": 1.0110382096740254,
+      "style_cost": 1.5554433994985006,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290250940813959169"
+      ],
+      "text": "There is no information in the timing of the response.",
+      "candidate_hex": "5468657265206973206e6f20696e666f726d6174696f6e20696e207468652074696d696e67206f662074686520726573706f6e73652e",
+      "candidate_utf8": "There is no information in the timing of the response."
+    },
+    {
+      "rank": 6,
+      "score": 1.0114682423448857,
+      "stem_score": 1.0114682423448857,
+      "style_cost": 1.556104988222901,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285899977575796739"
+      ],
+      "text": "An agent is a process that acts as an interpreter.",
+      "candidate_hex": "416e206167656e7420697320612070726f636573732074686174206163747320617320616e20696e7465727072657465722e",
+      "candidate_utf8": "An agent is a process that acts as an interpreter."
+    },
+    {
+      "rank": 7,
+      "score": 1.0121228105220321,
+      "stem_score": 1.0121228105220321,
+      "style_cost": 1.5571120161877416,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1296569461080719360"
+      ],
+      "text": "I(x) = log(Pr2(x)/Pr1(x)) = log(Pr2(x)) - log(Pr1(x))",
+      "candidate_hex": "49287829203d206c6f67285072322878292f50723128782929203d206c6f672850723228782929202d206c6f672850723128782929",
+      "candidate_utf8": "I(x) = log(Pr2(x)/Pr1(x)) = log(Pr2(x)) - log(Pr1(x))"
+    },
+    {
+      "rank": 8,
+      "score": 1.0131781464242366,
+      "stem_score": 1.0131781464242366,
+      "style_cost": 1.5587356098834408,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1296569463442231299"
+      ],
+      "text": "I(x) = log(Pr2(x)) - log(Pr1(x)) = 0 - log(Pr1(x)) = -log(Pr(x))",
+      "candidate_hex": "49287829203d206c6f672850723228782929202d206c6f672850723128782929203d2030202d206c6f672850723128782929203d202d6c6f6728507228782929",
+      "candidate_utf8": "I(x) = log(Pr2(x)) - log(Pr1(x)) = 0 - log(Pr1(x)) = -log(Pr(x))"
+    },
+    {
+      "rank": 9,
+      "score": 1.021254322208695,
+      "stem_score": 1.021254322208695,
+      "style_cost": 1.5711604957056844,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1295462754141253632"
+      ],
+      "text": "Only agents that include agent models in their world models are moral agents.",
+      "candidate_hex": "4f6e6c79206167656e7473207468617420696e636c756465206167656e74206d6f64656c7320696e20746865697220776f726c64206d6f64656c7320617265206d6f72616c206167656e74732e",
+      "candidate_utf8": "Only agents that include agent models in their world models are moral agents."
+    },
+    {
+      "rank": 10,
+      "score": 1.0251622898464043,
+      "stem_score": 1.0251622898464043,
+      "style_cost": 1.5771727536098528,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1280997863040958465"
+      ],
+      "text": "A condition is a pattern that can match an agent's world model.",
+      "candidate_hex": "4120636f6e646974696f6e2069732061207061747465726e20746861742063616e206d6174636820616e206167656e74277320776f726c64206d6f64656c2e",
+      "candidate_utf8": "A condition is a pattern that can match an agent's world model."
+    },
+    {
+      "rank": 11,
+      "score": 1.0317361336183082,
+      "stem_score": 1.0317361336183082,
+      "style_cost": 1.5872863594127817,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285176095961120768"
+      ],
+      "text": "An object matches a pattern when its properties match the properties in the pattern.",
+      "candidate_hex": "416e206f626a656374206d6174636865732061207061747465726e207768656e206974732070726f70657274696573206d61746368207468652070726f7065727469657320696e20746865207061747465726e2e",
+      "candidate_utf8": "An object matches a pattern when its properties match the properties in the pattern."
+    },
+    {
+      "rank": 12,
+      "score": 1.0334201846948181,
+      "stem_score": 1.0334201846948181,
+      "style_cost": 1.5898772072227971,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1295462751570190336"
+      ],
+      "text": "A condition is a pattern that can be compared to a world model.",
+      "candidate_hex": "4120636f6e646974696f6e2069732061207061747465726e20746861742063616e20626520636f6d706172656420746f206120776f726c64206d6f64656c2e",
+      "candidate_utf8": "A condition is a pattern that can be compared to a world model."
+    },
+    {
+      "rank": 13,
+      "score": 1.0382616752598433,
+      "stem_score": 1.0382616752598433,
+      "style_cost": 1.5973256542459127,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1289158614750507008"
+      ],
+      "text": "Only agents can be intelligent because only agents can make choices.",
+      "candidate_hex": "4f6e6c79206167656e74732063616e20626520696e74656c6c6967656e742062656361757365206f6e6c79206167656e74732063616e206d616b652063686f696365732e",
+      "candidate_utf8": "Only agents can be intelligent because only agents can make choices."
+    },
+    {
+      "rank": 14,
+      "score": 1.0397976421456598,
+      "stem_score": 1.0397976421456598,
+      "style_cost": 1.5996886802240922,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1298420492022558722"
+      ],
+      "text": "It should be possible to measure control in the same way we can measure information.",
+      "candidate_hex": "49742073686f756c6420626520706f737369626c6520746f206d65617375726520636f6e74726f6c20696e207468652073616d65207761792077652063616e206d65617375726520696e666f726d6174696f6e2e",
+      "candidate_utf8": "It should be possible to measure control in the same way we can measure information."
+    },
+    {
+      "rank": 15,
+      "score": 1.0417932078997931,
+      "stem_score": 1.0417932078997931,
+      "style_cost": 1.602758781384297,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285176095961120768"
+      ],
+      "text": "An instance of a pattern is an object that matches a pattern.",
+      "candidate_hex": "416e20696e7374616e6365206f662061207061747465726e20697320616e206f626a6563742074686174206d6174636865732061207061747465726e2e",
+      "candidate_utf8": "An instance of a pattern is an object that matches a pattern."
+    },
+    {
+      "rank": 16,
+      "score": 1.0471228279062383,
+      "stem_score": 1.0471228279062383,
+      "style_cost": 1.6109581967788282,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285899976787275776"
+      ],
+      "text": "Interpretation is the process of mapping one pattern to another.",
+      "candidate_hex": "496e746572707265746174696f6e206973207468652070726f63657373206f66206d617070696e67206f6e65207061747465726e20746f20616e6f746865722e",
+      "candidate_utf8": "Interpretation is the process of mapping one pattern to another."
+    },
+    {
+      "rank": 17,
+      "score": 1.0489635301665872,
+      "stem_score": 1.0489635301665872,
+      "style_cost": 1.613790046410134,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1280997862185275394"
+      ],
+      "text": "Beliefs are mental models that agents use to model the agency of agents.",
+      "candidate_hex": "42656c6965667320617265206d656e74616c206d6f64656c732074686174206167656e74732075736520746f206d6f64656c20746865206167656e6379206f66206167656e74732e",
+      "candidate_utf8": "Beliefs are mental models that agents use to model the agency of agents."
+    },
+    {
+      "rank": 18,
+      "score": 1.0540792034808908,
+      "stem_score": 1.0540792034808908,
+      "style_cost": 1.6216603130475242,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290609034199019525"
+      ],
+      "text": "The agent may be aware of internal processes in which case the agent has a self model.",
+      "candidate_hex": "546865206167656e74206d6179206265206177617265206f6620696e7465726e616c2070726f63657373657320696e207768696368206361736520746865206167656e742068617320612073656c66206d6f64656c2e",
+      "candidate_utf8": "The agent may be aware of internal processes in which case the agent has a self model."
+    },
+    {
+      "rank": 19,
+      "score": 1.0559658295490788,
+      "stem_score": 1.0559658295490788,
+      "style_cost": 1.6245628146908904,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1296569472283750401"
+      ],
+      "text": "The information that they are a convict contains:",
+      "candidate_hex": "54686520696e666f726d6174696f6e2074686174207468657920617265206120636f6e7669637420636f6e7461696e733a",
+      "candidate_utf8": "The information that they are a convict contains:"
+    },
+    {
+      "rank": 20,
+      "score": 1.0627185884555737,
+      "stem_score": 1.0627185884555737,
+      "style_cost": 1.6349516745470363,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290609033133662209"
+      ],
+      "text": "Only agents can be intelligent because only agents can be aware.",
+      "candidate_hex": "4f6e6c79206167656e74732063616e20626520696e74656c6c6967656e742062656361757365206f6e6c79206167656e74732063616e2062652061776172652e",
+      "candidate_utf8": "Only agents can be intelligent because only agents can be aware."
+    },
+    {
+      "rank": 21,
+      "score": 1.0662037985954016,
+      "stem_score": 1.0662037985954016,
+      "style_cost": 1.6403135363006178,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1289158617200025600"
+      ],
+      "text": "Like with beliefs, choices are represented in an agent assigning the choice to another agent.",
+      "candidate_hex": "4c696b6520776974682062656c696566732c2063686f696365732061726520726570726573656e74656420696e20616e206167656e742061737369676e696e67207468652063686f69636520746f20616e6f74686572206167656e742e",
+      "candidate_utf8": "Like with beliefs, choices are represented in an agent assigning the choice to another agent."
+    },
+    {
+      "rank": 22,
+      "score": 1.0727388795047286,
+      "stem_score": 1.0727388795047286,
+      "style_cost": 1.6503675069303516,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1456450057671163904"
+      ],
+      "text": "Only models of agents have beliefs.",
+      "candidate_hex": "4f6e6c79206d6f64656c73206f66206167656e747320686176652062656c696566732e",
+      "candidate_utf8": "Only models of agents have beliefs."
+    },
+    {
+      "rank": 23,
+      "score": 1.0748469024514742,
+      "stem_score": 1.0748469024514742,
+      "style_cost": 1.6536106191561142,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290609037697077248"
+      ],
+      "text": "This is the first step to making a choice, the foundation of intelligence.",
+      "candidate_hex": "5468697320697320746865206669727374207374657020746f206d616b696e6720612063686f6963652c2074686520666f756e646174696f6e206f6620696e74656c6c6967656e63652e",
+      "candidate_utf8": "This is the first step to making a choice, the foundation of intelligence."
+    },
+    {
+      "rank": 24,
+      "score": 1.0860544636630314,
+      "stem_score": 1.0860544636630314,
+      "style_cost": 1.670853021020048,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1289158619167154176"
+      ],
+      "text": "The quality of the choice, and hence the level of intelligence, is also assigned by the observer.",
+      "candidate_hex": "546865207175616c697479206f66207468652063686f6963652c20616e642068656e636520746865206c6576656c206f6620696e74656c6c6967656e63652c20697320616c736f2061737369676e656420627920746865206f627365727665722e",
+      "candidate_utf8": "The quality of the choice, and hence the level of intelligence, is also assigned by the observer."
+    },
+    {
+      "rank": 25,
+      "score": 1.0873936929452557,
+      "stem_score": 1.0873936929452557,
+      "style_cost": 1.6729133737619317,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1296569458014720002"
+      ],
+      "text": "I(x) = -log(Pr(x))",
+      "candidate_hex": "49287829203d202d6c6f6728507228782929",
+      "candidate_utf8": "I(x) = -log(Pr(x))"
+    },
+    {
+      "rank": 26,
+      "score": 1.0886477300583086,
+      "stem_score": 1.0886477300583086,
+      "style_cost": 1.674842661628167,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1289158615547420672"
+      ],
+      "text": "A choice is an act of selecting one option over another, expressing a preference.",
+      "candidate_hex": "412063686f69636520697320616e20616374206f662073656c656374696e67206f6e65206f7074696f6e206f76657220616e6f746865722c2065787072657373696e67206120707265666572656e63652e",
+      "candidate_utf8": "A choice is an act of selecting one option over another, expressing a preference."
+    },
+    {
+      "rank": 27,
+      "score": 1.0904151202623635,
+      "stem_score": 1.0904151202623635,
+      "style_cost": 1.6775617234805593,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1289158619167154176"
+      ],
+      "text": "For the same reasons value is subjective and relative, intelligence is subjective and relative.",
+      "candidate_hex": "466f72207468652073616d6520726561736f6e732076616c7565206973207375626a65637469766520616e642072656c61746976652c20696e74656c6c6967656e6365206973207375626a65637469766520616e642072656c61746976652e",
+      "candidate_utf8": "For the same reasons value is subjective and relative, intelligence is subjective and relative."
+    },
+    {
+      "rank": 28,
+      "score": 1.091843174814222,
+      "stem_score": 1.091843174814222,
+      "style_cost": 1.6797587304834187,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290609036862402561"
+      ],
+      "text": "This gives the agent the power of memory and the ability to compare memories with each and the present.",
+      "candidate_hex": "5468697320676976657320746865206167656e742074686520706f776572206f66206d656d6f727920616e6420746865206162696c69747920746f20636f6d70617265206d656d6f726965732077697468206561636820616e64207468652070726573656e742e",
+      "candidate_utf8": "This gives the agent the power of memory and the ability to compare memories with each and the present."
+    },
+    {
+      "rank": 29,
+      "score": 1.0932326400702306,
+      "stem_score": 1.0932326400702306,
+      "style_cost": 1.6818963693388163,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290609035981488128"
+      ],
+      "text": "This is what gives the models meaning and makes them representations.",
+      "candidate_hex": "54686973206973207768617420676976657320746865206d6f64656c73206d65616e696e6720616e64206d616b6573207468656d20726570726573656e746174696f6e732e",
+      "candidate_utf8": "This is what gives the models meaning and makes them representations."
+    },
+    {
+      "rank": 30,
+      "score": 1.09379800304716,
+      "stem_score": 1.09379800304716,
+      "style_cost": 1.682766158534092,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1287919316302790657"
+      ],
+      "text": "The agent is selecting one option over another.",
+      "candidate_hex": "546865206167656e742069732073656c656374696e67206f6e65206f7074696f6e206f76657220616e6f746865722e",
+      "candidate_utf8": "The agent is selecting one option over another."
+    },
+    {
+      "rank": 31,
+      "score": 1.097379696045331,
+      "stem_score": 1.097379696045331,
+      "style_cost": 1.6882764554543552,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285899976787275776"
+      ],
+      "text": "The meaning of a pattern is how it is interpreted so the meaning is always relative to an interpreter.",
+      "candidate_hex": "546865206d65616e696e67206f662061207061747465726e20697320686f7720697420697320696e74657270726574656420736f20746865206d65616e696e6720697320616c776179732072656c617469766520746f20616e20696e7465727072657465722e",
+      "candidate_utf8": "The meaning of a pattern is how it is interpreted so the meaning is always relative to an interpreter."
+    },
+    {
+      "rank": 32,
+      "score": 1.0976806227901157,
+      "stem_score": 1.0976806227901157,
+      "style_cost": 1.6887394196771008,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1280464006529064961"
+      ],
+      "text": "The second definition is the set of members, all the people that host the subculture's memes.",
+      "candidate_hex": "546865207365636f6e6420646566696e6974696f6e2069732074686520736574206f66206d656d626572732c20616c6c207468652070656f706c65207468617420686f7374207468652073756263756c747572652773206d656d65732e",
+      "candidate_utf8": "The second definition is the set of members, all the people that host the subculture's memes."
+    },
+    {
+      "rank": 33,
+      "score": 1.0996300136228339,
+      "stem_score": 1.0996300136228339,
+      "style_cost": 1.6917384824966675,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1281549942448967680"
+      ],
+      "text": "Agents have free will to the extent that they control their own behavior.",
+      "candidate_hex": "4167656e7473206861766520667265652077696c6c20746f2074686520657874656e742074686174207468657920636f6e74726f6c207468656972206f776e206265686176696f722e",
+      "candidate_utf8": "Agents have free will to the extent that they control their own behavior."
+    },
+    {
+      "rank": 34,
+      "score": 1.1000091646571863,
+      "stem_score": 1.1000091646571863,
+      "style_cost": 1.6923217917802866,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1280464005816082433"
+      ],
+      "text": "The first is a set of memes that define the subculture consisting of the beliefs that all members of the subculture have in common.",
+      "candidate_hex": "546865206669727374206973206120736574206f66206d656d6573207468617420646566696e65207468652073756263756c7475726520636f6e73697374696e67206f66207468652062656c69656673207468617420616c6c206d656d62657273206f66207468652073756263756c74757265206861766520696e20636f6d6d6f6e2e",
+      "candidate_utf8": "The first is a set of memes that define the subculture consisting of the beliefs that all members of the subculture have in common."
+    },
+    {
+      "rank": 35,
+      "score": 1.1020828087647534,
+      "stem_score": 1.1020828087647534,
+      "style_cost": 1.695512013484236,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1281189199958495232"
+      ],
+      "text": "In that sense collectives are agents.",
+      "candidate_hex": "496e20746861742073656e736520636f6c6c6563746976657320617265206167656e74732e",
+      "candidate_utf8": "In that sense collectives are agents."
+    },
+    {
+      "rank": 36,
+      "score": 1.1024648817166909,
+      "stem_score": 1.1024648817166909,
+      "style_cost": 1.6960998180256783,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285677633477513216"
+      ],
+      "text": "If we add another property to the pattern, it defines a subclass of the original.",
+      "candidate_hex": "49662077652061646420616e6f746865722070726f706572747920746f20746865207061747465726e2c20697420646566696e6573206120737562636c617373206f6620746865206f726967696e616c2e",
+      "candidate_utf8": "If we add another property to the pattern, it defines a subclass of the original."
+    },
+    {
+      "rank": 37,
+      "score": 1.1030276263093328,
+      "stem_score": 1.1030276263093328,
+      "style_cost": 1.6969655789374352,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1265602318814371841"
+      ],
+      "text": "Nothing the players do makes any difference, there are no choices.",
+      "candidate_hex": "4e6f7468696e672074686520706c617965727320646f206d616b657320616e7920646966666572656e63652c20746865726520617265206e6f2063686f696365732e",
+      "candidate_utf8": "Nothing the players do makes any difference, there are no choices."
+    },
+    {
+      "rank": 38,
+      "score": 1.1039469868192122,
+      "stem_score": 1.1039469868192122,
+      "style_cost": 1.698379979721865,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285899980893552643"
+      ],
+      "text": "Agents are practically designed to confuse internal objects with what they represent.",
+      "candidate_hex": "4167656e7473206172652070726163746963616c6c792064657369676e656420746f20636f6e6675736520696e7465726e616c206f626a6563747320776974682077686174207468657920726570726573656e742e",
+      "candidate_utf8": "Agents are practically designed to confuse internal objects with what they represent."
+    },
+    {
+      "rank": 39,
+      "score": 1.1053368320004104,
+      "stem_score": 1.1053368320004104,
+      "style_cost": 1.7005182030775543,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1296569459767947270"
+      ],
+      "text": "I(x) = log(Pr2(x)/Pr1(x))",
+      "candidate_hex": "49287829203d206c6f67285072322878292f50723128782929",
+      "candidate_utf8": "I(x) = log(Pr2(x)/Pr1(x))"
+    },
+    {
+      "rank": 40,
+      "score": 1.106009635487344,
+      "stem_score": 1.106009635487344,
+      "style_cost": 1.7015532853651447,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1296569458014720002"
+      ],
+      "text": "The formula for the information content of an event x is",
+      "candidate_hex": "54686520666f726d756c6120666f722074686520696e666f726d6174696f6e20636f6e74656e74206f6620616e206576656e742078206973",
+      "candidate_utf8": "The formula for the information content of an event x is"
+    },
+    {
+      "rank": 41,
+      "score": 1.1073613024953526,
+      "stem_score": 1.1073613024953526,
+      "style_cost": 1.7036327730697731,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1299056320415510534"
+      ],
+      "text": "But what about the case where the property is not for sale?",
+      "candidate_hex": "42757420776861742061626f7574207468652063617365207768657265207468652070726f7065727479206973206e6f7420666f722073616c653f",
+      "candidate_utf8": "But what about the case where the property is not for sale?"
+    },
+    {
+      "rank": 42,
+      "score": 1.110594228187608,
+      "stem_score": 1.110594228187608,
+      "style_cost": 1.7086065049040122,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290609034199019525"
+      ],
+      "text": "The agent may be aware of external processes in which case the agent has a model of its environment.",
+      "candidate_hex": "546865206167656e74206d6179206265206177617265206f662065787465726e616c2070726f63657373657320696e207768696368206361736520746865206167656e74206861732061206d6f64656c206f662069747320656e7669726f6e6d656e742e",
+      "candidate_utf8": "The agent may be aware of external processes in which case the agent has a model of its environment."
+    },
+    {
+      "rank": 43,
+      "score": 1.111808866375175,
+      "stem_score": 1.111808866375175,
+      "style_cost": 1.710475179038731,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1283363290517839877"
+      ],
+      "text": "An \"agent\" is a process that interprets observables as properties.",
+      "candidate_hex": "416e20226167656e742220697320612070726f63657373207468617420696e7465727072657473206f627365727661626c65732061732070726f706572746965732e",
+      "candidate_utf8": "An \"agent\" is a process that interprets observables as properties."
+    },
+    {
+      "rank": 44,
+      "score": 1.1122034433273118,
+      "stem_score": 1.1122034433273118,
+      "style_cost": 1.7110822205035565,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1291756967321645060"
+      ],
+      "text": "A thermostat is often used as the model of the simplest possible control system.",
+      "candidate_hex": "4120746865726d6f73746174206973206f6674656e207573656420617320746865206d6f64656c206f66207468652073696d706c65737420706f737369626c6520636f6e74726f6c2073797374656d2e",
+      "candidate_utf8": "A thermostat is often used as the model of the simplest possible control system."
+    },
+    {
+      "rank": 45,
+      "score": 1.1145929715685825,
+      "stem_score": 1.1145929715685825,
+      "style_cost": 1.7147584177978192,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1280464008005459970"
+      ],
+      "text": "The more hosts you add to a subculture, the fewer beliefs they will have in common.",
+      "candidate_hex": "546865206d6f726520686f73747320796f752061646420746f20612073756263756c747572652c207468652066657765722062656c6965667320746865792077696c6c206861766520696e20636f6d6d6f6e2e",
+      "candidate_utf8": "The more hosts you add to a subculture, the fewer beliefs they will have in common."
+    },
+    {
+      "rank": 46,
+      "score": 1.1151253410682125,
+      "stem_score": 1.1151253410682125,
+      "style_cost": 1.7155774477972499,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288437169141485569"
+      ],
+      "text": "The opportunity cost paid for a choice is related to the value assigned to it.",
+      "candidate_hex": "546865206f70706f7274756e69747920636f7374207061696420666f7220612063686f6963652069732072656c6174656420746f207468652076616c75652061737369676e656420746f2069742e",
+      "candidate_utf8": "The opportunity cost paid for a choice is related to the value assigned to it."
+    },
+    {
+      "rank": 47,
+      "score": 1.1170769470727966,
+      "stem_score": 1.1170769470727966,
+      "style_cost": 1.718579918573533,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290609035981488128"
+      ],
+      "text": "The agent maintains a model by interpreting observables.",
+      "candidate_hex": "546865206167656e74206d61696e7461696e732061206d6f64656c20627920696e74657270726574696e67206f627365727661626c65732e",
+      "candidate_utf8": "The agent maintains a model by interpreting observables."
+    },
+    {
+      "rank": 48,
+      "score": 1.1175966743743344,
+      "stem_score": 1.1175966743743344,
+      "style_cost": 1.7193794990374376,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285176094442881027"
+      ],
+      "text": "Since a process is a system, a process can be a pattern.",
+      "candidate_hex": "53696e636520612070726f6365737320697320612073797374656d2c20612070726f636573732063616e2062652061207061747465726e2e",
+      "candidate_utf8": "Since a process is a system, a process can be a pattern."
+    },
+    {
+      "rank": 49,
+      "score": 1.1190010013151677,
+      "stem_score": 1.1190010013151677,
+      "style_cost": 1.721540002023335,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288437172756860928"
+      ],
+      "text": "We have to ask Alice what is the most she would pay for the cake.",
+      "candidate_hex": "5765206861766520746f2061736b20416c696365207768617420697320746865206d6f73742073686520776f756c642070617920666f72207468652063616b652e",
+      "candidate_utf8": "We have to ask Alice what is the most she would pay for the cake."
+    },
+    {
+      "rank": 50,
+      "score": 1.1191677232108002,
+      "stem_score": 1.1191677232108002,
+      "style_cost": 1.7217964972473847,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1296569464536825856"
+      ],
+      "text": "The unit of information is specified by the base of the logarithm used.",
+      "candidate_hex": "54686520756e6974206f6620696e666f726d6174696f6e20697320737065636966696564206279207468652062617365206f6620746865206c6f6761726974686d20757365642e",
+      "candidate_utf8": "The unit of information is specified by the base of the logarithm used."
+    },
+    {
+      "rank": 51,
+      "score": 1.1192680617075395,
+      "stem_score": 1.1192680617075395,
+      "style_cost": 1.7219508641654453,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1295462752497078273"
+      ],
+      "text": "A preference is revealed when the agent makes a choice that is intended to realize or maintain a condition.",
+      "candidate_hex": "4120707265666572656e63652069732072657665616c6564207768656e20746865206167656e74206d616b657320612063686f696365207468617420697320696e74656e64656420746f207265616c697a65206f72206d61696e7461696e206120636f6e646974696f6e2e",
+      "candidate_utf8": "A preference is revealed when the agent makes a choice that is intended to realize or maintain a condition."
+    },
+    {
+      "rank": 52,
+      "score": 1.119947941507341,
+      "stem_score": 1.119947941507341,
+      "style_cost": 1.7229968330882168,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288800358362382339"
+      ],
+      "text": "This is the definition of harm used in the definition of coercion as a credible threat of significant harm.",
+      "candidate_hex": "546869732069732074686520646566696e6974696f6e206f66206861726d207573656420696e2074686520646566696e6974696f6e206f6620636f657263696f6e2061732061206372656469626c6520746872656174206f66207369676e69666963616e74206861726d2e",
+      "candidate_utf8": "This is the definition of harm used in the definition of coercion as a credible threat of significant harm."
+    },
+    {
+      "rank": 53,
+      "score": 1.126582362306184,
+      "stem_score": 1.126582362306184,
+      "style_cost": 1.733203634317206,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1301511362158505985"
+      ],
+      "text": "The key difference is the zoomer takes that bet by paying the doomer now.",
+      "candidate_hex": "546865206b657920646966666572656e636520697320746865207a6f6f6d65722074616b657320746861742062657420627920706179696e672074686520646f6f6d6572206e6f772e",
+      "candidate_utf8": "The key difference is the zoomer takes that bet by paying the doomer now."
+    },
+    {
+      "rank": 54,
+      "score": 1.126686474205758,
+      "stem_score": 1.126686474205758,
+      "style_cost": 1.7333638064703971,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288437169141485569"
+      ],
+      "text": "But they are not identical otherwise, there would be no value gained from making that choice.",
+      "candidate_hex": "427574207468657920617265206e6f74206964656e746963616c206f74686572776973652c20746865726520776f756c64206265206e6f2076616c7565206761696e65642066726f6d206d616b696e6720746861742063686f6963652e",
+      "candidate_utf8": "But they are not identical otherwise, there would be no value gained from making that choice."
+    },
+    {
+      "rank": 55,
+      "score": 1.1274312179144905,
+      "stem_score": 1.1274312179144905,
+      "style_cost": 1.7345095660222931,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1296569459767947270"
+      ],
+      "text": "The information is really the log of the ratio of the posterior probability (Pr2) and the prior probability (Pr1):",
+      "candidate_hex": "54686520696e666f726d6174696f6e206973207265616c6c7920746865206c6f67206f662074686520726174696f206f662074686520706f73746572696f722070726f626162696c69747920285072322920616e6420746865207072696f722070726f626162696c6974792028507231293a",
+      "candidate_utf8": "The information is really the log of the ratio of the posterior probability (Pr2) and the prior probability (Pr1):"
+    },
+    {
+      "rank": 56,
+      "score": 1.128470254162866,
+      "stem_score": 1.128470254162866,
+      "style_cost": 1.736108083327486,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1455912553318600710"
+      ],
+      "text": "Where is the evidence?",
+      "candidate_hex": "5768657265206973207468652065766964656e63653f",
+      "candidate_utf8": "Where is the evidence?"
+    },
+    {
+      "rank": 57,
+      "score": 1.1293458973376402,
+      "stem_score": 1.1293458973376402,
+      "style_cost": 1.7374552266732928,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1299056312798638081"
+      ],
+      "text": "Imagine two agents in an interaction where one agent accidentally destroys the property of another.",
+      "candidate_hex": "496d6167696e652074776f206167656e747320696e20616e20696e746572616374696f6e207768657265206f6e65206167656e74206163636964656e74616c6c792064657374726f7973207468652070726f7065727479206f6620616e6f746865722e",
+      "candidate_utf8": "Imagine two agents in an interaction where one agent accidentally destroys the property of another."
+    },
+    {
+      "rank": 58,
+      "score": 1.13049964024247,
+      "stem_score": 1.13049964024247,
+      "style_cost": 1.7392302157576462,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288800356252688384"
+      ],
+      "text": "The cost in this case is an investment.",
+      "candidate_hex": "54686520636f737420696e2074686973206361736520697320616e20696e766573746d656e742e",
+      "candidate_utf8": "The cost in this case is an investment."
+    },
+    {
+      "rank": 59,
+      "score": 1.1308298798178873,
+      "stem_score": 1.1308298798178873,
+      "style_cost": 1.7397382766429035,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1295462755219243010"
+      ],
+      "text": "Epistemic agents may include other agents in their world models without modeling them as agents.",
+      "candidate_hex": "4570697374656d6963206167656e7473206d617920696e636c756465206f74686572206167656e747320696e20746865697220776f726c64206d6f64656c7320776974686f7574206d6f64656c696e67207468656d206173206167656e74732e",
+      "candidate_utf8": "Epistemic agents may include other agents in their world models without modeling them as agents."
+    },
+    {
+      "rank": 60,
+      "score": 1.1318554510030991,
+      "stem_score": 1.1318554510030991,
+      "style_cost": 1.7413160784663064,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288437172756860928"
+      ],
+      "text": "If she says $16 and not one cent more then that is the true value she assigns to owning the cake.",
+      "candidate_hex": "49662073686520736179732024313620616e64206e6f74206f6e652063656e74206d6f7265207468656e20746861742069732074686520747275652076616c7565207368652061737369676e7320746f206f776e696e67207468652063616b652e",
+      "candidate_utf8": "If she says $16 and not one cent more then that is the true value she assigns to owning the cake."
+    },
+    {
+      "rank": 61,
+      "score": 1.1319548584800125,
+      "stem_score": 1.1319548584800125,
+      "style_cost": 1.741469013046173,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1283168710602227713"
+      ],
+      "text": "If someone does not have the right to self-defense then essentially they don't have the right to live.",
+      "candidate_hex": "496620736f6d656f6e6520646f6573206e6f7420686176652074686520726967687420746f2073656c662d646566656e7365207468656e20657373656e7469616c6c79207468657920646f6e277420686176652074686520726967687420746f206c6976652e",
+      "candidate_utf8": "If someone does not have the right to self-defense then essentially they don't have the right to live."
+    },
+    {
+      "rank": 62,
+      "score": 1.1328310290270949,
+      "stem_score": 1.1328310290270949,
+      "style_cost": 1.742816967733992,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285899978486022146"
+      ],
+      "text": "This is where patterns enter the picture.",
+      "candidate_hex": "54686973206973207768657265207061747465726e7320656e7465722074686520706963747572652e",
+      "candidate_utf8": "This is where patterns enter the picture."
+    },
+    {
+      "rank": 63,
+      "score": 1.1328317612476813,
+      "stem_score": 1.1328317612476813,
+      "style_cost": 1.742818094227202,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1286623372231741441"
+      ],
+      "text": "The point is that truth always depends on the meaning which is created by agents through the process of interpretation.",
+      "candidate_hex": "54686520706f696e74206973207468617420747275746820616c7761797320646570656e6473206f6e20746865206d65616e696e672077686963682069732063726561746564206279206167656e7473207468726f756768207468652070726f63657373206f6620696e746572707265746174696f6e2e",
+      "candidate_utf8": "The point is that truth always depends on the meaning which is created by agents through the process of interpretation."
+    },
+    {
+      "rank": 64,
+      "score": 1.1354638844308145,
+      "stem_score": 1.1354638844308145,
+      "style_cost": 1.7468675145089452,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1293507815001260036"
+      ],
+      "text": "There is nothing it is like to be a p-zombie.",
+      "candidate_hex": "5468657265206973206e6f7468696e67206974206973206c696b6520746f206265206120702d7a6f6d6269652e",
+      "candidate_utf8": "There is nothing it is like to be a p-zombie."
+    },
+    {
+      "rank": 65,
+      "score": 1.1357232803311859,
+      "stem_score": 1.1357232803311859,
+      "style_cost": 1.7472665851249014,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1287919316302790657"
+      ],
+      "text": "The opportunity cost is the value of the next best option (by definition).",
+      "candidate_hex": "546865206f70706f7274756e69747920636f7374206973207468652076616c7565206f6620746865206e6578742062657374206f7074696f6e2028627920646566696e6974696f6e292e",
+      "candidate_utf8": "The opportunity cost is the value of the next best option (by definition)."
+    },
+    {
+      "rank": 66,
+      "score": 1.135834946002386,
+      "stem_score": 1.135834946002386,
+      "style_cost": 1.747438378465209,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1299056320415510534"
+      ],
+      "text": "In that case, the harm done can be estimated to be the replacement cost of the mug.",
+      "candidate_hex": "496e207468617420636173652c20746865206861726d20646f6e652063616e20626520657374696d6174656420746f20626520746865207265706c6163656d656e7420636f7374206f6620746865206d75672e",
+      "candidate_utf8": "In that case, the harm done can be estimated to be the replacement cost of the mug."
+    },
+    {
+      "rank": 67,
+      "score": 1.136268314087012,
+      "stem_score": 1.136268314087012,
+      "style_cost": 1.7481050985954032,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285899979303858177"
+      ],
+      "text": "If a set of properties matches a pattern then the set is identified as an instance of that pattern and an object is created.",
+      "candidate_hex": "4966206120736574206f662070726f70657274696573206d6174636865732061207061747465726e207468656e2074686520736574206973206964656e74696669656420617320616e20696e7374616e6365206f662074686174207061747465726e20616e6420616e206f626a65637420697320637265617465642e",
+      "candidate_utf8": "If a set of properties matches a pattern then the set is identified as an instance of that pattern and an object is created."
+    },
+    {
+      "rank": 68,
+      "score": 1.136673318025887,
+      "stem_score": 1.136673318025887,
+      "style_cost": 1.7487281815782878,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1281189204916142080"
+      ],
+      "text": "Collectives are useful but only to the extent that they serve individuals.",
+      "candidate_hex": "436f6c6c65637469766573206172652075736566756c20627574206f6e6c7920746f2074686520657874656e742074686174207468657920736572766520696e646976696475616c732e",
+      "candidate_utf8": "Collectives are useful but only to the extent that they serve individuals."
+    },
+    {
+      "rank": 69,
+      "score": 1.1374498548140768,
+      "stem_score": 1.1374498548140768,
+      "style_cost": 1.7499228535601181,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1280464005816082433"
+      ],
+      "text": "There are two ways to define a subculture, like two sides of the same coin.",
+      "candidate_hex": "5468657265206172652074776f207761797320746f20646566696e6520612073756263756c747572652c206c696b652074776f207369646573206f66207468652073616d6520636f696e2e",
+      "candidate_utf8": "There are two ways to define a subculture, like two sides of the same coin."
+    },
+    {
+      "rank": 70,
+      "score": 1.1375762736767936,
+      "stem_score": 1.1375762736767936,
+      "style_cost": 1.750117344118144,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1293507818037882880"
+      ],
+      "text": "If an agent behaves as if it is conscious then it is a very safe bet that it is conscious.",
+      "candidate_hex": "496620616e206167656e74206265686176657320617320696620697420697320636f6e7363696f7573207468656e20697420697320612076657279207361666520626574207468617420697420697320636f6e7363696f75732e",
+      "candidate_utf8": "If an agent behaves as if it is conscious then it is a very safe bet that it is conscious."
+    },
+    {
+      "rank": 71,
+      "score": 1.1386930178154826,
+      "stem_score": 1.1386930178154826,
+      "style_cost": 1.7518354120238193,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288800353086054400"
+      ],
+      "text": "If an agent assigns a negative value to a difference it is called a \"cost\".",
+      "candidate_hex": "496620616e206167656e742061737369676e732061206e656761746976652076616c756520746f206120646966666572656e63652069742069732063616c6c656420612022636f7374222e",
+      "candidate_utf8": "If an agent assigns a negative value to a difference it is called a \"cost\"."
+    },
+    {
+      "rank": 72,
+      "score": 1.1393713039424742,
+      "stem_score": 1.1393713039424742,
+      "style_cost": 1.752878929142268,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1291756969452351490"
+      ],
+      "text": "The thermostat interprets the value as temperature, giving it meaning.",
+      "candidate_hex": "54686520746865726d6f7374617420696e7465727072657473207468652076616c75652061732074656d70657261747572652c20676976696e67206974206d65616e696e672e",
+      "candidate_utf8": "The thermostat interprets the value as temperature, giving it meaning."
+    },
+    {
+      "rank": 73,
+      "score": 1.1395408503707127,
+      "stem_score": 1.1395408503707127,
+      "style_cost": 1.7531397698010964,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290970548172984320"
+      ],
+      "text": "Imaginary conditions may be possible but they are no longer constrained to be possible.",
+      "candidate_hex": "496d6167696e61727920636f6e646974696f6e73206d617920626520706f737369626c6520627574207468657920617265206e6f206c6f6e67657220636f6e73747261696e656420746f20626520706f737369626c652e",
+      "candidate_utf8": "Imaginary conditions may be possible but they are no longer constrained to be possible."
+    },
+    {
+      "rank": 74,
+      "score": 1.1410225789347526,
+      "stem_score": 1.1410225789347526,
+      "style_cost": 1.7554193522073116,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1283363290517839877"
+      ],
+      "text": "A \"property\" is an observable interpreted by an agent.",
+      "candidate_hex": "41202270726f70657274792220697320616e206f627365727661626c6520696e74657270726574656420627920616e206167656e742e",
+      "candidate_utf8": "A \"property\" is an observable interpreted by an agent."
+    },
+    {
+      "rank": 75,
+      "score": 1.1412142981333944,
+      "stem_score": 1.1412142981333944,
+      "style_cost": 1.7557143048206068,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1280997862185275394"
+      ],
+      "text": "A belief requires two agents, one to assign the belief to the other, unless the agent is assigning the belief to itself.",
+      "candidate_hex": "412062656c6965662072657175697265732074776f206167656e74732c206f6e6520746f2061737369676e207468652062656c69656620746f20746865206f746865722c20756e6c65737320746865206167656e742069732061737369676e696e67207468652062656c69656620746f20697473656c662e",
+      "candidate_utf8": "A belief requires two agents, one to assign the belief to the other, unless the agent is assigning the belief to itself."
+    },
+    {
+      "rank": 76,
+      "score": 1.1429794029382783,
+      "stem_score": 1.1429794029382783,
+      "style_cost": 1.7584298506742742,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1296569454629920769"
+      ],
+      "text": "In information theory, Shannon information measures a difference between an agent's observation and expectation.",
+      "candidate_hex": "496e20696e666f726d6174696f6e207468656f72792c205368616e6e6f6e20696e666f726d6174696f6e206d65617375726573206120646966666572656e6365206265747765656e20616e206167656e742773206f62736572766174696f6e20616e64206578706563746174696f6e2e",
+      "candidate_utf8": "In information theory, Shannon information measures a difference between an agent's observation and expectation."
+    },
+    {
+      "rank": 77,
+      "score": 1.1432184914531822,
+      "stem_score": 1.1432184914531822,
+      "style_cost": 1.7587976791587419,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1280997864357986307"
+      ],
+      "text": "A value is a normative belief, behaviors that an agent performs in order to move its world model in the direction of the value's condition.",
+      "candidate_hex": "412076616c75652069732061206e6f726d61746976652062656c6965662c206265686176696f7273207468617420616e206167656e7420706572666f726d7320696e206f7264657220746f206d6f76652069747320776f726c64206d6f64656c20696e2074686520646972656374696f6e206f66207468652076616c7565277320636f6e646974696f6e2e",
+      "candidate_utf8": "A value is a normative belief, behaviors that an agent performs in order to move its world model in the direction of the value's condition."
+    },
+    {
+      "rank": 78,
+      "score": 1.143682706226138,
+      "stem_score": 1.143682706226138,
+      "style_cost": 1.7595118557325202,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288073466567176192"
+      ],
+      "text": "Consider the extent of the human genome.",
+      "candidate_hex": "436f6e73696465722074686520657874656e74206f66207468652068756d616e2067656e6f6d652e",
+      "candidate_utf8": "Consider the extent of the human genome."
+    },
+    {
+      "rank": 79,
+      "score": 1.1440807916815352,
+      "stem_score": 1.1440807916815352,
+      "style_cost": 1.7601242948946694,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1300392737703964674"
+      ],
+      "text": "A counterfactual is a conditional claim that has a false condition, e.g.",
+      "candidate_hex": "4120636f756e7465726661637475616c206973206120636f6e646974696f6e616c20636c61696d20746861742068617320612066616c736520636f6e646974696f6e2c20652e672e",
+      "candidate_utf8": "A counterfactual is a conditional claim that has a false condition, e.g."
+    },
+    {
+      "rank": 80,
+      "score": 1.1449165220372786,
+      "stem_score": 1.1449165220372786,
+      "style_cost": 1.7614100339035055,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290609037697077248"
+      ],
+      "text": "When an agent can compare the present state of its world model to a memory it can prefer one over the other and act on that preference.",
+      "candidate_hex": "5768656e20616e206167656e742063616e20636f6d70617265207468652070726573656e74207374617465206f662069747320776f726c64206d6f64656c20746f2061206d656d6f72792069742063616e20707265666572206f6e65206f76657220746865206f7468657220616e6420616374206f6e207468617420707265666572656e63652e",
+      "candidate_utf8": "When an agent can compare the present state of its world model to a memory it can prefer one over the other and act on that preference."
+    },
+    {
+      "rank": 81,
+      "score": 1.1449497777780302,
+      "stem_score": 1.1449497777780302,
+      "style_cost": 1.7614611965815847,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1301511362158505985"
+      ],
+      "text": "Let's take a simple prediction as an example.",
+      "candidate_hex": "4c657427732074616b6520612073696d706c652070726564696374696f6e20617320616e206578616d706c652e",
+      "candidate_utf8": "Let's take a simple prediction as an example."
+    },
+    {
+      "rank": 82,
+      "score": 1.1459618158128437,
+      "stem_score": 1.1459618158128437,
+      "style_cost": 1.7630181781736058,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1286261519391567878"
+      ],
+      "text": "But it is always possible to turn any given value into a fact through the process of agent binding.",
+      "candidate_hex": "42757420697420697320616c7761797320706f737369626c6520746f207475726e20616e7920676976656e2076616c756520696e746f20612066616374207468726f756768207468652070726f63657373206f66206167656e742062696e64696e672e",
+      "candidate_utf8": "But it is always possible to turn any given value into a fact through the process of agent binding."
+    },
+    {
+      "rank": 83,
+      "score": 1.1459692162005441,
+      "stem_score": 1.1459692162005441,
+      "style_cost": 1.7630295633854525,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1287919314096533504"
+      ],
+      "text": "In this case, the value can be measured in terms of investment.",
+      "candidate_hex": "496e207468697320636173652c207468652076616c75652063616e206265206d6561737572656420696e207465726d73206f6620696e766573746d656e742e",
+      "candidate_utf8": "In this case, the value can be measured in terms of investment."
+    },
+    {
+      "rank": 84,
+      "score": 1.1462477410563172,
+      "stem_score": 1.1462477410563172,
+      "style_cost": 1.7634580631635648,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1291756970232381440"
+      ],
+      "text": "We can say the thermostat has a belief about the current temperature because it is possible to the thermostat to be mistaken.",
+      "candidate_hex": "57652063616e207361792074686520746865726d6f737461742068617320612062656c6965662061626f7574207468652063757272656e742074656d7065726174757265206265636175736520697420697320706f737369626c6520746f2074686520746865726d6f7374617420746f206265206d697374616b656e2e",
+      "candidate_utf8": "We can say the thermostat has a belief about the current temperature because it is possible to the thermostat to be mistaken."
+    },
+    {
+      "rank": 85,
+      "score": 1.1467308818150557,
+      "stem_score": 1.1467308818150557,
+      "style_cost": 1.7642013566385473,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1296569467036741632"
+      ],
+      "text": "The canonical example of calculating the information contained in an event is of course the fair coin flip.",
+      "candidate_hex": "5468652063616e6f6e6963616c206578616d706c65206f662063616c63756c6174696e672074686520696e666f726d6174696f6e20636f6e7461696e656420696e20616e206576656e74206973206f6620636f7572736520746865206661697220636f696e20666c69702e",
+      "candidate_utf8": "The canonical example of calculating the information contained in an event is of course the fair coin flip."
+    },
+    {
+      "rank": 86,
+      "score": 1.146777381103782,
+      "stem_score": 1.146777381103782,
+      "style_cost": 1.7642728940058183,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1281549940943130626"
+      ],
+      "text": "Colors are not a property of objects, rather they are generated in the minds of the observers.",
+      "candidate_hex": "436f6c6f727320617265206e6f7420612070726f7065727479206f66206f626a656374732c207261746865722074686579206172652067656e65726174656420696e20746865206d696e6473206f6620746865206f62736572766572732e",
+      "candidate_utf8": "Colors are not a property of objects, rather they are generated in the minds of the observers."
+    },
+    {
+      "rank": 87,
+      "score": 1.1504068745392344,
+      "stem_score": 1.1504068745392344,
+      "style_cost": 1.7698567300603607,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288800353086054400"
+      ],
+      "text": "Value is always assigned to differences between possibilities.",
+      "candidate_hex": "56616c756520697320616c776179732061737369676e656420746f20646966666572656e636573206265747765656e20706f73736962696c69746965732e",
+      "candidate_utf8": "Value is always assigned to differences between possibilities."
+    },
+    {
+      "rank": 88,
+      "score": 1.1510437100210922,
+      "stem_score": 1.1510437100210922,
+      "style_cost": 1.7708364769555263,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1286623367882301440"
+      ],
+      "text": "Only conditionals can be true or false.",
+      "candidate_hex": "4f6e6c7920636f6e646974696f6e616c732063616e2062652074727565206f722066616c73652e",
+      "candidate_utf8": "Only conditionals can be true or false."
+    },
+    {
+      "rank": 89,
+      "score": 1.1517897059997309,
+      "stem_score": 1.1517897059997309,
+      "style_cost": 1.771984163076509,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1285899976787275776"
+      ],
+      "text": "Interpretation is a creative process because it creates meaning.",
+      "candidate_hex": "496e746572707265746174696f6e20697320612063726561746976652070726f6365737320626563617573652069742063726561746573206d65616e696e672e",
+      "candidate_utf8": "Interpretation is a creative process because it creates meaning."
+    },
+    {
+      "rank": 90,
+      "score": 1.1518872086519325,
+      "stem_score": 1.1518872086519325,
+      "style_cost": 1.7721341671568192,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1287919315564535808"
+      ],
+      "text": "When someone insures their property, that is a trade.",
+      "candidate_hex": "5768656e20736f6d656f6e6520696e73757265732074686569722070726f70657274792c207468617420697320612074726164652e",
+      "candidate_utf8": "When someone insures their property, that is a trade."
+    },
+    {
+      "rank": 91,
+      "score": 1.152929585644042,
+      "stem_score": 1.152929585644042,
+      "style_cost": 1.7737378240677568,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1280997860234928132"
+      ],
+      "text": "A belief is really a model of conditional behavior.",
+      "candidate_hex": "412062656c696566206973207265616c6c792061206d6f64656c206f6620636f6e646974696f6e616c206265686176696f722e",
+      "candidate_utf8": "A belief is really a model of conditional behavior."
+    },
+    {
+      "rank": 92,
+      "score": 1.1534313783395365,
+      "stem_score": 1.1534313783395365,
+      "style_cost": 1.774509812830056,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1299056315659059202"
+      ],
+      "text": "the cost imposed by the customer on the store, is equal to the price of the coffee mug.",
+      "candidate_hex": "74686520636f737420696d706f7365642062792074686520637573746f6d6572206f6e207468652073746f72652c20697320657175616c20746f20746865207072696365206f662074686520636f66666565206d75672e",
+      "candidate_utf8": "the cost imposed by the customer on the store, is equal to the price of the coffee mug."
+    },
+    {
+      "rank": 93,
+      "score": 1.1541136330696564,
+      "stem_score": 1.1541136330696564,
+      "style_cost": 1.775559435491779,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288800356936421387"
+      ],
+      "text": "If another agent is a counter-party to the action, where the cost to one becomes the benefit to the other, that is called a \"transaction\".",
+      "candidate_hex": "496620616e6f74686572206167656e74206973206120636f756e7465722d706172747920746f2074686520616374696f6e2c2077686572652074686520636f737420746f206f6e65206265636f6d6573207468652062656e6566697420746f20746865206f746865722c20746861742069732063616c6c6564206120227472616e73616374696f6e222e",
+      "candidate_utf8": "If another agent is a counter-party to the action, where the cost to one becomes the benefit to the other, that is called a \"transaction\"."
+    },
+    {
+      "rank": 94,
+      "score": 1.1541694801017417,
+      "stem_score": 1.1541694801017417,
+      "style_cost": 1.7756453540026793,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1288800354684014592"
+      ],
+      "text": "The only thing you can ever say about the value of something is that it is more or less or the same or the complement (negative) of the value of something else.",
+      "candidate_hex": "546865206f6e6c79207468696e6720796f752063616e2065766572207361792061626f7574207468652076616c7565206f6620736f6d657468696e672069732074686174206974206973206d6f7265206f72206c657373206f72207468652073616d65206f722074686520636f6d706c656d656e7420286e6567617469766529206f66207468652076616c7565206f6620736f6d657468696e6720656c73652e",
+      "candidate_utf8": "The only thing you can ever say about the value of something is that it is more or less or the same or the complement (negative) of the value of something else."
+    },
+    {
+      "rank": 95,
+      "score": 1.154413545528463,
+      "stem_score": 1.154413545528463,
+      "style_cost": 1.7760208392745584,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1290609033133662209"
+      ],
+      "text": "To be aware is to maintain an internal model that is causally correlated with something else.",
+      "candidate_hex": "546f20626520617761726520697320746f206d61696e7461696e20616e20696e7465726e616c206d6f64656c20746861742069732063617573616c6c7920636f7272656c61746564207769746820736f6d657468696e6720656c73652e",
+      "candidate_utf8": "To be aware is to maintain an internal model that is causally correlated with something else."
+    },
+    {
+      "rank": 96,
+      "score": 1.1544963780603794,
+      "stem_score": 1.1544963780603794,
+      "style_cost": 1.776148273939045,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1344867100075163653"
+      ],
+      "text": "Any difference between preferences (about how the world should be) and beliefs (about how the word is).",
+      "candidate_hex": "416e7920646966666572656e6365206265747765656e20707265666572656e636573202861626f757420686f772074686520776f726c642073686f756c642062652920616e642062656c69656673202861626f757420686f772074686520776f7264206973292e",
+      "candidate_utf8": "Any difference between preferences (about how the world should be) and beliefs (about how the word is)."
+    },
+    {
+      "rank": 97,
+      "score": 1.1550402513915345,
+      "stem_score": 1.1550402513915345,
+      "style_cost": 1.7769850021408222,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1283363291277012995"
+      ],
+      "text": "The definition of property depends on an agent and vice versa.",
+      "candidate_hex": "54686520646566696e6974696f6e206f662070726f706572747920646570656e6473206f6e20616e206167656e7420616e6420766963652076657273612e",
+      "candidate_utf8": "The definition of property depends on an agent and vice versa."
+    },
+    {
+      "rank": 98,
+      "score": 1.1566742320151129,
+      "stem_score": 1.1566742320151129,
+      "style_cost": 1.779498818484789,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1298420492022558722"
+      ],
+      "text": "Think of information as a transformation, from environment to agent.",
+      "candidate_hex": "5468696e6b206f6620696e666f726d6174696f6e2061732061207472616e73666f726d6174696f6e2c2066726f6d20656e7669726f6e6d656e7420746f206167656e742e",
+      "candidate_utf8": "Think of information as a transformation, from environment to agent."
+    },
+    {
+      "rank": 99,
+      "score": 1.1568147850665413,
+      "stem_score": 1.1568147850665413,
+      "style_cost": 1.7797150539485251,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1282638731904770048"
+      ],
+      "text": "When something doesn't make sense it doesn't fit into our model of the world.",
+      "candidate_hex": "5768656e20736f6d657468696e6720646f65736e2774206d616b652073656e736520697420646f65736e27742066697420696e746f206f7572206d6f64656c206f662074686520776f726c642e",
+      "candidate_utf8": "When something doesn't make sense it doesn't fit into our model of the world."
+    },
+    {
+      "rank": 100,
+      "score": 1.1571978058352914,
+      "stem_score": 1.1571978058352914,
+      "style_cost": 1.780304316669679,
+      "format_cost": 0.0,
+      "format": "exact",
+      "family": "attested",
+      "evidence_ids": [
+        "1301511348661215232"
+      ],
+      "text": "It seems predicting the end of the world is more popular than ever.",
+      "candidate_hex": "4974207365656d732070726564696374696e672074686520656e64206f662074686520776f726c64206973206d6f726520706f70756c6172207468616e20657665722e",
+      "candidate_utf8": "It seems predicting the end of the world is more popular than ever."
+    }
+  ],
+  "match": null,
+  "censored": false,
+  "pool_exhausted": true,
+  "duplicate_bytes_if_exhausted": 27,
+  "cpu_seconds": 9.25511,
+  "wall_seconds": 9.278775,
+  "unique_bytes_per_cpu_second": 66493.538,
+  "unique_bytes_per_wall_second": 66323.95,
+  "peak_rss_kib": 668688
+}

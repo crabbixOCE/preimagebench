@@ -1,0 +1,169 @@
+{
+  "author": "macterra",
+  "thread_index_source": "https://www.nitter.cf/macterra/status/1283499894364426247",
+  "baseline_posts": 79,
+  "indexed_roots": 51,
+  "roots_succeeded": 33,
+  "thread_author_posts": 247,
+  "timeline_author_posts": 28,
+  "output_author_posts": 350,
+  "failures": [
+    {
+      "kind": "thread",
+      "id": "1301841532228636672",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1304012468042305537",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1306553229493272576",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1310181429234589696",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1310539647668412417",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1311266675971457024",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1312752284309303296",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1314160585815339009",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1316332977568219138",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1317840373012701191",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1318873869940293632",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1319235364893196288",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1321407179971268608",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1323603415692435457",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1323960966506254336",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1324330710778470401",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1326138087890628609",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "thread",
+      "id": "1344662565603971080",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-01-01",
+      "end": "2021-01-31",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-01-31",
+      "end": "2021-03-02",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-03-02",
+      "end": "2021-04-01",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-04-01",
+      "end": "2021-05-01",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-05-01",
+      "end": "2021-05-31",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-05-31",
+      "end": "2021-06-30",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-06-30",
+      "end": "2021-07-30",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-07-30",
+      "end": "2021-08-29",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-08-29",
+      "end": "2021-09-28",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-09-28",
+      "end": "2021-10-28",
+      "error": "NoAccountError"
+    },
+    {
+      "kind": "timeline",
+      "start": "2021-10-28",
+      "end": "2021-11-10",
+      "error": "NoAccountError"
+    }
+  ],
+  "wall_seconds": 187.709
+}
