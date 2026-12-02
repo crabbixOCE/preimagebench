@@ -420,7 +420,6 @@ async function renderAll() {
     ['fig1a_prompt_anatomy.png', fig1aHtml()],
     ['fig1_prompt_ablation.png', fig1Html()],
     ['fig2_4gram_prompt_sensitivity.png', fig2Html()],
-    ['fig3_blind_arxiv_stress_test.png', fig3Html()],
   ];
 
   for (const [name, html] of figs) {

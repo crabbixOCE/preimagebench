@@ -13,6 +13,8 @@ Empirical tests of **LLM-assisted SHA-256 preimage recovery** on unsalted text c
 
 ### 1. Clause-by-clause prompt ablation on the Anthropic title (`Qwen3.5-35B-A3B`)
 
+![Arthur's prompt and ablated clauses](figures/fig1a_prompt_anatomy.png)
+
 ![Prompt ablation on the Anthropic title](figures/fig1_prompt_ablation.png)
 
 - Replicating Arthur B.'s exact 16-rollout Claude Opus 5.5 + `Qwen3.5-35B-A3B` setup gave **57.13 bits** (95% bootstrap CI `55.6–62.2`, vs. his `49.18`).
@@ -28,9 +30,13 @@ Empirical tests of **LLM-assisted SHA-256 preimage recovery** on unsalted text c
 
 ### 3. Blind 4-gram stress test on 5 post-cutoff arXiv `cs.CR` papers (Nov 2026)
 
-![Blind 4-gram recovery on 5 post-cutoff arXiv papers](figures/fig3_blind_arxiv_stress_test.png)
-
-- Using one fixed, paper-agnostic prompt (~1,500 GPT-6.2 Sol titles per paper): **3 of 5** died on single mundane out-of-vocabulary words (`"Brief"`/`"introduction"`, `"Empirical"`, `"Status"`), **1 of 5** (22.9 bits under Qwen3.5) ballooned to **801.8 billion** 4-gram candidates, and **1 of 5** (35.0 bits under Qwen3.5) collapsed to **8,591 candidates** (~0.3 ms on GPU).
+| Post-Cutoff arXiv Paper (Nov 2026) | Qwen3.5 Surprisal | 4-Gram Search Outcome (~1,500 GPT-6.2 Sol titles) |
+|---|---:|---|
+| [VerfGraph: Efficient Zero-Knowledge Verifiable Graph Query Evaluation System](https://arxiv.org/abs/2611.04240) | 22.9 bits | **801.8B candidates** (48.0 bits) |
+| [Brief introduction to post-quantum cryptography in industrial applications](https://arxiv.org/abs/2611.12479) | 29.9 bits | **∞** (OOV: `"Brief"`, `"introduction"`) |
+| [Quantum Key Exchange from Public Quantum Money](https://arxiv.org/abs/2611.05985) | 35.0 bits | **8,591 candidates** (16.5 bits, ~0.3 ms GPU) |
+| [Empirical Assessment of Post-Quantum Cryptography Adoption Status in TLS](https://arxiv.org/abs/2611.09707) | 47.5 bits | **∞** (OOV: `"Empirical"`) |
+| [Empirical Study of Post-Quantum Cryptography Adoption Status in SSH Infrastructure](https://arxiv.org/abs/2611.09703) | 48.9 bits | **∞** (OOV: `"Empirical"`, `"Status"`) |
 
 ### 4. Live 4-gram GPU test on 5 unrevealed X prediction commitments (RTX 4070 SUPER)
 
