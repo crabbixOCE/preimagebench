@@ -43,7 +43,7 @@ Full structured results are in [experiments/real_titles/results/all_results.json
 ## Repository Layout
 
 - `figures/` — Publication-ready PNG figures (regenerable via `node experiments/real_titles/render_figures.mjs`).
-- `experiments/real_titles/` — Post-cutoff arXiv `cs.CR` dataset (`papers.json`), blind 5-tier clues (`clues.json`, `build_clues.py`), native-GPU offline solver runner (`gpu_runner.py`), and consolidated experimental results (`results/all_results.json`).
+- `experiments/real_titles/` — Post-cutoff arXiv `cs.CR` dataset (`papers.json`), blind 5-tier clues (`clues.json`, `build_clues.py`), exact verbatim prompts for every figure (`PROMPTS.md`, `prompts.json`), Witten–Bell 4-gram DFA compiler & exact candidate-count DP (`four_gram/dfa.py`, `four_gram/count_bands.cpp`, `four_gram/build_model_flex.py`), native-GPU offline solver runner (`gpu_runner.py`), and consolidated experimental results (`results/all_results.json`).
 - `preimagebench/` — Isolated Docker runner for public X prediction commitments (`prediction-commitments.csv`).
 - `sandbox/` — Minimal Docker image and CPU-metered worker for `preimagebench`.
 

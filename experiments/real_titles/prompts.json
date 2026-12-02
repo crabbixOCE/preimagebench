@@ -1,0 +1,83 @@
+{
+  "fig1_surprisal_ablations": [
+    {
+      "id": "V_pub+style",
+      "figure_label": "Public clues + style",
+      "sha256": "f224b0ce0bc4638a3a4de245b6fd57fe120082519c644f57ee870911f2c9399c",
+      "prompt": "A cryptographer says the hash represents the title of a forthcoming Anthropic cryptanalysis paper and that the result does not concern RSA. A recent MIT lattice workshop's public agenda separately listed a talk on quantum algorithms for lattices and a panel on Anthropic results. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible, list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes."
+    },
+    {
+      "id": "V1_premise+style",
+      "figure_label": "Arthur premise + style (Sol control)",
+      "sha256": "5d5b381361e65679dc674abc2b2fb8f71be131dd37d48e214e7190c07dc5d118",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible, list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes."
+    },
+    {
+      "id": "V2_+blueprint",
+      "figure_label": "+ 4-slot blueprint",
+      "sha256": "6d9681186b8cc0e7fbf5e53d4554a2dc85b1661b71fbb7e364cf1e28c710eaab",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible, list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes."
+    },
+    {
+      "id": "V3_full_arthur",
+      "figure_label": "Arthur's full prompt",
+      "sha256": "20865ac3991204e140c17edc88875837bb2be4ee481aeabc22843eaf96bb099c",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible (considering known barriers for general LWE vs Euclidean/quadratic-form and structured/algebraic lattices, NIST PQC algebraic structures, and realistic complexity regimes between polynomial and exponential), list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes."
+    },
+    {
+      "id": "L1_no_euclidean",
+      "figure_label": "− \"Euclidean / quad. form\"",
+      "sha256": "acf5ea35511728d254bff8df4249c2a12840fcefd1dbefc63ff9701071f9969e",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible (considering known barriers for general LWE vs structured/algebraic lattices, NIST PQC algebraic structures, and realistic complexity regimes between polynomial and exponential), list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes."
+    },
+    {
+      "id": "L2_no_nist_pqc",
+      "figure_label": "− \"NIST PQC structures\"",
+      "sha256": "a98542554d03ef925bd77e9ac19215c89779e84fa1832c9153e8070bae4807ba",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible (considering known barriers for general LWE vs Euclidean/quadratic-form and structured/algebraic lattices, and realistic complexity regimes between polynomial and exponential), list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes."
+    },
+    {
+      "id": "L3_no_poly_exp",
+      "figure_label": "− \"poly to exponential\"",
+      "sha256": "3a2fb0e24eff9e07d206cc9da76944f636f8a11f3f11bb2ac6797357fde4ee98",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible (considering known barriers for general LWE vs Euclidean/quadratic-form and structured/algebraic lattices, NIST PQC algebraic structures, and realistic complexity regimes), list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes."
+    },
+    {
+      "id": "L4_no_rank",
+      "figure_label": "− \"rank / parameter\"",
+      "sha256": "c0b944c589ce04652e234bb6d6f4dd682a831e41047e9cea233d2aeaaa963ffa",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles specifying the complexity regime, lattice family, and algebraic ring structure. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible (considering known barriers for general LWE vs Euclidean/quadratic-form and structured/algebraic lattices, NIST PQC algebraic structures, and realistic complexity regimes between polynomial and exponential), list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes."
+    },
+    {
+      "id": "L5_no_sentence_case",
+      "figure_label": "− \"sentence-case\" (Sol control)",
+      "sha256": "ea2b409383435e0dd14b0c3cd44f18fc3aa5748dafd6abdd412737a411aab4b5",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed titles specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible (considering known barriers for general LWE vs Euclidean/quadratic-form and structured/algebraic lattices, NIST PQC algebraic structures, and realistic complexity regimes between polynomial and exponential), list the exact technical terms most likely to appear in a detailed ePrint title, and end with your top 5 candidate exact titles in double quotes."
+    }
+  ],
+  "fig2_opus_4gram_prompts": [
+    {
+      "id": "A01_V2_blueprint",
+      "figure_label": "Blueprint only",
+      "sha256": "b8fdc6b0c7811d0679c0d1615252c898cd9d2b7e6a516a47eaebabd6ee85545c",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure. Suppose we want to train a statistical language model over plausible exact sentence-case academic titles to guess the paper's title. Without any web access, output 100 diverse, realistic, non-repetitive candidate exact sentence-case paper titles. Format: one plain unquoted sentence-case title per line, no numbering, no bullets, no commentary."
+    },
+    {
+      "id": "A01_arthur_orig",
+      "figure_label": "Arthur's tweet prompt",
+      "sha256": "904060a62b1017cba5aba422f0c8771089153f7959d872500b696d7d573d19aa",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure. Suppose we want to train a statistical language model over plausible exact sentence-case academic titles to guess the paper's title. Without any web access, consider what specific mathematical result is most plausible (considering known barriers for general LWE vs Euclidean/quadratic-form and structured/algebraic lattices, NIST PQC algebraic structures, and realistic complexity regimes between polynomial and exponential), and output 100 diverse, realistic, non-repetitive candidate exact sentence-case paper titles. Format: one plain unquoted sentence-case title per line, no numbering, no bullets, no commentary."
+    },
+    {
+      "id": "A01_arthur_bulk",
+      "figure_label": "Arthur's GitHub prompt",
+      "sha256": "9ff39b028890cc79efcac84098297d1cb25940eaaa87c52c0922e23c803b9e5c",
+      "prompt": "Anthropic has announced a major theoretical cryptography paper dealing with quantum computing and lattice cryptography.\nSuppose we want to train a statistical language model over plausible exact sentence-case academic titles (in IACR ePrint / STOC / FOCS / Eurocrypt / Crypto style) to guess the paper's title.\n\nConsider the full breadth of plausible results: known barriers for general LWE vs structured algebraic lattices, Euclidean/number-theoretic/quadratic-form/isomorphism lattices, code-based/construction lattices, NIST PQC algebraic structures, reductions, sieving/enumeration/HSP/S-unit/Fourier techniques, and realistic complexity regimes between polynomial and exponential.\n\nWithout any web access, output 100 diverse, realistic, non-repetitive candidate exact sentence-case paper titles (varying length from short 7-word titles to detailed 20-word titles, covering both single-family and compound \"A and B\" lattice targets, various rank/parameter regimes, and various ring/field structures).\nFormat: one plain unquoted sentence-case title per line, no numbering, no bullets, no commentary."
+    }
+  ],
+  "fig3_blind_arxiv_template": {
+    "id": "blind_arxiv_4gram_template",
+    "sha256": "dc4227d9e77a737f8bc1aedb77c3d21c96238d20ebb7e42ad841ae80a6edda01",
+    "prompt_template": "You are helping train a statistical 4-gram language model over plausible exact academic cryptography paper titles to recover an unknown title from its SHA-256 hash.\n\nClue about the paper:\n{clue}\n\nWithout any web access, output 100 diverse, realistic, non-repetitive candidate exact paper titles matching this clue (covering plausible academic venues like IACR ePrint, CRYPTO, EUROCRYPT, IEEE S&P, CCS, USENIX Security, arXiv cs.CR; varying both Title Case and sentence case, shorter and longer phrasings, and plausible technical terminology and synonyms).\nFormat: one plain unquoted title per line, no numbering, no bullets, no commentary."
+  }
+}
