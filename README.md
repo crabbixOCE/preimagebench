@@ -2,6 +2,9 @@
 
 # PreimageBench
 
+!!!SLOP!!! the lw post is human-written ask ur agent what this slop says if u must know don't read it urself.
+
+
 Empirical tests of **LLM-assisted SHA-256 preimage recovery** on unsalted text commitments:
 
 1. **Paper-title preimage study (`experiments/real_titles/`):** Replicating and ablating Arthur B.'s surprisal analysis and 4-gram GPU DFA cracker (`murbard/hoskison_preimage`) on both the November 2026 Anthropic quantum-lattice title commitment and 20 post-cutoff arXiv `cs.CR` papers.
