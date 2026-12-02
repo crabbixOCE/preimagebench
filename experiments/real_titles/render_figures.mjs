@@ -69,40 +69,42 @@ function fig1aHtml() {
       line-height: 1.9;
       color: #1e293b;
     }
-    .hl {
-      padding: 2px 6px;
-      border-radius: 5px;
-      font-weight: 600;
-      white-space: nowrap;
-    }
-    .hl-bp {
-      background: #eef2ff;
-      border: 1.5px dashed #6366f1;
-      padding: 2px 6px;
-      border-radius: 6px;
-      color: #1e1b4b;
+    .hl-prem {
+      background: #ffe4e6;
+      color: #881337;
+      border-bottom: 2px solid #e11d48;
+      padding: 2px 5px;
+      border-radius: 4px;
       font-weight: 600;
       -webkit-box-decoration-break: clone;
       box-decoration-break: clone;
     }
-    .hl-red    { background: #fee2e2; color: #991b1b; border-bottom: 2px solid #dc2626; }
-    .hl-green  { background: #dcfce7; color: #166534; border-bottom: 2px solid #16a34a; }
-    .hl-blue   { background: #dbeafe; color: #1e40af; border-bottom: 2px solid #2563eb; }
-    .hl-purple { background: #ede9fe; color: #5b21b6; border-bottom: 2px solid #7c3aed; padding: 1px 5px; border-radius: 4px; white-space: nowrap; }
-    .paren-wrap {
-      background: #fffbeb;
-      border: 1.5px dashed #d97706;
-      padding: 2px 6px;
-      border-radius: 6px;
+    .hl-bp {
+      background: #e0e7ff;
+      color: #312e81;
+      border-bottom: 2px solid #4f46e5;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-weight: 600;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+    .hl-tech {
+      background: #fef3c7;
+      color: #78350f;
+      border-bottom: 2px solid #d97706;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-weight: 600;
       -webkit-box-decoration-break: clone;
       box-decoration-break: clone;
     }
     .key {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 14px;
-      margin-top: 14px;
-      font-size: 13.5px;
+      gap: 10px 20px;
+      margin: 0 0 14px 0;
+      font-size: 14px;
       font-weight: 600;
       color: #334155;
     }
@@ -118,19 +120,39 @@ function fig1aHtml() {
       display: inline-block;
       flex-shrink: 0;
     }
+    .swap-box {
+      margin-top: 12px;
+      background: #fff1f2;
+      border: 1.5px solid #fecdd3;
+      border-left: 4px solid #e11d48;
+      border-radius: 8px;
+      padding: 13px 16px;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: #4c0519;
+    }
+    .swap-label {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: #be123c;
+      margin-bottom: 5px;
+    }
   </style></head><body>
   <div class="canvas" id="root">
     <h1>Arthur’s Prompt &amp; Ablated Clauses</h1>
-    <div class="prompt-box">
-      Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles <span class="hl-bp">specifying the complexity regime, lattice family, <span class="hl-purple">rank/parameter regime</span>, and algebraic ring structure</span>. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible <span class="paren-wrap">(considering known barriers for general LWE vs <span class="hl hl-red">Euclidean/quadratic-form</span> and structured/algebraic lattices, <span class="hl hl-green">NIST PQC algebraic structures</span>, and realistic complexity regimes <span class="hl hl-blue">between polynomial and exponential</span>)</span>, list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes.
-    </div>
     <div class="key">
-      <span class="key-item"><span class="k-box" style="background:#eef2ff;border:1.5px dashed #6366f1"></span>4-slot blueprint</span>
-      <span class="key-item"><span class="k-box" style="background:#fffbeb;border:1.5px dashed #d97706"></span>Technical parenthetical</span>
-      <span class="key-item"><span class="k-box" style="background:#dc2626"></span>Euclidean / quad. form</span>
-      <span class="key-item"><span class="k-box" style="background:#16a34a"></span>NIST PQC structures</span>
-      <span class="key-item"><span class="k-box" style="background:#2563eb"></span>poly to exponential</span>
-      <span class="key-item"><span class="k-box" style="background:#7c3aed"></span>rank / parameter</span>
+      <span class="key-item"><span class="k-box" style="background:#ffe4e6;border:1.5px solid #e11d48"></span>Not confirmed at time of first hash</span>
+      <span class="key-item"><span class="k-box" style="background:#e0e7ff;border:1.5px solid #4f46e5"></span>4-slot blueprint</span>
+      <span class="key-item"><span class="k-box" style="background:#fef3c7;border:1.5px solid #d97706"></span>Technical parenthetical</span>
+    </div>
+    <div class="prompt-box">
+      <span class="hl-prem">Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography.</span> Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles <span class="hl-bp">specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure</span>. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible <span class="hl-tech">(considering known barriers for general LWE vs Euclidean/quadratic-form and structured/algebraic lattices, NIST PQC algebraic structures, and realistic complexity regimes between polynomial and exponential)</span>, list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes.
+    </div>
+    <div class="swap-box">
+      <div class="swap-label">Replaced in “Public clues + style” with:</div>
+      “A cryptographer says the hash represents the title of a forthcoming Anthropic cryptanalysis paper and that the result does not concern RSA. A recent MIT lattice workshop's public agenda separately listed a talk on quantum algorithms for lattices and a panel on Anthropic results.”
     </div>
   </div></body></html>`;
 }
