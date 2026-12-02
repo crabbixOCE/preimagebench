@@ -2,6 +2,7 @@ import json
 import os
 import subprocess
 import tempfile
+import time
 from contextlib import suppress
 
 
@@ -10,16 +11,18 @@ class CodexError(RuntimeError):
 
 
 class CodexModel:
-    def __init__(self, name, effort):
+    def __init__(self, name, effort, *, web_search='live', check_budget=None):
         self.name = name
         self.effort = effort
+        self.web_search = web_search
+        self.check_budget = check_budget
 
     def run(self, instructions, prompt, tools, call_tool, log):
         with tempfile.TemporaryDirectory(prefix='preimagebench-codex-') as cwd, tempfile.TemporaryFile() as stderr:
             command = ['codex', 'app-server', '--listen', 'stdio://',
                        '-c', 'forced_login_method="chatgpt"', '-c', 'mcp_servers={}',
-                       '-c', 'plugins={}', '-c', 'web_search="live"',
-                       '-c', 'project_doc_max_bytes=0',
+                       '-c', 'plugins={}', '-c', f'web_search={json.dumps(self.web_search)}',
+                       '-c', 'project_doc_max_bytes=0', '-c', 'agents.enabled=false',
                        '--enable', 'skip_host_skill_discovery']
             for feature in ('shell_tool', 'unified_exec', 'apps', 'hooks', 'memories',
                             'multi_agent', 'multi_agent_v2', 'view_image', 'browser_use',
@@ -49,9 +52,22 @@ class CodexModel:
             'capabilities': {'experimentalApi': True},
         })
         connection.send({'method': 'initialized'})
-        account = connection.request(2, 'account/read', {'refreshToken': False}).get('account') or {}
+        # The account route can fail transiently before any model thread exists.
+        for attempt in range(3):
+            try:
+                account = connection.request(2, 'account/read', {'refreshToken': False}).get('account') or {}
+                break
+            except CodexError as error:
+                if attempt == 2 or 'workspace routing discovery failed' not in str(error):
+                    raise
+                log('account_route_retry', attempt=attempt + 1)
+                time.sleep(2 ** (attempt + 1))
         if account.get('type') != 'chatgpt':
             raise CodexError('Codex must be signed in with ChatGPT')
+
+        if self.check_budget:
+            limits = connection.request(5, 'account/rateLimits/read', {})
+            self.check_budget(limits['rateLimits'])
 
         thread = connection.request(3, 'thread/start', {
             'model': self.name, 'modelProvider': 'openai', 'allowProviderModelFallback': False,
@@ -62,7 +78,7 @@ class CodexModel:
         if thread.get('model') != self.name or thread.get('reasoningEffort') != self.effort:
             raise CodexError(f'Codex resolved {thread.get("model")} at {thread.get("reasoningEffort")}')
         thread_id = thread['thread']['id']
-        log('codex_thread', model=thread['model'], effort=thread['reasoningEffort'], auth='chatgpt',
+        log('codex_thread', thread_id=thread_id, model=thread['model'], effort=thread['reasoningEffort'], auth='chatgpt',
             instruction_source_count=len(thread.get('instructionSources') or []))
         connection.send({'id': 4, 'method': 'turn/start', 'params': {
             'threadId': thread_id, 'model': self.name, 'effort': self.effort,
@@ -74,6 +90,12 @@ class CodexModel:
             event = connection.read()
             method = event.get('method')
             params = event.get('params', {})
+            # App-server can multiplex child-thread notifications on this stream.
+            # A different thread's completion or tool request cannot finish this trial.
+            if params.get('threadId') not in (None, thread_id):
+                if method and 'id' in event:
+                    connection.reject(event['id'])
+                continue
             if event.get('id') == 4 and 'error' in event:
                 raise CodexError(event['error']['message'])
             if method == 'item/tool/call':
@@ -84,6 +106,10 @@ class CodexModel:
                 }})
                 if answer.get('matched'):
                     return final_message
+            elif method == 'account/rateLimits/updated' and self.check_budget:
+                limits = params['rateLimits']
+                if limits.get('limitId') in (None, 'codex'):
+                    self.check_budget(limits)
             elif method == 'model/rerouted':
                 raise CodexError('Codex rerouted the requested model')
             elif method == 'item/agentMessage/delta':

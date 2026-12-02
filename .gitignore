@@ -1,5 +1,7 @@
 .venv/
 __pycache__/
+*.pyc
 runs/
 .env
 accounts.db*
+.committed-title/

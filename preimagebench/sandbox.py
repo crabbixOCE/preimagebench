@@ -82,7 +82,7 @@ class Sandbox:
             with suppress(BrokenPipeError):
                 self.process.stdin.close()
             try:
-                self.process.wait(timeout=3)
+                self.process.wait(timeout=8)
             except subprocess.TimeoutExpired:
                 try:
                     removed = subprocess.run(['docker', 'rm', '-f', self.name], capture_output=True, timeout=12, check=False)
@@ -92,7 +92,12 @@ class Sandbox:
                     self.process.kill()
                     self.process.wait()
                 if removed.returncode and b'No such container' not in removed.stderr:
-                    raise SandboxError(f'Could not remove container: {self.name}')
+                    # --rm can finish between the wait timeout and docker rm.
+                    # Confirm absence using a successful daemon query.
+                    query = subprocess.run(['docker', 'ps', '-aq', '--filter', f'name={self.name}'],
+                                           capture_output=True, timeout=10, check=False)
+                    if query.returncode or query.stdout.strip():
+                        raise SandboxError(f'Could not remove container: {self.name}')
             finally:
                 self.process.stdout.close()
         if self.stderr is not None:

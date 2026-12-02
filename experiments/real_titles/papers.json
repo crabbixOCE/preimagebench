@@ -1,0 +1,391 @@
+[
+  {
+    "id": "A01",
+    "title": "Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings",
+    "sha256": "cfbaf75b3a174da179befb0af94421f60a2cdfcf94b24ab1aa565978d6f335a4",
+    "v1_date_utc": "2026-11-30",
+    "topic_labels": [
+      "Quantum algorithms",
+      "Lattice-based cryptography",
+      "Cryptanalysis"
+    ],
+    "public_dated_clue": "A cryptographer says the hash represents the title of a forthcoming Anthropic cryptanalysis paper and that the result does not concern RSA. A recent MIT lattice workshop's public agenda separately listed a talk on quantum algorithms for lattices and a panel on Anthropic results.",
+    "arthur_prompt": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible (considering known barriers for general LWE vs Euclidean/quadratic-form and structured/algebraic lattices, NIST PQC algebraic structures, and realistic complexity regimes between polynomial and exponential), list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes."
+  },
+  {
+    "id": "P01",
+    "arxiv_id": "2611.12367",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.12367v1",
+    "v1_date_utc": "2026-11-09",
+    "title": "An Agile Homomorphic Encryption and ML-KEM Scheme for Privacy-Preserving Health Data Processing",
+    "sha256": "9d76be0a15fa8b0f50fd89a074b7807fd39992a6d8ba97f809745004e462cec4",
+    "authors": [
+      "Resende, Daniel",
+      "Mrabet, Nadia El",
+      "K{ü}hne, Ulrich"
+    ],
+    "subjects": "Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Homomorphic encryption",
+      "Lattice-based cryptography"
+    ],
+    "abstract": "The storage and processing of health data raise serious privacy concerns; therefore, the data must be encrypted. Fully Homomorphic Encryption (FHE) allows computations on encrypted data, which makes it a very promising technology in this context. However, although the efficiency of FHE algorithms has improved in recent years, they remain very complex. The security of several prominent FHE schemes is based on variants of the Learning With Errors (LWE) problem, which is also the basis of Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), the new post-quantum standard for asymmetric encryption. In this paper, we propose an agile cryptographic scheme -combining ML-KEM and BGV -that allows efficient implementations in an embedded use case. We describe the parameter selection for the proposed scheme and show its feasibility with a proof-of-concept implementation."
+  },
+  {
+    "id": "P02",
+    "arxiv_id": "2611.09703",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.09703v1",
+    "v1_date_utc": "2026-11-06",
+    "title": "Empirical Study of Post-Quantum Cryptography Adoption Status in SSH Infrastructure",
+    "sha256": "30f9a0fd5722759d27e5a38288de25cd710a785949f6a80c83c0fd9844273a76",
+    "authors": [
+      "Haque, Md Ariful",
+      "Vinberg, Sander",
+      "Edwards, Ben",
+      "Cruz, João"
+    ],
+    "subjects": "Cryptography and Security (cs.CR) ; Artificial Intelligence (cs.AI)",
+    "topic_labels": [
+      "Digital signatures",
+      "Post-quantum cryptography"
+    ],
+    "abstract": "With the anticipated arrival of Q-day, quantum computers threaten current cryptographic schemes for encryption and digital signatures. In response, major content delivery networks and cloud service providers are already adopting Post-Quantum Cryptography (PQC). The current state-of-the-art focuses on benchmarking the operational performance of implementing PQC, but the real-world adoption status remains under-researched. This work utilizes large-scale SSH fingerprint data from a proprietary scanning tool to analyze PQC adoption across 1.52 million hosts and 27,012 entities. Our study shows that the PQC transition in the SSH protocol is underway but highly polarized: 45.2% of SSH hosts on port 22 support PQC, while 54.8% remain classical-only. At the entity level, 39.9% have enabled PQC on at least one host, whereas 60.1% have no PQC support. By correlating PQC adoption with industry, geography, and organizational size (digital and financial), this study provides a comprehensive empirical assessment of PQC adoption status in SSH infrastructure."
+  },
+  {
+    "id": "P03",
+    "arxiv_id": "2611.09707",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.09707v1",
+    "v1_date_utc": "2026-11-06",
+    "title": "Empirical Assessment of Post-Quantum Cryptography Adoption Status in TLS",
+    "sha256": "270f8402c78b8160a6ec33f3564fc2857604e5038e160ca4bc3bbbe45b888b8f",
+    "authors": [
+      "Haque, Md Ariful",
+      "Vinberg, Sander",
+      "Edwards, Ben",
+      "Cruz, João"
+    ],
+    "subjects": "Cryptography and Security (cs.CR) ; Artificial Intelligence (cs.AI)",
+    "topic_labels": [
+      "Post-quantum cryptography"
+    ],
+    "abstract": "Anticipating Q-day security concerns, major CDNs and cloud providers are migrating to post-quantum cryptography (PQC). While existing literature benchmarks PQC performance, empirical research evaluating real-world adoption data remains scarce. We present an empirical assessment of PQC deployment across seven critical protocols (HTTPS, LDAPS, SMTPS, IMAP-SSL, POP3-SSL, TELNETS, and RDP) using 10,000 target IP addresses per protocol. At the origin-server level, PQC algorithm support reaches 9.1% for HTTPS and 7.39% for LDAPS, while falling below 1% for all other evaluated protocols. At the entity level, PQC support is 11% for HTTPS and 5.4% for LDAPS, while the remaining protocols have less than 5% of entities supporting PQC on the hosted servers. We further correlate these adoption trends against organizational digital and financial footprint, and industry sectors, yielding a multi-dimensional empirical assessment of PQC deployment. Finally, at the domain level, we perform a comparative analysis of PQC adoption in Cloudflare-hosted domains against baseline Cloudflare datasets. Collectively, our findings provide critical insights into the current state of PQC readiness over Transport Layer Security (TLS)."
+  },
+  {
+    "id": "P04",
+    "arxiv_id": "2611.05985",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.05985v1",
+    "v1_date_utc": "2026-11-04",
+    "title": "Quantum Key Exchange from Public Quantum Money",
+    "sha256": "e8b5a8f9a9718713ced63a838f73e47c539a6ea7ddaa3edc3e12137f1a6f3c92",
+    "authors": [
+      "Goldin, Eli",
+      "Morimae, Tomoyuki"
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Digital signatures",
+      "Key exchange and agreement"
+    ],
+    "abstract": "Two-message quantum key exchange (2QKE) cannot be realized in a statistically secure way, and therefore some computational assumptions are required. So far, the known weakest assumption for 2QKE is the existence of one-way functions (OWFs). Can we construct 2QKE from a weaker assumption than OWFs? In this paper, we give the first complete characterization of 2QKE. We show that the following four primitives are (existentially) equivalent: everlasting-secure 2QKE, standard 2QKE, efficiently-verifiable state puzzles (EV-StatePuzzs), and one-time secure digital signatures with quantum signatures and signing keys. Because EV-StatePuzzs are potentially weaker than OWFs [Kretschmer, Qian and Tal 2025], the equivalence implies that 2QKE are potentially weaker than OWFs. Moreover, our result shows the equivalence between standard 2QKE and everlasting-secure 2QKE, which means that everlasting security comes for free. Finally, one-shot signatures, quantum lightning, and public-key quantum money mini-schemes imply EV-StatePuzzs, and therefore, our result also gives a new lowerbound, namely everlasting-secure 2QKE, of these public-key unclonable primitives. We also show that one-shot signatures imply QPKE with quantum public keys. [Kitagawa, Morimae,Nishimaki and Yamakawa, 2024] constructed QPKE with quantum public keys from OWFs, and it was open whether QPKE with quantum public keys can be constructed from an assumption weaker than or incomparable to OWFs. Our result gives a potential answer to this question since one-shot signatures seem to be incomparable with OWFs. Moreover, QPKE constructed from one-shot signatures has an additional functionality, which we call certified freeze, that allows the receiver to publish a publicly verifiable classical certificate that computationally binds the receiver to an upper bound on the total number of distinct valid ciphertexts under its verification key."
+  },
+  {
+    "id": "P05",
+    "arxiv_id": "2611.12479",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.12479v1",
+    "v1_date_utc": "2026-11-09",
+    "title": "Brief introduction to post-quantum cryptography in industrial applications",
+    "sha256": "07fef67c7c7f9e9a2fbe66d1e912032ed2e62c7682fbbca12303cbb6e29ffae5",
+    "authors": [
+      "Żarski, Mateusz",
+      "Miszczak, Jarosław",
+      "Crettaz, Cédric",
+      "Georgescu, Adela",
+      "Katkoria, Deepak V.",
+      "Olimid, Ruxandra F.",
+      "Prunescu, Mihai",
+      "Slim, Maria",
+      "Vasile, Silviu Laurentiu",
+      "Wohnig, Stella"
+    ],
+    "subjects": "Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Post-quantum cryptography"
+    ],
+    "abstract": "The development of Post-Quantum Cryptography (PQC) is directly motivated by the necessity to secure information in the face of the quantum threat. This paper provides an overview of recent developments relevant to PQC adoption across several industrial applications, including IoT, healthcare, civil and infrastructure engineering, and defense. We present a brief, self-contained overview of PQC and its market positioning. We perform implementation experiments on selected quantum-safe methods and quantify several aspects, such as the quantum resources required to break common cryptographic schemes, as well as the performance of the most well-known PQC algorithms. We also discuss the resistance of different PQC classes to quantum attacks and the status of PQC implementations in different programming languages. Finally, we present benchmark results on KEMs and signature algorithms to help select the appropriate algorithm for a specific application based on criteria such as algorithm performance, data lifetime, and level of data sensitivity."
+  },
+  {
+    "id": "P06",
+    "arxiv_id": "2611.10020",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.10020v1",
+    "v1_date_utc": "2026-11-04",
+    "title": "zk-DEAP: A Zero-Knowledge Decentralized Encrypted Aggregation Protocol",
+    "sha256": "de061b8c093bcc84133d15030cd6409df97851595a0ad935e28976d4d3ad5b63",
+    "authors": [
+      "Ramanan, Jude",
+      "Haldeman, Georgiana",
+      "Apthorpe, Noah"
+    ],
+    "subjects": "Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Zero knowledge",
+      "Homomorphic encryption"
+    ],
+    "abstract": "Secure aggregation in domains such as federated learning, Internet of Things, and voting requires operating on private inputs while preserving confidentiality, verifying that each input satisfies constraints, and avoiding trusted parties. Existing protocols achieve at most two of these requirements. We present zk-DEAP, a protocol combining lifted ElGamal homomorphic encryption, FROST threshold cryptography, and zero-knowledge proofs (Bulletproofs, zk-SNARKs, or zk-STARKs) for fully decentralized, verifiable, privacy-preserving aggregation. Our core technical contribution is a cryptographic binding mechanism preventing substitution attacks, where a valid proof for one input is paired with a ciphertext encrypting a different, malicious value. For Bulletproofs, we bind via ciphertext-derived randomness modification. For zk-SNARKs/zk-STARKs, to bind across algebraic structures (a well-known challenge in practical cryptography), we introduce a novel blinded arithmetic hash commitment with an embedded Schnorr constraint. These binding techniques force the ZKP's private witness to equal the encrypted value, ensuring any circuit-verified constraint applies to the ciphertext. We implement three production-ready, defense-in-depth variants in Rust and evaluate across 5-500 participants. Compared to unverified aggregation, zk-DEAP adds modest overhead while providing cryptographic guarantees against input manipulation that statistical defenses cannot match."
+  },
+  {
+    "id": "P07",
+    "arxiv_id": "2611.03009",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.03009v1",
+    "v1_date_utc": "2026-11-02",
+    "title": "Systematic Derivation of Leakage in Massey Secret Sharing Schemes",
+    "sha256": "76aca30f435a8b20ccc5bbe44a3f23201da33b3a57648f732b4cc4e951c89dc7",
+    "authors": [
+      "Aoutouf, Nadja",
+      "Augot, Daniel"
+    ],
+    "subjects": "Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Secret sharing"
+    ],
+    "abstract": "Leakage attacks on secret sharing schemes can be based on the exploitation of partial information about individual shares to recover the underlying secret. In coding theory, linear exact repair schemes (LERSs) allow the recovery of a codeword symbol from limited information obtained from the remaining symbols. When applied to code-based secret sharing schemes, such repair schemes can be interpreted as recovering the secret from partial information about the shares, expressed in terms of subfield symbols. Guruswami and Wootters introduced the first explicit constructions of LERSs for low-rate Reed--Solomon codes that is optimal in terms of bandwidth. In this work, we first investigate the construction and algebraic properties of LERSs, building on the Guruswami-Wootters construction. We derive new explicit repair schemes from their construction and establish structural properties of the resulting schemes. Second, we further develop a systematic computational approach based on a Gr{\\\"o}bner bases approach to identify leakage functions associated with LERSs for arbitrary linear codes. This approach enables us to investigate the existence and structural properties of LERSs across different code families and parameter ranges. We first applied our method to Reed-Solomon codes, which gave as further insights into the algebraic structure of LERSs. Moreover, by applying our method to generalized Reed-Muller and Tamo-Barg codes, we identify several LERSs that, to the best of our knowledge, have not previously been described in the literature."
+  },
+  {
+    "id": "P08",
+    "arxiv_id": "2611.11477",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.11477v1",
+    "v1_date_utc": "2026-11-08",
+    "title": "Robust and Private Swarm Learning via Zero-Knowledge Validator Admission and Consensus Aggregation",
+    "sha256": "fe3d4910b8717b5dd1c05e83772e24fd361d264c44ab081a6777ae3e706c5516",
+    "authors": [
+      "Arazzi, Marco",
+      "Cihangiroglu, Mert",
+      "Nocera, Antonino"
+    ],
+    "subjects": "Cryptography and Security (cs.CR) ; Artificial Intelligence (cs.AI); Machine Learning (cs.LG)",
+    "topic_labels": [
+      "Zero knowledge"
+    ],
+    "abstract": "Swarm Learning improves resilience and removes the need for a single trusted coordinator by distributing model aggregation and validation across participating nodes. However, it also delegates the validation of model updates to peers whose private data may be biased, unrepresentative, or adversarial, and existing Swarm Learning protocols generally do not attest that data, leaving decentralized validation as an attack surface. We present a robust, privacy-preserving Swarm Learning framework that makes verifiable data quality the condition for admission to the learning task. A validator joins only after a zero-knowledge attestation proves, without revealing any raw sample, that a reference model ran correctly on its private data. The attested outputs also yield a label-free class profile, so the network assembles a collectively IID validator pool from individually skewed validators as accurately as an oracle with the true labels (total-variation distance to uniform 0.025, against 0.021 for the oracle and 0.21 for random selection). Admitted validators score client updates and, through a Tendermint-style Byzantine Fault Tolerant consensus, agree on a gradient mask and a quality-derived aggregation weight for each submission, replacing dataset-size weighting with a quality-aware signal. Adapting the cut-layer idea of Split Learning, a challenge-based audit lets peers re-verify that a mask was computed on the attested data without an expensive end-to-end zero-knowledge proof. Across four benchmarks under non-IID partitions the framework matches FedAvg on clean data; under a gradient-scaling attack that collapses FedAvg to random chance, it retains 94% of clean accuracy on CIFAR-100 and over 99% on FashionMNIST, where FedAvg achieves only 2.1% and 11%. The result is a private, robust, and auditable foundation for decentralized learning."
+  },
+  {
+    "id": "P09",
+    "arxiv_id": "2611.05509",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.05509v1",
+    "v1_date_utc": "2026-11-03",
+    "title": "From Claws to Conferences: Device-Independent Key Agreement Beyond Non-Signaling",
+    "sha256": "027b29c85d579f98f9cbcaabe614b572251c8bd8ed226c45f67ba7d5ea06ab51",
+    "authors": [
+      "Chakraborty, Suvradip"
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Lattice-based cryptography",
+      "Key exchange and agreement"
+    ],
+    "abstract": "Device-independent conference key agreement (DI-CKA) allows a group of users to establish a common secret key without trusting the internal operation of their quantum devices. Existing DI-CKA protocols derive their security from multipartite Bell tests and therefore require the device components not to communicate during each round. We present, to the best of our knowledge, the first DI-CKA protocol that removes this non-signaling assumption: all interfaces and their mutual communication are treated as one untrusted device, which only has to be quantum polynomial-time while the protocol runs. Assuming that the Learning With Errors (LWE) problem is hard for quantum algorithms with quantum advice during the execution, we prove finite-size security against coherent attacks, in which the device may keep quantum memory and correlate and adapt its behavior across rounds. For two parties the protocol is a computational DI-QKD protocol with an explicit finite-size proof against coherent attacks. Technically, we lift the claw state underlying the classical-verifier test of Brakerski et al.\\ (FOCS 2018) to multipartite entanglement, obtaining a \\emph{GHZ-correlated claw state}. %that is prepared with one coherent claw-free function evaluation and $N-1$ CNOT gates. We then introduce the \\emph{collective adaptive hardcore bit}, a multiparty generalization of the adaptive hardcore bit of Brakerski et al.\\ and show that it follows from the original property by a tight reduction. Combined with Jordan's lemma, an entropic uncertainty relation, and entropy accumulation, this certifies smooth min-entropy of the key against an external quantum adversary. Our protocol achieves \\emph{everlasting security}: LWE needs to hold only during the execution, because the final key is statistically secure and its secrecy persists even if LWE is broken after the protocol ends."
+  },
+  {
+    "id": "P10",
+    "arxiv_id": "2611.04240",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.04240v1",
+    "v1_date_utc": "2026-11-03",
+    "title": "VerfGraph: Efficient Zero-Knowledge Verifiable Graph Query Evaluation System",
+    "sha256": "40162613ea6ff6cb005423bcf9bd92af3177a01b6b113d1704bfa7648a7f9a70",
+    "authors": [
+      "Ma, Tianyi",
+      "Zhang, Yuncong",
+      "Yu, Yuanzhuo",
+      "Yuan, Boshi",
+      "Sun, Shi-Feng"
+    ],
+    "subjects": "Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Zero knowledge"
+    ],
+    "abstract": "Graph databases are often used to manage relationship-rich data, whose graph structure and attributes may be sensitive. In many applications, a database owner or a service provider evaluates queries over a private graph for a client. Because the graph cannot be fully disclosed and independently re-executing the query may be impractical, the client cannot directly verify the returned result. This creates a need for verifiable graph query evaluation that preserves data confidentiality. We present VerfGraph, a zero-knowledge system for verifiable graph query evaluation, which enables a client to verify that the query result was correctly computed over a committed graph data, without revealing private graph records or intermediate query values beyond the public inputs and what is implied by the query result. Building on the expansion-centric model introduced by the state-of-the-art zero-knowledge verifiable graph query evaluation system ZKGraph (ICDE'26), VerfGraph achieves more efficient and expressive zero-knowledge verifiable graph query evaluation by advancing design in two key ways. First, we propose novel operator-proof methods for core expansion and shortest-path operations that reduce costly sorting and comparison checks and eliminate edge canonicalization for bidirectional expansion. Furthermore, we introduce correctness proofs for count and weighted shortest-path operators, broadening the class of graph queries that can be verified. We evaluate VerfGraph using the LDBC Social Network Benchmark. Compared with ZKGraph on complex IC queries, VerfGraph achieves $33.9\\times$-$59.7\\times$ speedups in proof generation and reduces peak prover memory by factors of $4.5\\times$-$6.6\\times$, while maintaining millisecond-level verification and producing sub-MB proofs."
+  },
+  {
+    "id": "P11",
+    "arxiv_id": "2611.07370",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.07370v1",
+    "v1_date_utc": "2026-11-05",
+    "title": "Breaking $\\mathsf{TraintoDefend}$ via Adaptive Neuron Clustering in Cryptanalytic Model Extraction",
+    "sha256": "bb7aa88a30b4519fe2e23cfb08c3f76e92e1c2efd167a0cd1e685ae2064c02fd",
+    "authors": [
+      "Wu, Haojie",
+      "Liu, Haolin",
+      "Cong, Tianshuo",
+      "Zhang, Guoyan"
+    ],
+    "subjects": "Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Cryptanalysis"
+    ],
+    "abstract": "Cryptanalytic model extraction poses a fundamental threat to deep learning model confidentiality by enabling precise parameter recovery with theoretical guarantees of functional equivalence. To counter this growing threat, $\\mathsf{TraintoDefend}$ (NeurIPS 2025) was proposed as the first dedicated defense against cryptanalytic extraction and remains the only defense believed to be effective to date. It encourages neurons to learn similar weights so that they switch activation states together, making their individual contributions harder to distinguish. However, we notice that neurons with similar weights need not switch activation states together under small perturbations. Instead, weight similarity can cause the original clustering rule to merge signatures from distinct neurons when only a subset of their normalized weight coordinates agree. Motivated by this observation, we introduce $\\mathsf{SimBreak}$, an adaptive clustering rule that breaks the weight-similarity defense of $\\mathsf{TraintoDefend}$. $\\mathsf{SimBreak}$ estimates a relative scale from all jointly observed weight coordinates and uses the same scale to test both weight direction and bias consistency. Across six protected fully connected networks trained on MNIST, $\\mathsf{SimBreak}$ raises target layer signature recovery from $0\\%$ to $100\\%$, with a maximum relative recovery error of $2^{-22.27}$. Our work challenges the use of neuron weight similarity as a sufficient basis for protection and establishes adaptive evaluation as essential to assessing cryptanalytic extraction defenses."
+  },
+  {
+    "id": "P12",
+    "arxiv_id": "2611.01144",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.01144v1",
+    "v1_date_utc": "2026-10-31",
+    "title": "Side-Channel Attack Prevention for Post Quantum Cryptography Algorithms: A 3D-Shield Approach",
+    "sha256": "39522b992cb17c7055131b4af9c025c612a1ac02f45c0c52061ef012f0c84d45",
+    "authors": [
+      "Benda, Carl",
+      "Kurshan, Eren",
+      "Aysu, Aydin",
+      "Franzon, Paul"
+    ],
+    "subjects": "Cryptography and Security (cs.CR) ; Emerging Technologies (cs.ET)",
+    "topic_labels": [
+      "Post-quantum cryptography"
+    ],
+    "abstract": "Despite their theoretical quantum attack resistance, practical implementations of post-quantum cryptography (PQC) algorithms remain susceptible to side-channel attacks. This includes all standard algorithms selected the National Institute of Standards and Technology (NIST) such as Kyber/ML-KEM, Dilithium/ML-DSA, Falcon/FN-DSA and SPHINCS+/SLH-DSA. This paper proposes an alternative defense for side-channel resilience based on 3D integration that uses 3D hardware to shield the underlying cryptographic activity by introducing decoy keys and physical shielding through stacking. The proposed approach can complement other security measures (such as masking and shuffling) on protecting Number Theoretic Transform (NTT) that move computation to dedicated NTT chips. We outline the construction of our approach and validate the effectiveness on a generic attack targeting intermediate computation inside an NTT butterfly."
+  },
+  {
+    "id": "P13",
+    "arxiv_id": "2611.10966",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.10966v1",
+    "v1_date_utc": "2026-11-07",
+    "title": "PQC-Corpus: A Dataset of Linked Development Histories for Post-Quantum Cryptography",
+    "sha256": "c718ff96ea48fbf4e0f576983d54679d3e0f0a28de28862edac947decce12e84",
+    "authors": [
+      "Dip, Souhardya Saha",
+      "Fakorede, Moshood A.",
+      "Farooq, Umar"
+    ],
+    "subjects": "Cryptography and Security (cs.CR) ; Software Engineering (cs.SE)",
+    "topic_labels": [
+      "Post-quantum cryptography"
+    ],
+    "abstract": "As post-quantum cryptography (PQC) standards evolve, developers must adapt implementations, tests, and protocols. Studying this work requires connecting code changes to problem reports and developer reviews. We present PQC-Corpus, a dataset of linked development histories from 179 public GitHub repositories, spanning cryptographic libraries and general-purpose projects. It connects issues and closing pull requests to commits and full patches, with comments and reviews. We combine Git histories with GitHub threads, reconstruct 23 pull-request commit lists truncated at 250 entries, and check file integrity, schemas, and links. Two annotators independently assessed sampled commits and issues ($\\kappa=0.86$ and $0.93$), labeling about seven in ten commits and two in three issues PQC-related within these samples. We provide full and filtered views with removal ledgers, and quantify how filtering reduces links from issues to commits. A patch-free view supports inspection before downloading patches, while traversal scripts follow issues to code changes. We make the dataset and collector publicly available for studies of specification changes, hybrid interoperability, cryptographic review, and migration assistance."
+  },
+  {
+    "id": "P14",
+    "arxiv_id": "2611.10134",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.10134v1",
+    "v1_date_utc": "2026-11-06",
+    "title": "Cryptanalysis of operad-based cryptography",
+    "sha256": "3b84b46b4ffe7aad91e636fd3d722557ed16a8325f01fc7cb3290d53b276bd81",
+    "authors": [
+      "Bernardelli, Ambrogio Maria"
+    ],
+    "subjects": "Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Key exchange and agreement"
+    ],
+    "abstract": "Commutative operads have been proposed as a platform for public-key cryptography, with protocols for key agreement, key exchange, encryption and authentication, together with a masking technique and families of algebras with secret parameters intended to strengthen them. We show that breaking key agreement, key exchange and encryption reduces to two problems over the centralizer of the public operations: an interpolation problem for key agreement and a division problem for the other two. Neither problem requires recovering a secret, and the set from which secrets are drawn plays no role in these attacks. For the operad platforms in the two original papers (fields, the integers, residue rings, the tropical semiring with finite entries, convexors and the masked tropical algebras), the relevant problems can be solved in polynomial time in the input models specified here, and masking does not affect these attacks. The authentication protocol fails for a more elementary reason: as originally stated it does not bind the prover to any public key, and even with a registered public key the response expected by the verifier can be computed from public data. In the masked variant, verification requires the secret mask; on the concrete string platforms, one observed session with an invertible challenge entry suffices for forgery. We also observe that one of the auxiliary constructions satisfies the algebra axioms only in a degenerate case, although the corresponding protocol remains correct. The attacks are implemented and verified on random instances of representative platforms."
+  },
+  {
+    "id": "P15",
+    "arxiv_id": "2611.12064",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.12064v1",
+    "v1_date_utc": "2026-11-09",
+    "title": "A Privacy-Preserving UAV-Assisted Secure Wireless Communication and Computing System Based on Fully Homomorphic Encryption",
+    "sha256": "0b57df22c8f380a6d58e88224bf91b456c9f3b837f589521e59895c03f691706",
+    "authors": [
+      "Zhou, Quanxi",
+      "Mao, Wencan",
+      "Tao, Ye",
+      "Tsukada, Manabu",
+      "Fukuda, Kensuke",
+      "Ji, Yusheng"
+    ],
+    "subjects": "Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Homomorphic encryption"
+    ],
+    "abstract": "With the advancement of beyond-5G networks, privacy-preserving communication and secure computation face critical challenges due to the openness of wireless channels. Existing security mechanisms protect data transmission but fail to secure the computation process itself. In this paper, we propose a UAV-assisted secure computing framework that integrates Cheon Kim Kim Song (CKKS) fully homomorphic encryption (FHE) with multi-party secure computation (MPC). Leveraging UAV flexibility, our framework decouples key distribution from encrypted computation, enabling secure encrypted weighted aggregation (EWA), encrypted matrix multiplication (EMM), and encrypted decision tree (EDT) inference. Experimental results show that our framework outperforms existing schemes: for EDT, it supports floating-point operations and achieves better time efficiency than Brakerski-Fan-Vercauteren (BFV); for EMM, it demonstrates superior time and space efficiency compared to Brakerski-Gentry-Vaikuntanathan (BGV) and Somewhat Homo- morphic Encryption (SHE); while for EWA, it ensures high numerical precision and robustness across varying data length."
+  },
+  {
+    "id": "P16",
+    "arxiv_id": "2611.12636",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.12636v1",
+    "v1_date_utc": "2026-11-09",
+    "title": "BioBind: Binding Biometric Deduplication to Zero-Knowledge Authentication",
+    "sha256": "d32cc03569938fa0abb3cfbcaa1771d4f980cdc16433dc4294e376d7e9aedb6e",
+    "authors": [
+      "Wang, Taotao",
+      "Wu, Xiaoxiao",
+      "Zhang, Shengli"
+    ],
+    "subjects": "Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Zero knowledge"
+    ],
+    "abstract": "Biometric identity systems for decentralized applications need credentials that resist repeated enrollment and support private, publicly verifiable authentication. Capture and large-scale private deduplication run off chain while smart contracts authorize issuance and use; these stages span distinct trust domains, and a correct verdict covers only the checked inputs and gallery snapshot. Without binding and state checks, concurrent enrollments can issue duplicate credentials from correct verdicts, while substituted inputs can authorize unrelated credentials. We present BioBind, a protocol whose four backend interface conditions bind the deduplication query, gallery insertion and issued commitment to one captured vector, authenticate gallery transitions, and require a sound uniqueness verdict valid at finalization. Its encrypted instance uses bound requests, stale-session rejection and committee-confirmed migration. Capture-bound zero-knowledge authentication links credential use to the enrolled template and a fresh device-originated probe bound to the challenge. We give a conditional multi-session composition argument under explicit capture, backend and cryptographic assumptions. A prototype using LFW face features rejects the tested composition attacks; its unlinkable authentication circuit uses 31,445 constraints and about 305,000 gas. An equal-public-field baseline quantifies the cost of verifiable matching: witness-plus-proving medians are 1.989 s versus 1.119 s with device-trusted matching. Separate tests of encrypted enrollment complete three histories of 16,384 registrations without decoding errors at the tested checkpoints. Biometric accuracy bounds person-level uniqueness: on the Bosphorus database, cooperative subjects who change appearance evade deduplication in 1.8% of re-enrollment attempts at the operating threshold. Full backend integration remains open."
+  },
+  {
+    "id": "P17",
+    "arxiv_id": "2611.08442",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.08442v1",
+    "v1_date_utc": "2026-11-05",
+    "title": "SoK: Post-Quantum Cryptography (PQC) Integration in Software Development: Approaches, Gaps, and Future Directions",
+    "sha256": "419d35299f8ded04831210908ead6005cd5eb9df7e1cd2c70dbadd59af95dc0b",
+    "authors": [
+      "N., Shakya R. D.",
+      "Costello, Craig",
+      "Arachchilage, Nalin A. G."
+    ],
+    "subjects": "Software Engineering (cs.SE) ; Cryptography and Security (cs.CR)",
+    "topic_labels": [
+      "Post-quantum cryptography"
+    ],
+    "abstract": "Standardised post-quantum cryptography (PQC) is critical for protecting software systems against future quantum threats, but standardised algorithms alone do not provide a pathway for their secure integration into software. This paper presents a Systematisation of Knowledge (SoK) of PQC integration in software development, synthesising existing approaches across implementation, migration, and developer education. We analyse these approaches against NIST PQC standards and PQC migration guidance, software development lifecycle coverage, cybersecurity practices, deployment maturity, and testing and evaluation evidence. Our analysis shows that existing work establishes important technical and organisational foundations but provides disconnected support across the software development lifecycle, with limited coordination between preparation, implementation, migration, deployment, maintenance, and developer practices. Evaluation evidence also remains concentrated in controlled or early-stage settings, providing stronger evidence of technical feasibility than operational readiness. We identify cross-cutting gaps and research directions for developing lifecycle-oriented, empirically validated approaches that connect technical, developer, and organisational requirements for secure PQC integration."
+  },
+  {
+    "id": "P19",
+    "arxiv_id": "2611.12325",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.12325v1",
+    "v1_date_utc": "2026-11-09",
+    "title": "An Explicit Below Half Threshold Bound for the Local Leakage Resilience of Shamir's Secret Sharing Scheme",
+    "sha256": "d2e5a5aa49e3fd6981601757d2df5dbb6bcd02a1cac22a784b8137aa7d7c8265",
+    "authors": [
+      "Zhang, Cheng",
+      "Wang, Xin",
+      "Kong, Xiangliang"
+    ],
+    "subjects": "Cryptography and Security (cs.CR) ; Information Theory (cs.IT)",
+    "topic_labels": [
+      "Secret sharing"
+    ],
+    "abstract": "As a fundamental cryptographic primitive, secret sharing distributes a secret among multiple parties and allows certain authorized parties to recover the secret while preventing unauthorized parties from knowing the secret. However, local leakage from each party member allows an adversary to learn partial information from each share, which is not guaranteed by traditional security. In this paper, we study bounds on the reconstruction threshold of Shamir's secret sharing scheme over prime fields against arbitrary 1-bit local leakage. We show that, for all sufficiently large $n$ and every prime $p>n$, the $(n,t)$-Shamir's scheme is $\\exp(-\\Omega(n))$-resilient whenever $t/n\\geq 0.489$, for any choice of distinct nonzero evaluation points. Our proof refines the dual-code list recovery analysis and combines complementary Fourier estimates according to the support sizes and biases of the leakage functions, yielding an improved explicit reconstruction threshold bound."
+  },
+  {
+    "id": "P20",
+    "arxiv_id": "2611.04052",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.04052v1",
+    "v1_date_utc": "2026-11-02",
+    "title": "On the (Quantum) Communication Complexity of Secure MPC from a Random Oracle",
+    "sha256": "16db57344c0bcd297fb6e1ead0937e269b5d10e8743f5c15d74904af48616acf",
+    "authors": [
+      "Hoover, Alexander",
+      "Persiano, Giuseppe",
+      "Yeo, Kevin"
+    ],
+    "subjects": "Cryptography and Security (cs.CR) ; Computational Complexity (cs.CC)",
+    "topic_labels": [
+      "Homomorphic encryption"
+    ],
+    "abstract": "Information-theoretic MPC among $n$ parties with $t$ corruptions can securely evaluate a circuit $C$ with $O(|C| \\cdot t/(n-t))$ online communication in the preprocessing model and $O(|C| \\cdot t/(n-2t))$ communication in the honest majority setting. Damg{\\aa}rd, Larsen and Nielsen (CRYPTO 2019) showed that both communication bounds are tight for inner products. Fully homomorphic encryption and other assumptions known to imply public-key cryptography beat both communication bounds, but the communication complexity with symmetric-key cryptography alone is less understood. For MPC with preprocessing, we prove that the same $\\Omega(|C| \\cdot t/(n-t))$ lower bound holds in the random oracle model, so a random oracle cannot reduce the online communication. For honest majority MPC relative to a random oracle, we present an $\\Omega(|C|)$ communication lower bound that is matched by a new construction for degree-2 polynomials (including inner products) when $n = O(\\log \\lambda)$, beating the information-theoretic bound. We also study quantum MPC. First, we prove that information-theoretic protocols with quantum communication (and preprocessing) cannot reduce communication compared to their classical counterparts. Furthermore, we extend our lower bound for MPC with preprocessing to protocols with a quantum-accessible random oracle, but use only classical communication. In contrast, with both quantum communication and a post-quantum one-way function, we present a simple two-party protocol that evaluates the two-party instance of these circuits with $\\mathrm{poly}(\\lambda, \\log |C|)$ communication, beating these lower bounds. Finally, such communication savings do not come for free. We prove that there exist circuits $C$ such that every blackbox protocol with $o(|C|)$ quantum communication must perform $\\Omega(|C|)$ cryptographic operations."
+  },
+  {
+    "id": "R01",
+    "arxiv_id": "2611.16244",
+    "arxiv_v1_url": "https://arxiv.org/abs/2611.16244v1",
+    "v1_date_utc": "2026-11-12",
+    "title": "SEC: One-Share Everywhere-Short Secret Sharing from Lossless Expanders",
+    "sha256": "be834c6a5910c5cda7eb2d5b27268ff5ed4592242ed33a34bc9857ff10faf5dc",
+    "authors": [
+      "Arzaki, Muhammad",
+      "Esgin, Muhammed F.",
+      "Sakzad, Amin",
+      "Steinfeld, Ron"
+    ],
+    "subjects": "Cryptography and Security (cs.CR) ; Information Theory (cs.IT)",
+    "topic_labels": [
+      "Secret sharing"
+    ],
+    "abstract": "We introduce SEC, an expander-code-based ramp secret sharing scheme over $\\mathbb{Z}$-modules, particularly suitable for lattice-based distributed cryptography. It is everywhere-short: bounded secret coefficients yield bounded share coefficients, and the integer reconstruction vectors have bounded entries. Moreover, each participant receives exactly one share, regardless of the number of parties and the privacy and reconstruction thresholds. This improves on prior schemes with bounded share coefficients and bounded entries in the integer reconstruction vectors, in which the number of sub-shares or shares per participant grows either with the number of parties and the threshold or with the security parameter. The construction rests on a coding-theoretic observation: in the bi-adjacency matrix of a lossless bipartite expander, unique-neighbor peeling completes every sufficiently small set of columns to a square unimodular submatrix. We prove correctness, everywhere-shortness, and linearity, and give a publicly computable entrywise bound on the reconstruction vector our algorithm returns for each authorized set. For privacy, we introduce hard-core local leakage resilience, which strengthens the leakage-resilience notion of Nielsen and Simkin (EUROCRYPT 2020) to protect a hard-core function of the secret, and we prove that SEC satisfies it against correlated multi-query local leakage under the MatrixHint-MLWE problem, which admits a reduction from the standard MLWE problem. For $n=60$ participants and security parameter $\\kappa=128$, SEC achieves privacy threshold 6 against $2^{64}$ leakage queries and empirical reconstruction threshold 46. The ideal entropy-coded secret and share sizes are about 3.5 KiB and 6.4 KiB, respectively."
+  }
+]

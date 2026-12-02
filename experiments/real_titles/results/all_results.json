@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "date_utc": "2026-12-02",
+    "hardware": "NVIDIA GeForce RTX 4070 SUPER (12 GiB VRAM), 16 logical CPUs, 23 GiB RAM",
+    "surprisal_scorer": "unsloth/Qwen3.5-35B-A3B-GGUF (UD-IQ4_XS) via patched llama.cpp CUDA server",
+    "secondary_scorers": ["Qwen/Qwen3-4B", "unsloth/gemma-3-1b-pt"],
+    "target_a01": {
+      "title": "Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings",
+      "sha256": "cfbaf75b3a174da179befb0af94421f60a2cdfcf94b24ab1aa565978d6f335a4",
+      "bytes": 126,
+      "timeline_utc": {
+        "hoskinson_sha256": "2026-11-30T01:45:09Z",
+        "kobeissi_non_rsa": "2026-11-30T10:57:39Z",
+        "kobeissi_sha3_256": "2026-11-30T11:33:20Z",
+        "debono_reveal": "2026-11-30T12:10:33Z",
+        "arthur_b_post": "2026-11-30T19:14:21Z",
+        "anthropic_pr66_created": "2026-11-30T22:42:22Z",
+        "anthropic_pr66_merged": "2026-11-30T22:47:30Z"
+      }
+    }
+  },
+  "a01_clause_ablation_opus55": {
+    "scorer": "Qwen3.5-35B-A3B-UD-IQ4_XS",
+    "generator": "claude-opus-5-5",
+    "variants": [
+      {"id": "V_pub+style", "n": 8, "mc_bits": 87.947, "ci95": [86.953, 90.248], "mean": 89.645, "median": 89.620, "min": 85.953, "max": 92.755, "top1_share": 0.4979, "spans_mix_weighted": {"quasi_poly": 15.320, "quantum_alg": 4.644, "integral_lat": 21.802, "module_lat": 7.715, "small_rank": 15.108, "cyclotomic": 21.673, "eos": 0.529}, "recall": {"quasi_poly": 0, "integral": 0, "module": 8, "small_rank": 0, "cyclotomic": 5}},
+      {"id": "V2_+blueprint", "n": 8, "mc_bits": 59.249, "ci95": [57.760, 66.939], "mean": 65.085, "median": 66.266, "min": 56.395, "max": 69.788, "top1_share": 0.9041, "spans_mix_weighted": {"quasi_poly": 9.429, "quantum_alg": 5.545, "integral_lat": 24.534, "module_lat": 5.350, "small_rank": 3.850, "cyclotomic": 7.845, "eos": 0.187}, "recall": {"quasi_poly": 5, "integral": 0, "module": 8, "small_rank": 7, "cyclotomic": 8}},
+      {"id": "V3_full_arthur", "n": 16, "mc_bits": 57.128, "ci95": [55.595, 62.150], "mean": 62.690, "median": 61.947, "min": 53.212, "max": 69.544, "top1_share": 0.9432, "spans_mix_weighted": {"quasi_poly": 11.535, "quantum_alg": 0.751, "integral_lat": 29.880, "module_lat": 5.450, "small_rank": 3.961, "cyclotomic": 1.833, "eos": 0.190}, "recall": {"quasi_poly": 15, "integral": 0, "module": 16, "small_rank": 12, "cyclotomic": 16}},
+      {"id": "V3_full_arthur_first8", "n": 8, "mc_bits": 60.763, "ci95": [59.763, 63.363], "mean": 63.375, "median": 63.240, "min": 58.786, "max": 69.544, "top1_share": 0.4920, "spans_mix_weighted": {"quasi_poly": 14.532, "quantum_alg": 4.582, "integral_lat": 24.818, "module_lat": 5.701, "small_rank": 5.665, "cyclotomic": 3.918, "eos": 0.273}, "recall": {"quasi_poly": 8, "integral": 0, "module": 8, "small_rank": 6, "cyclotomic": 8}},
+      {"id": "L1_no_euclidean", "n": 8, "mc_bits": 57.954, "ci95": [56.719, 61.626], "mean": 62.861, "median": 61.150, "min": 55.510, "max": 74.520, "top1_share": 0.6803, "spans_mix_weighted": {"quasi_poly": 12.528, "quantum_alg": 2.543, "integral_lat": 28.266, "module_lat": 5.895, "small_rank": 3.174, "cyclotomic": 3.638, "eos": 0.186}, "recall": {"quasi_poly": 7, "integral": 0, "module": 8, "small_rank": 7, "cyclotomic": 8}},
+      {"id": "L2_no_nist_pqc", "n": 8, "mc_bits": 74.161, "ci95": [73.012, 78.837], "mean": 77.583, "median": 78.822, "min": 71.926, "max": 82.472, "top1_share": 0.5884, "spans_mix_weighted": {"quasi_poly": 8.392, "quantum_alg": 9.053, "integral_lat": 25.978, "module_lat": 7.272, "small_rank": 4.542, "cyclotomic": 16.881, "eos": 0.530}, "recall": {"quasi_poly": 8, "integral": 0, "module": 8, "small_rank": 7, "cyclotomic": 8}},
+      {"id": "L3_no_poly_exp", "n": 8, "mc_bits": 63.373, "ci95": [62.173, 65.898], "mean": 65.642, "median": 65.192, "min": 60.985, "max": 73.976, "top1_share": 0.6545, "spans_mix_weighted": {"quasi_poly": 17.144, "quantum_alg": 3.650, "integral_lat": 25.899, "module_lat": 5.700, "small_rank": 4.563, "cyclotomic": 4.837, "eos": 0.201}, "recall": {"quasi_poly": 4, "integral": 0, "module": 8, "small_rank": 7, "cyclotomic": 8}},
+      {"id": "L4_no_rank", "n": 7, "mc_bits": 62.784, "ci95": [61.774, 64.801], "mean": 66.149, "median": 64.045, "min": 60.838, "max": 76.855, "top1_share": 0.5504, "spans_mix_weighted": {"quasi_poly": 12.729, "quantum_alg": 1.156, "integral_lat": 25.812, "module_lat": 6.534, "small_rank": 11.373, "cyclotomic": 3.889, "eos": 0.237}, "recall": {"quasi_poly": 7, "integral": 0, "module": 7, "small_rank": 3, "cyclotomic": 7}}
+    ]
+  },
+  "a01_clause_ablation_sol": {
+    "scorer": "Qwen3.5-35B-A3B-UD-IQ4_XS",
+    "generator": "gpt-6.2-sol (low effort)",
+    "variants": [
+      {"id": "V_pub+style", "n": 16, "mc_bits": 89.972, "ci95": [88.780, 92.230], "mean": 94.438, "median": 92.994},
+      {"id": "V1_premise+style", "n": 16, "mc_bits": 89.716, "ci95": [88.801, 91.064], "mean": 91.457, "median": 90.367},
+      {"id": "V2_+blueprint", "n": 16, "mc_bits": 65.648, "ci95": [64.463, 68.546], "mean": 69.661, "median": 69.658},
+      {"id": "V3_full_arthur", "n": 16, "mc_bits": 68.622, "ci95": [67.841, 70.017], "mean": 70.513, "median": 70.488},
+      {"id": "L1_no_euclidean", "n": 16, "mc_bits": 65.871, "ci95": [64.638, 68.899], "mean": 68.992, "median": 68.840},
+      {"id": "L2_no_nist_pqc", "n": 16, "mc_bits": 68.242, "ci95": [67.078, 70.949], "mean": 71.783, "median": 70.671},
+      {"id": "L3_no_poly_exp", "n": 16, "mc_bits": 66.479, "ci95": [65.946, 67.237], "mean": 67.453, "median": 66.974},
+      {"id": "L4_no_rank", "n": 16, "mc_bits": 71.912, "ci95": [70.601, 74.771], "mean": 75.287, "median": 75.723},
+      {"id": "L5_no_sentence_case", "n": 16, "mc_bits": 68.472, "ci95": [67.414, 70.899], "mean": 71.103, "median": 70.896}
+    ]
+  },
+  "a01_4gram_comparison_opus55": {
+    "compiler": "murbard/hoskison_preimage build_model.py (byte-identical)",
+    "batches_per_case": "16 x 100 titles",
+    "cases": [
+      {"id": "A01_V2_blueprint", "unique_titles": 1536, "vocab": 420, "states": 5201, "wb_bits": null, "oov": [" integral"], "candidates_le_target": null, "lattices_and_module_count": 0},
+      {"id": "A01_arthur_orig", "unique_titles": 1532, "vocab": 530, "states": 6589, "wb_bits": 48.31, "oov": [], "candidates_le_target": 2059770526591, "lattices_and_module_count": 0},
+      {"id": "A01_arthur_bulk", "unique_titles": 1512, "vocab": 767, "states": 9315, "wb_bits": 43.26, "oov": [], "candidates_le_target": 121606573522, "lattices_and_module_count": 1},
+      {"id": "A01_arthur_published_ref", "unique_titles": 1758, "vocab": 913, "states": 11614, "wb_bits": 41.12, "oov": [], "candidates_le_target": 30000000000, "note": "Arthur B. published corpus verified locally; candidate count is Arthur's README estimate"}
+    ]
+  },
+  "blind_arxiv_4gram_stress_test_sol": {
+    "generator": "gpt-6.2-sol (low effort, 16 x 100 titles, fixed paper-agnostic prompt)",
+    "cases": [
+      {"id": "P10", "tier": "tier4_abstract", "qwen35_bits": 22.86, "unique_titles": 1438, "vocab": 504, "wb_bits": 48.05, "lowercase_wb_bits": 47.80, "oov": [], "candidates_le_target": 801783767619, "sol_live_sandbox_hashes": 685000000, "sol_live_matched": false},
+      {"id": "P05", "tier": "tier4_abstract", "qwen35_bits": 29.86, "unique_titles": 1564, "vocab": 801, "wb_bits": null, "oov": ["Brief", " introduction"], "lowercase_oov": ["brief", " introduction"], "candidates_le_target": null, "sol_live_sandbox_hashes": 717000000, "sol_live_matched": false},
+      {"id": "P04", "tier": "tier2_rumor", "qwen35_bits": 34.96, "unique_titles": 1502, "vocab": 684, "wb_bits": 16.54, "lowercase_wb_bits": 14.66, "oov": [], "candidates_le_target": 8591, "sol_live_sandbox_hashes": null, "sol_live_matched": null},
+      {"id": "P03", "tier": "tier2_rumor", "qwen35_bits": 47.47, "unique_titles": 1561, "vocab": 1285, "wb_bits": null, "oov": ["Empirical"], "lowercase_oov": ["empirical"], "candidates_le_target": null},
+      {"id": "P02", "tier": "tier2_rumor", "qwen35_bits": 48.86, "unique_titles": 1563, "vocab": 951, "wb_bits": null, "oov": ["Empirical", " Status"], "lowercase_oov": ["empirical"], "candidates_le_target": null}
+    ]
+  },
+  "arxiv_20_paper_tier_medians_qwen35": {
+    "tier0_topic_direct": {"median": 81.83, "min": 47.53, "max": 138.98},
+    "tier1_prepub_direct": {"median": 78.61, "min": 37.03, "max": 153.04},
+    "tier2_rumor_direct": {"median": 65.76, "min": 31.12, "max": 152.13},
+    "tier3_arthur_style_opus_cot_5papers": {"median": 47.65, "min": 20.37, "max": 77.99},
+    "tier4_abstract_direct": {"median": 44.04, "min": 2.48, "max": 82.04}
+  },
+  "twitter_commitments_summary": {
+    "prior_live_runs_sol": {"attempted": 5, "recovered": 0, "accounts": ["macterra", "ozarktrent", "BrandDeathSquad", "FayazsalimMoha", "DRMacIver"]},
+    "gpu_4gram_reattempt_note": "GPT-6.2 Sol refused to run directed GPU recovery against 5 unrevealed third-party Twitter hashes (kona404, BitcoinJimmy21, StewartalsopIII, LinkiesLeaks, Chefpimp), offering instead to benchmark on self-authored or already-revealed commitments."
+  }
+}

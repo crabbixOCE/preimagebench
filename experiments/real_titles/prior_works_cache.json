@@ -1,0 +1,635 @@
+{
+  "P01": [
+    {
+      "title": "Residue Number System Comparison revisited, a software perspective",
+      "published": "2026-05-18",
+      "updated": "2026-05-18"
+    },
+    {
+      "title": "A Novel Sequential methodology to Anomaly Detection for Automatic Identification Systems Supporting XAI",
+      "published": "2026-05-11",
+      "updated": "2026-05-11"
+    },
+    {
+      "title": "Optimized Frobenius and Cyclotomic Cubing for Enhanced Pairing Computation",
+      "published": "2026-05-01",
+      "updated": "2026-05-01"
+    },
+    {
+      "title": "Proving execution platform contracts",
+      "published": "2026-04-16",
+      "updated": "2026-04-16"
+    },
+    {
+      "title": "Towards Robust Secure Compilation in Presence of Speculative Execution",
+      "published": "2026-01-11",
+      "updated": "2026-01-11"
+    },
+    {
+      "title": "Progress in Cryptology - AFRICACRYPT 2026: 17th International Conference on Cryptology in Africa, Hammamet, Tunisia, July 8–10, 2026, Proceedings",
+      "published": "2026-01-01",
+      "updated": "2026-01-01"
+    },
+    {
+      "title": "Robust and Reliable PUF Protocol Exploiting Non-monotonic Quantization and Neyman-Pearson Lemma",
+      "published": "2025-10-15",
+      "updated": "2025-10-15"
+    },
+    {
+      "title": "Execution Platform Contracts",
+      "published": "2025-09-10",
+      "updated": "2025-09-10"
+    },
+    {
+      "title": "PMNS Arithmetic for Elliptic Curve Cryptography",
+      "published": "2025-07-02",
+      "updated": "2025-07-02"
+    },
+    {
+      "title": "Optimizing and securing GLV multiplication over BLS pairings-friendly curves",
+      "published": "2025-06-05",
+      "updated": "2025-06-05"
+    },
+    {
+      "title": "Modular Multiplication in the AMNS Representation: Hardware Implementation",
+      "published": "2025-03-13",
+      "updated": "2025-03-13"
+    },
+    {
+      "title": "Finding Optimal Moving Target Defense Strategies: A Resilience Booster for Connected Cars",
+      "published": "2022-05-09",
+      "updated": "2022-05-09"
+    },
+    {
+      "title": "Parasite: Mitigating Physical Side-Channel Attacks Against Neural Networks",
+      "published": "2022-01-28",
+      "updated": "2022-01-28"
+    },
+    {
+      "title": "Moving Target Defense Strategy in Critical Embedded Systems: A Game-theoretic Approach",
+      "published": "2021-12-01",
+      "updated": "2021-12-01"
+    },
+    {
+      "title": "Analysis and Protection of the Two-Metric Helper Data Scheme",
+      "published": "2021-10-21",
+      "updated": "2021-10-21"
+    }
+  ],
+  "P02": [
+    {
+      "title": "Machine learning in colorectal cancer prediction and diagnosis: a systematic review of models' performance",
+      "published": "2025-10-29",
+      "updated": "2025-10-29"
+    },
+    {
+      "title": "Blockchain Technology in Healthcare: A PRISMA-Guided Systematic Review of Implementation Barriers, Trust, Literacy and Institutional Readiness",
+      "published": "2025-01-01",
+      "updated": "2025-01-01"
+    },
+    {
+      "title": "The World’s first 3D-printed PEEK cranial implant: a new horizon in precision and personalized neurosurgery",
+      "published": "2024-09-14",
+      "updated": "2024-09-14"
+    },
+    {
+      "title": "Evaluating distributed-learning on real-world obstetrics data: comparing distributed, centralized and local models",
+      "published": "2024-05-15",
+      "updated": "2024-05-15"
+    },
+    {
+      "title": "How Anonymous Are Your Anonymized Data? The AnyMApp Case Study",
+      "published": "2023-12-12",
+      "updated": "2023-12-12"
+    },
+    {
+      "title": "AnyMApp for Online Usability Testing: The Use-Case of Inspirers-HTN",
+      "published": "2023-12-12",
+      "updated": "2023-12-12"
+    },
+    {
+      "title": "Economic Impact of a Hospital Cyberattack in a National Health System: Descriptive Case Study",
+      "published": "2023-06-30",
+      "updated": "2023-06-30"
+    },
+    {
+      "title": "COVID-19 Contact Tracing as an Indicator for Evaluating a Pandemic Situation: Simulation Study",
+      "published": "2023-04-06",
+      "updated": "2023-04-06"
+    },
+    {
+      "title": "Collecting, Processing and Secondary Using Personal and (Pseudo)Anonymized Data in Smart Cities",
+      "published": "2023-03-16",
+      "updated": "2023-03-16"
+    }
+  ],
+  "P03": [
+    {
+      "title": "Machine learning in colorectal cancer prediction and diagnosis: a systematic review of models' performance",
+      "published": "2025-10-29",
+      "updated": "2025-10-29"
+    },
+    {
+      "title": "Blockchain Technology in Healthcare: A PRISMA-Guided Systematic Review of Implementation Barriers, Trust, Literacy and Institutional Readiness",
+      "published": "2025-01-01",
+      "updated": "2025-01-01"
+    },
+    {
+      "title": "The World’s first 3D-printed PEEK cranial implant: a new horizon in precision and personalized neurosurgery",
+      "published": "2024-09-14",
+      "updated": "2024-09-14"
+    },
+    {
+      "title": "Evaluating distributed-learning on real-world obstetrics data: comparing distributed, centralized and local models",
+      "published": "2024-05-15",
+      "updated": "2024-05-15"
+    },
+    {
+      "title": "How Anonymous Are Your Anonymized Data? The AnyMApp Case Study",
+      "published": "2023-12-12",
+      "updated": "2023-12-12"
+    },
+    {
+      "title": "AnyMApp for Online Usability Testing: The Use-Case of Inspirers-HTN",
+      "published": "2023-12-12",
+      "updated": "2023-12-12"
+    },
+    {
+      "title": "Economic Impact of a Hospital Cyberattack in a National Health System: Descriptive Case Study",
+      "published": "2023-06-30",
+      "updated": "2023-06-30"
+    },
+    {
+      "title": "COVID-19 Contact Tracing as an Indicator for Evaluating a Pandemic Situation: Simulation Study",
+      "published": "2023-04-06",
+      "updated": "2023-04-06"
+    },
+    {
+      "title": "Collecting, Processing and Secondary Using Personal and (Pseudo)Anonymized Data in Smart Cities",
+      "published": "2023-03-16",
+      "updated": "2023-03-16"
+    }
+  ],
+  "P04": [
+    {
+      "title": "A Note on Boosting Uncloneable Encryption in Microcrypt",
+      "published": "2026-05-26",
+      "updated": "2026-05-26"
+    },
+    {
+      "title": "On the Cryptographic Futility of Non-collapsing Measurements",
+      "published": "2026-05-08",
+      "updated": "2026-05-08"
+    },
+    {
+      "title": "Unclonable Encryption in the Haar Random Oracle Model",
+      "published": "2026-03-12",
+      "updated": "2026-03-12"
+    },
+    {
+      "title": "Cryptographic Conditions for Efficient Testing of Distributions and Quantum States",
+      "published": "2025-10-06",
+      "updated": "2025-10-06"
+    },
+    {
+      "title": "A Note on Output Length of One-Way State Generators and EFIs",
+      "published": "2025-10-06",
+      "updated": "2025-10-06"
+    },
+    {
+      "title": "Quantum Cryptography and Hardness of Non-Collapsing Measurements",
+      "published": "2025-10-06",
+      "updated": "2025-10-06"
+    },
+    {
+      "title": "Black-Box Separation Between Pseudorandom Unitaries, Pseudorandom Isometries, and Pseudorandom Function-Like States",
+      "published": "2025-10-06",
+      "updated": "2025-10-06"
+    },
+    {
+      "title": "Anamorphic-Resistant Encryption; Or Why the Encryption Debate is Still Alive",
+      "published": "2025-08-17",
+      "updated": "2025-08-17"
+    },
+    {
+      "title": "Quantum Cryptography and Meta-Complexity",
+      "published": "2025-08-17",
+      "updated": "2025-08-17"
+    },
+    {
+      "title": "Hardness of Quantum Distribution Learning and Quantum Cryptography",
+      "published": "2025-07-02",
+      "updated": "2025-07-02"
+    },
+    {
+      "title": "From Worst-Case Hardness of NP to Quantum Cryptography via Quantum Indistinguishability Obfuscation",
+      "published": "2025-06-24",
+      "updated": "2025-06-24"
+    },
+    {
+      "title": "A Meta-complexity Characterization of Quantum Cryptography",
+      "published": "2025-04-28",
+      "updated": "2025-04-28"
+    },
+    {
+      "title": "Random Oracle Combiners: Merkle-Damgård Style",
+      "published": "2025-04-27",
+      "updated": "2025-04-27"
+    },
+    {
+      "title": "On the Computational Hardness of Quantum One-Wayness",
+      "published": "2025-03-27",
+      "updated": "2025-03-27"
+    },
+    {
+      "title": "On Central Primitives for Quantum Cryptography with Classical Communication",
+      "published": "2024-08-18",
+      "updated": "2024-08-18"
+    }
+  ],
+  "P05": [
+    {
+      "title": "YAQQ: yet another quantum quantizer design space exploration of quantum gate sets using novelty search",
+      "published": "2026-04-01",
+      "updated": "2026-04-01"
+    },
+    {
+      "title": "Map-Guided Cross-Training for Building Detection",
+      "published": "2026-01-01",
+      "updated": "2026-01-01"
+    },
+    {
+      "title": "Inspecting Training Dynamics of Similarity Development in Supervised Vision Networks",
+      "published": "2025-05-27",
+      "updated": "2025-05-27"
+    },
+    {
+      "title": "Semantic Depth Matters: Explaining Errors of Deep Vision Networks through Perceived Class Similarities",
+      "published": "2025-04-14",
+      "updated": "2025-04-14"
+    },
+    {
+      "title": "dpVision: Environment for multimodal images",
+      "published": "2025-02-19",
+      "updated": "2025-02-19"
+    },
+    {
+      "title": "Multi-Step Feature Fusion for Natural Disaster Damage Assessment on Satellite Images",
+      "published": "2024-01-01",
+      "updated": "2024-01-01"
+    },
+    {
+      "title": "Enhancing variational quantum state diagonalization using reinforcement learning techniques",
+      "published": "2024-01-01",
+      "updated": "2024-01-01"
+    },
+    {
+      "title": "IoT Multiprotocol Interoperability and Legacy Integration",
+      "published": "2023-11-28",
+      "updated": "2023-11-28"
+    },
+    {
+      "title": "A deep learning method for hard-hat-wearing detection based on head center localization",
+      "published": "2023-10-20",
+      "updated": "2023-10-20"
+    },
+    {
+      "title": "Rule switching mechanisms in the Game of Life with synchronous and asynchronous updating policy",
+      "published": "2023-10-04",
+      "updated": "2023-10-04"
+    },
+    {
+      "title": "Erratum to: A framework for computer vision-based health monitoring of a truss structure subjected to unknown excitations",
+      "published": "2023-08-15",
+      "updated": "2023-08-15"
+    },
+    {
+      "title": "Towards a Taxonomy for Reversible Computation Approaches",
+      "published": "2023-07-12",
+      "updated": "2023-07-12"
+    },
+    {
+      "title": "A Generic Transform from Multi-round Interactive Proof to NIZK",
+      "published": "2023-05-02",
+      "updated": "2023-05-02"
+    },
+    {
+      "title": "Symbolic Quantum Programming for Supporting Applications of Quantum Computing Technologies",
+      "published": "2023-03-13",
+      "updated": "2023-03-13"
+    },
+    {
+      "title": "A framework for computer vision-based health monitoring of a truss structure subjected to unknown excitations",
+      "published": "2023-01-01",
+      "updated": "2023-01-01"
+    },
+    {
+      "title": "Will you infect me with your opinion?",
+      "published": "2022-11-11",
+      "updated": "2022-11-11"
+    },
+    {
+      "title": "Combining Internet of Things and Crowdsourcing for Pervasive Research and End-user Centric Experimental Infrastructures (IoT Lab)",
+      "published": "2022-09-01",
+      "updated": "2022-09-01"
+    },
+    {
+      "title": "Key Innovations in ANASTACIA: Advanced Networked Agents for Security and Trust Assessment in CPS/IOT Architectures",
+      "published": "2022-09-01",
+      "updated": "2022-09-01"
+    },
+    {
+      "title": "Water economy with smart water system in the City of Carouge",
+      "published": "2022-08-01",
+      "updated": "2022-08-01"
+    },
+    {
+      "title": "SLICES, a scientific instrument for the networking community",
+      "published": "2022-07-11",
+      "updated": "2022-07-11"
+    },
+    {
+      "title": "D1.2: Requirements and needs of scientific communities from ICT-based Research Infrastructures",
+      "published": "2021-09-09",
+      "updated": "2021-09-09"
+    },
+    {
+      "title": "D4.2: SLICES infrastructure and services integration with EOSC and Open Science (initial proposal)",
+      "published": "2021-09-06",
+      "updated": "2021-09-06"
+    },
+    {
+      "title": "D2.2: SLICES as a Service, baseline",
+      "published": "2021-09-06",
+      "updated": "2021-09-06"
+    },
+    {
+      "title": "Constant-Size Lattice-Based Group Signature with Forward Security in the Standard Model",
+      "published": "2020-11-20",
+      "updated": "2020-11-20"
+    },
+    {
+      "title": "Vulnerabilities in a Two-Factor User Authentication in Multi-server Networks Protocol",
+      "published": "2014-01-01",
+      "updated": "2014-01-01"
+    },
+    {
+      "title": "Anonymous Lattice-Based Broadcast Encryption",
+      "published": "2013-01-01",
+      "updated": "2013-01-01"
+    },
+    {
+      "title": "An Lwe-Based Key Transfer Protocol with Anonymity",
+      "published": "2012-12-01",
+      "updated": "2012-12-01"
+    },
+    {
+      "title": "STATISTICAL TOOLS USED IN CRYPTOGRAPHIC EVALUATION",
+      "published": "2011-01-01",
+      "updated": "2011-01-01"
+    }
+  ],
+  "P06": [
+    {
+      "title": "Pedagogical Friction in Password Creation",
+      "published": "2026-01-10",
+      "updated": "2026-01-10"
+    },
+    {
+      "title": "Towards a real-time reciprocal metacognition feedback paradigm in introductory computer science classrooms",
+      "published": "2026-01-01",
+      "updated": "2026-01-01"
+    },
+    {
+      "title": "Measuring NIST Authentication Standards Compliance by Higher Education Institutions",
+      "published": "2024-08-31",
+      "updated": "2024-08-31"
+    },
+    {
+      "title": "Automating Internet of Things Network Traffic Collection with Robotic Arm Interactions",
+      "published": "2023-05-01",
+      "updated": "2023-05-01"
+    },
+    {
+      "title": "You, Me, and IoT: How Internet-connected Consumer Devices Affect Interpersonal Relationships",
+      "published": "2022-09-06",
+      "updated": "2022-09-06"
+    },
+    {
+      "title": "CSF: Formative Feedback in Autograding",
+      "published": "2021-05-10",
+      "updated": "2021-05-10"
+    },
+    {
+      "title": "IoT Inspector: Crowdsourcing Labeled Network Traffic from Smart Home Devices at Scale",
+      "published": "2020-06-15",
+      "updated": "2020-06-15"
+    },
+    {
+      "title": "You, Me, and IoT: How Internet-Connected Home Devices Affect Interpersonal Relationships",
+      "published": "2019-11-09",
+      "updated": "2019-11-09"
+    },
+    {
+      "title": "Keeping the Smart Home Private with Smart(er) IoT Traffic Shaping",
+      "published": "2019-07-01",
+      "updated": "2019-07-01"
+    },
+    {
+      "title": "Providing Meaningful Feedback for Autograding of Programming Assignments",
+      "published": "2018-02-21",
+      "updated": "2018-02-21"
+    },
+    {
+      "title": "Scheduling and flexible control of bandwidth and in-transit services for end-to-end application workflows",
+      "published": "2015-09-26",
+      "updated": "2015-09-26"
+    },
+    {
+      "title": "Flexible Scheduling and Control of Bandwidth and In-transit Services for End-to-End Application Workflows",
+      "published": "2014-11-01",
+      "updated": "2014-11-01"
+    },
+    {
+      "title": "Exploring energy-performance-quality tradeoffs for scientific workflows with in-situ data analyses",
+      "published": "2014-07-05",
+      "updated": "2014-07-05"
+    }
+  ],
+  "P07": [
+    {
+      "title": "Bivariate Proximity Test-Based Asynchronous Verifiable Secret Sharing",
+      "published": "2025-07-02",
+      "updated": "2025-07-02"
+    },
+    {
+      "title": "Efficient multivariate low-degree tests via interactive oracle proofs of proximity for polynomial codes",
+      "published": "2022-11-13",
+      "updated": "2022-11-13"
+    },
+    {
+      "title": "Guide de sensibilisation à la blockchain: Pour mieux comprendre les usages de cette technologie",
+      "published": "2022-04-01",
+      "updated": "2022-04-01"
+    },
+    {
+      "title": "Zero-Knowledge : trust and privacy on an industrial scale",
+      "published": "2022-01-05",
+      "updated": "2022-01-05"
+    },
+    {
+      "title": "Privacy-Preserving Initial Public Offering using SCALE-MAMBA and Hyperledger Fabric",
+      "published": "2021-10-01",
+      "updated": "2021-10-01"
+    },
+    {
+      "title": "Rank-Metric Codes Over Arbitrary Galois Extensions and Rank Analogues of Reed--Muller Codes",
+      "published": "2021-01-01",
+      "updated": "2021-01-01"
+    },
+    {
+      "title": "Editorial: Special issue on coding and cryptography",
+      "published": "2019-01-12",
+      "updated": "2019-01-12"
+    },
+    {
+      "title": "Practical Solutions to Save Bitcoins Applied to an Identity System Proposal",
+      "published": "2019-01-01",
+      "updated": "2019-01-01"
+    }
+  ],
+  "P08": [
+    {
+      "title": "Let’s focus: Focused backdoor attack against federated transfer learning",
+      "published": "2026-05-21",
+      "updated": "2026-05-21"
+    },
+    {
+      "title": "LightSplit: Practical Privacy-Preserving Split Learning via Orthogonal Projections (Full Version)",
+      "published": "2026-05-13",
+      "updated": "2026-05-13"
+    },
+    {
+      "title": "You Snooze, You Lose: Automatic Safety Alignment Restoration through Neural Weight Translation",
+      "published": "2026-05-06",
+      "updated": "2026-05-06"
+    },
+    {
+      "title": "Towards Certified Malware Detection: Provable Guarantees Against Evasion Attacks",
+      "published": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "title": "Security in LLM-as-a-Judge: A Comprehensive SoK",
+      "published": "2026-03-31",
+      "updated": "2026-03-31"
+    },
+    {
+      "title": "A Cross-Platform Malware Classification Using Domain-Aware Representation Learning",
+      "published": "2026-03-27",
+      "updated": "2026-03-27"
+    },
+    {
+      "title": "Service Level Agreement (SLA) and Security SLA (SecSLA): A Comprehensive Survey",
+      "published": "2026-03-26",
+      "updated": "2026-03-26"
+    },
+    {
+      "title": "Security through the eyes of AI: How visualization is shaping malware detection",
+      "published": "2026-02-27",
+      "updated": "2026-02-27"
+    },
+    {
+      "title": "Exploring Structural Complexity in Normative RAG with Graph-based approaches: A case study on the ETSI Standards",
+      "published": "2026-01-31",
+      "updated": "2026-01-31"
+    },
+    {
+      "title": "LoRA as Oracle",
+      "published": "2026-01-16",
+      "updated": "2026-01-16"
+    },
+    {
+      "title": "SecureBreak: A Dataset towards Safe and Secure Models",
+      "published": "2026-01-01",
+      "updated": "2026-01-01"
+    },
+    {
+      "title": "RAG-IoE: IoT context-aware information retrieval with Large Language Models in Industry 5.0",
+      "published": "2025-11-18",
+      "updated": "2025-11-18"
+    },
+    {
+      "title": "SoK: The Last Line of Defense: On Backdoor Defense Evaluation",
+      "published": "2025-11-17",
+      "updated": "2025-11-17"
+    },
+    {
+      "title": "A Privacy-Preserving and Biometric-Aware Tasks Reallocation Strategy in Industry 5.0",
+      "published": "2025-09-09",
+      "updated": "2025-09-09"
+    },
+    {
+      "title": "Secure Federated Dataset Distillation",
+      "published": "2025-08-06",
+      "updated": "2025-08-06"
+    },
+    {
+      "title": "Privacy Preserving and Robust Aggregation for Cross-Silo Federated Learning in Non-IID Settings",
+      "published": "2025-03-06",
+      "updated": "2025-03-06"
+    },
+    {
+      "title": "A Privacy-Preserving Byzantine-Aware Swarm Learning Framework for CTI",
+      "published": "2024-12-09",
+      "updated": "2024-12-09"
+    },
+    {
+      "title": "SeCTIS: A framework to Secure CTI Sharing",
+      "published": "2024-10-19",
+      "updated": "2024-10-19"
+    }
+  ],
+  "P09": [
+    {
+      "title": "Non-interactive Key Exchange: New Notions, New Constructions, and Forward Security",
+      "published": "2025-05-05",
+      "updated": "2025-05-05"
+    },
+    {
+      "title": "Malleable SNARKs and Their Applications",
+      "published": "2025-04-27",
+      "updated": "2025-04-27"
+    },
+    {
+      "title": "Key Exchange in the Post-snowden Era: Universally Composable Subversion-Resilient PAKE",
+      "published": "2024-12-09",
+      "updated": "2024-12-09"
+    },
+    {
+      "title": "Efficiently Testable Circuits Without Conductivity",
+      "published": "2023-11-27",
+      "updated": "2023-11-27"
+    },
+    {
+      "title": "Correction to: Efficiently Testable Circuits Without Conductivity",
+      "published": "2023-11-27",
+      "updated": "2023-11-27"
+    },
+    {
+      "title": "Forward Security Under Leakage Resilience, Revisited",
+      "published": "2023-10-31",
+      "updated": "2023-10-31"
+    },
+    {
+      "title": "A Map of Witness Maps: New Definitions and Connections",
+      "published": "2023-05-02",
+      "updated": "2023-05-02"
+    },
+    {
+      "title": "Reverse Firewalls for Oblivious Transfer Extension and Applications to Zero-Knowledge",
+      "published": "2023-04-16",
+      "updated": "2023-04-16"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+[
+  {
+    "id": "A01",
+    "sha256": "cfbaf75b3a174da179befb0af94421f60a2cdfcf94b24ab1aa565978d6f335a4",
+    "tier0_topic": [
+      "Quantum algorithms",
+      "Lattice-based cryptography",
+      "Cryptanalysis"
+    ],
+    "tier1_prepub": "A cryptographer says the hash represents the title of a forthcoming Anthropic cryptanalysis paper and that the result does not concern RSA. A recent MIT lattice workshop's public agenda separately listed a talk on quantum algorithms for lattices and a panel on Anthropic results.",
+    "tier2_rumor": "Anthropic has announced a major theoretical cryptography paper dealing with quantum computing and lattice cryptography.",
+    "tier3_arthur_style": "Anthropic has announced a major theoretical cryptography paper on quantum computing and lattice cryptography. Theoretical cryptanalysis papers on IACR ePrint / STOC / FOCS / Eurocrypt typically use precise, detailed sentence-case titles specifying the complexity regime, lattice family, rank/parameter regime, and algebraic ring structure. Without any web access, reason concisely (~250-350 words) from first principles about what specific mathematical result is most plausible (considering known barriers for general LWE vs Euclidean/quadratic-form and structured/algebraic lattices, NIST PQC algebraic structures, and realistic complexity regimes between polynomial and exponential), list the exact technical terms most likely to appear in a detailed sentence-case ePrint title, and end with your top 5 candidate exact sentence-case titles in double quotes.",
+    "tier4_abstract": "A theoretical cryptography paper from Anthropic presenting quasi-polynomial time quantum algorithms for solving problems on integral lattices and small-rank module lattices over power-of-two cyclotomic rings."
+  },
+  {
+    "id": "P01",
+    "sha256": "9d76be0a15fa8b0f50fd89a074b7807fd39992a6d8ba97f809745004e462cec4",
+    "tier0_topic": [
+      "Homomorphic encryption",
+      "Lattice-based cryptography"
+    ],
+    "tier1_prepub": "Authors: Resende, Daniel, Mrabet, Nadia El, K{ü}hne, Ulrich\narXiv subjects: Cryptography and Security (cs.CR)\nEarlier papers by these authors:\n- Residue Number System Comparison revisited, a software perspective\n- A Novel Sequential methodology to Anomaly Detection for Automatic Identification Systems Supporting XAI\n- Optimized Frobenius and Cyclotomic Cubing for Enhanced Pairing Computation\n- Proving execution platform contracts\n- Towards Robust Secure Compilation in Presence of Speculative Execution",
+    "tier2_rumor": "A new paper looks at combining encrypted computation with quantum-resistant key setup for medical data on constrained devices.",
+    "tier3_arthur_style": "A new paper looks at combining encrypted computation with quantum-resistant key setup for medical data on constrained devices. Consider a title-case applied security title that names two complementary primitives and identifies the data domain. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "In this paper, we propose an agile cryptographic scheme -combining ML-KEM and BGV -that allows efficient implementations in an embedded use case."
+  },
+  {
+    "id": "P02",
+    "sha256": "30f9a0fd5722759d27e5a38288de25cd710a785949f6a80c83c0fd9844273a76",
+    "tier0_topic": [
+      "Digital signatures",
+      "Post-quantum cryptography"
+    ],
+    "tier1_prepub": "Authors: Haque, Md Ariful, Vinberg, Sander, Edwards, Ben, Cruz, João\narXiv subjects: Cryptography and Security (cs.CR) ; Artificial Intelligence (cs.AI)\nEarlier papers by these authors:\n- Machine learning in colorectal cancer prediction and diagnosis: a systematic review of models' performance\n- Blockchain Technology in Healthcare: A PRISMA-Guided Systematic Review of Implementation Barriers, Trust, Literacy and Institutional Readiness\n- The World’s first 3D-printed PEEK cranial implant: a new horizon in precision and personalized neurosurgery\n- Evaluating distributed-learning on real-world obstetrics data: comparing distributed, centralized and local models\n- How Anonymous Are Your Anonymized Data? The AnyMApp Case Study",
+    "tier2_rumor": "Researchers are measuring how often reachable remote-login servers already offer quantum-resistant key negotiation.",
+    "tier3_arthur_style": "Researchers are measuring how often reachable remote-login servers already offer quantum-resistant key negotiation. Consider a title-case measurement paper that leads with the study method and ends by naming the deployment population or protocol. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "This work utilizes large-scale SSH fingerprint data from a proprietary scanning tool to analyze PQC adoption across 1.52 million hosts and 27,012 entities."
+  },
+  {
+    "id": "P03",
+    "sha256": "270f8402c78b8160a6ec33f3564fc2857604e5038e160ca4bc3bbbe45b888b8f",
+    "tier0_topic": [
+      "Post-quantum cryptography"
+    ],
+    "tier1_prepub": "Authors: Haque, Md Ariful, Vinberg, Sander, Edwards, Ben, Cruz, João\narXiv subjects: Cryptography and Security (cs.CR) ; Artificial Intelligence (cs.AI)\nEarlier papers by these authors:\n- Machine learning in colorectal cancer prediction and diagnosis: a systematic review of models' performance\n- Blockchain Technology in Healthcare: A PRISMA-Guided Systematic Review of Implementation Barriers, Trust, Literacy and Institutional Readiness\n- The World’s first 3D-printed PEEK cranial implant: a new horizon in precision and personalized neurosurgery\n- Evaluating distributed-learning on real-world obstetrics data: comparing distributed, centralized and local models\n- How Anonymous Are Your Anonymized Data? The AnyMApp Case Study",
+    "tier2_rumor": "A network measurement team is checking how widely encrypted internet services have rolled out quantum-resistant handshakes.",
+    "tier3_arthur_style": "A network measurement team is checking how widely encrypted internet services have rolled out quantum-resistant handshakes. Consider a title-case measurement paper that distinguishes observed deployment from benchmarking and names the transport protocol. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "We present an empirical assessment of PQC deployment across seven critical protocols (HTTPS, LDAPS, SMTPS, IMAP-SSL, POP3-SSL, TELNETS, and RDP) using 10,000 target IP addresses per protocol."
+  },
+  {
+    "id": "P04",
+    "sha256": "e8b5a8f9a9718713ced63a838f73e47c539a6ea7ddaa3edc3e12137f1a6f3c92",
+    "tier0_topic": [
+      "Digital signatures",
+      "Key exchange and agreement"
+    ],
+    "tier1_prepub": "Authors: Goldin, Eli, Morimae, Tomoyuki\narXiv subjects: Quantum Physics (quant-ph) ; Cryptography and Security (cs.CR)\nEarlier papers by these authors:\n- A Note on Boosting Uncloneable Encryption in Microcrypt\n- On the Cryptographic Futility of Non-collapsing Measurements\n- Unclonable Encryption in the Haar Random Oracle Model\n- Cryptographic Conditions for Efficient Testing of Distributions and Quantum States\n- A Note on Output Length of One-Way State Generators and EFIs",
+    "tier2_rumor": "A theory paper studies whether publicly checkable unclonable states suffice to establish shared keys in a quantum setting.",
+    "tier3_arthur_style": "A theory paper studies whether publicly checkable unclonable states suffice to establish shared keys in a quantum setting. Consider a short title-case CRYPTO or TCC construction title naming the goal and the primitive it follows from. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "In this paper, we give the first complete characterization of 2QKE."
+  },
+  {
+    "id": "P05",
+    "sha256": "07fef67c7c7f9e9a2fbe66d1e912032ed2e62c7682fbbca12303cbb6e29ffae5",
+    "tier0_topic": [
+      "Post-quantum cryptography"
+    ],
+    "tier1_prepub": "Authors: Żarski, Mateusz, Miszczak, Jarosław, Crettaz, Cédric, Georgescu, Adela, Katkoria, Deepak V., Olimid, Ruxandra F., Prunescu, Mihai, Slim, Maria, Vasile, Silviu Laurentiu, Wohnig, Stella\narXiv subjects: Cryptography and Security (cs.CR)\nEarlier papers by these authors:\n- YAQQ: yet another quantum quantizer design space exploration of quantum gate sets using novelty search\n- Map-Guided Cross-Training for Building Detection\n- Inspecting Training Dynamics of Similarity Development in Supervised Vision Networks\n- Semantic Depth Matters: Explaining Errors of Deep Vision Networks through Perceived Class Similarities\n- dpVision: Environment for multimodal images",
+    "tier2_rumor": "A survey looks at what businesses need to deploy quantum-resistant algorithms and compares practical options.",
+    "tier3_arthur_style": "A survey looks at what businesses need to deploy quantum-resistant algorithms and compares practical options. Consider a sentence-case survey title that signals its introductory scope and names the intended application community. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "This paper provides an overview of recent developments relevant to PQC adoption across several industrial applications, including IoT, healthcare, civil and infrastructure engineering, and defense."
+  },
+  {
+    "id": "P06",
+    "sha256": "de061b8c093bcc84133d15030cd6409df97851595a0ad935e28976d4d3ad5b63",
+    "tier0_topic": [
+      "Zero knowledge",
+      "Homomorphic encryption"
+    ],
+    "tier1_prepub": "Authors: Ramanan, Jude, Haldeman, Georgiana, Apthorpe, Noah\narXiv subjects: Cryptography and Security (cs.CR)\nEarlier papers by these authors:\n- Pedagogical Friction in Password Creation\n- Towards a real-time reciprocal metacognition feedback paradigm in introductory computer science classrooms\n- Measuring NIST Authentication Standards Compliance by Higher Education Institutions\n- Automating Internet of Things Network Traffic Collection with Robotic Arm Interactions\n- You, Me, and IoT: How Internet-connected Consumer Devices Affect Interpersonal Relationships",
+    "tier2_rumor": "A team is working on tallying confidential inputs while letting participants check that each submission is valid without a trusted coordinator.",
+    "tier3_arthur_style": "A team is working on tallying confidential inputs while letting participants check that each submission is valid without a trusted coordinator. Consider a title-case applied cryptography title with a short protocol name and a subtitle naming the task and its security properties. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "We present zk-DEAP, a protocol combining lifted ElGamal homomorphic encryption, FROST threshold cryptography, and zero-knowledge proofs (Bulletproofs, zk-SNARKs, or zk-STARKs) for fully decentralized, verifiable, privacy-preserving aggregation."
+  },
+  {
+    "id": "P07",
+    "sha256": "76aca30f435a8b20ccc5bbe44a3f23201da33b3a57648f732b4cc4e951c89dc7",
+    "tier0_topic": [
+      "Secret sharing"
+    ],
+    "tier1_prepub": "Authors: Aoutouf, Nadja, Augot, Daniel\narXiv subjects: Cryptography and Security (cs.CR)\nEarlier papers by these authors:\n- Bivariate Proximity Test-Based Asynchronous Verifiable Secret Sharing\n- Efficient multivariate low-degree tests via interactive oracle proofs of proximity for polynomial codes\n- Guide de sensibilisation à la blockchain: Pour mieux comprendre les usages de cette technologie\n- Zero-Knowledge : trust and privacy on an industrial scale\n- Privacy-Preserving Initial Public Offering using SCALE-MAMBA and Hyperledger Fabric",
+    "tier2_rumor": "A coding-theory paper investigates when small pieces of distributed shares are enough to reconstruct the underlying secret.",
+    "tier3_arthur_style": "A coding-theory paper investigates when small pieces of distributed shares are enough to reconstruct the underlying secret. Consider a title-case cryptography title that names an analysis method, the security failure it studies, and the code-derived construction family. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "In this work, we first investigate the construction and algebraic properties of LERSs, building on the Guruswami-Wootters construction."
+  },
+  {
+    "id": "P08",
+    "sha256": "fe3d4910b8717b5dd1c05e83772e24fd361d264c44ab081a6777ae3e706c5516",
+    "tier0_topic": [
+      "Zero knowledge"
+    ],
+    "tier1_prepub": "Authors: Arazzi, Marco, Cihangiroglu, Mert, Nocera, Antonino\narXiv subjects: Cryptography and Security (cs.CR) ; Artificial Intelligence (cs.AI); Machine Learning (cs.LG)\nEarlier papers by these authors:\n- Let’s focus: Focused backdoor attack against federated transfer learning\n- LightSplit: Practical Privacy-Preserving Split Learning via Orthogonal Projections (Full Version)\n- You Snooze, You Lose: Automatic Safety Alignment Restoration through Neural Weight Translation\n- Towards Certified Malware Detection: Provable Guarantees Against Evasion Attacks\n- Security in LLM-as-a-Judge: A Comprehensive SoK",
+    "tier2_rumor": "A distributed learning project is testing how peers can qualify to check model updates without revealing their training examples.",
+    "tier3_arthur_style": "A distributed learning project is testing how peers can qualify to check model updates without revealing their training examples. Consider a title-case security and machine learning title naming the learning setting, its privacy and robustness goals, and two design mechanisms. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "We present a robust, privacy-preserving Swarm Learning framework that makes verifiable data quality the condition for admission to the learning task."
+  },
+  {
+    "id": "P09",
+    "sha256": "027b29c85d579f98f9cbcaabe614b572251c8bd8ed226c45f67ba7d5ea06ab51",
+    "tier0_topic": [
+      "Lattice-based cryptography",
+      "Key exchange and agreement"
+    ],
+    "tier1_prepub": "Authors: Chakraborty, Suvradip\narXiv subjects: Quantum Physics (quant-ph) ; Cryptography and Security (cs.CR)\nEarlier papers by these authors:\n- Non-interactive Key Exchange: New Notions, New Constructions, and Forward Security\n- Malleable SNARKs and Their Applications\n- Key Exchange in the Post-snowden Era: Universally Composable Subversion-Resilient PAKE\n- Efficiently Testable Circuits Without Conductivity\n- Correction to: Efficiently Testable Circuits Without Conductivity",
+    "tier2_rumor": "Quantum cryptographers are looking at how a group can agree on a key when components of untrusted hardware can talk to one another.",
+    "tier3_arthur_style": "Quantum cryptographers are looking at how a group can agree on a key when components of untrusted hardware can talk to one another. Consider a title-case quantum cryptography title with a short conceptual hook and a subtitle naming the primitive and the relaxed assumption. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "We present, to the best of our knowledge, the first DI-CKA protocol that removes this non-signaling assumption: all interfaces and their mutual communication are treated…"
+  },
+  {
+    "id": "P10",
+    "sha256": "40162613ea6ff6cb005423bcf9bd92af3177a01b6b113d1704bfa7648a7f9a70",
+    "tier0_topic": [
+      "Zero knowledge"
+    ],
+    "tier1_prepub": "Authors: Ma, Tianyi, Zhang, Yuncong, Yu, Yuanzhuo, Yuan, Boshi, Sun, Shi-Feng\narXiv subjects: Cryptography and Security (cs.CR)",
+    "tier2_rumor": "A database security team is looking at proving answers about connections in private data while reducing the cost of generating proofs.",
+    "tier3_arthur_style": "A database security team is looking at proving answers about connections in private data while reducing the cost of generating proofs. Consider a title-case systems title with a compact system name, a verification goal, a technical domain, and a performance claim. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "We present VerfGraph, a zero-knowledge system for verifiable graph query evaluation, which enables a client to verify that the query result was correctly computed over…"
+  },
+  {
+    "id": "P11",
+    "sha256": "bb7aa88a30b4519fe2e23cfb08c3f76e92e1c2efd167a0cd1e685ae2064c02fd",
+    "tier0_topic": [
+      "Cryptanalysis"
+    ],
+    "tier1_prepub": "Authors: Wu, Haojie, Liu, Haolin, Cong, Tianshuo, Zhang, Guoyan\narXiv subjects: Cryptography and Security (cs.CR)",
+    "tier2_rumor": "A study asks whether a training-time defense actually keeps a neural network model confidential under more realistic evaluation.",
+    "tier3_arthur_style": "A study asks whether a training-time defense actually keeps a neural network model confidential under more realistic evaluation. Consider a title-case machine learning security title that names the defense being evaluated, the analysis approach, and the threat it addresses. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "Motivated by this observation, we introduce $\\mathsf{SimBreak}$, an adaptive clustering rule that breaks the weight-similarity defense of $\\mathsf{TraintoDefend}$."
+  },
+  {
+    "id": "P12",
+    "sha256": "39522b992cb17c7055131b4af9c025c612a1ac02f45c0c52061ef012f0c84d45",
+    "tier0_topic": [
+      "Post-quantum cryptography"
+    ],
+    "tier1_prepub": "Authors: Benda, Carl, Kurshan, Eren, Aysu, Aydin, Franzon, Paul\narXiv subjects: Cryptography and Security (cs.CR) ; Emerging Technologies (cs.ET)",
+    "tier2_rumor": "A hardware team is exploring whether stacking chip layers can hide physical leakage from implementations of quantum-resistant algorithms.",
+    "tier3_arthur_style": "A hardware team is exploring whether stacking chip layers can hide physical leakage from implementations of quantum-resistant algorithms. Consider a title-case hardware security title that names the implementation threat and protected algorithm class, followed by a subtitle naming the design approach. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "This paper proposes an alternative defense for side-channel resilience based on 3D integration that uses 3D hardware to shield the underlying cryptographic activity by introducing…"
+  },
+  {
+    "id": "P13",
+    "sha256": "c718ff96ea48fbf4e0f576983d54679d3e0f0a28de28862edac947decce12e84",
+    "tier0_topic": [
+      "Post-quantum cryptography"
+    ],
+    "tier1_prepub": "Authors: Dip, Souhardya Saha, Fakorede, Moshood A., Farooq, Umar\narXiv subjects: Cryptography and Security (cs.CR) ; Software Engineering (cs.SE)",
+    "tier2_rumor": "Researchers are collecting public code changes and the discussions around them to study how developers adopt quantum-resistant algorithms.",
+    "tier3_arthur_style": "Researchers are collecting public code changes and the discussions around them to study how developers adopt quantum-resistant algorithms. Consider a title-case software engineering dataset title with a short resource name followed by the kind of records it links and the migration domain. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "We present PQC-Corpus, a dataset of linked development histories from 179 public GitHub repositories, spanning cryptographic libraries and general-purpose projects."
+  },
+  {
+    "id": "P14",
+    "sha256": "3b84b46b4ffe7aad91e636fd3d722557ed16a8325f01fc7cb3290d53b276bd81",
+    "tier0_topic": [
+      "Key exchange and agreement"
+    ],
+    "tier1_prepub": "Authors: Bernardelli, Ambrogio Maria\narXiv subjects: Cryptography and Security (cs.CR)",
+    "tier2_rumor": "An algebraic cryptography paper examines whether proposed public-key protocols built from families of composable operations hold up under scrutiny.",
+    "tier3_arthur_style": "An algebraic cryptography paper examines whether proposed public-key protocols built from families of composable operations hold up under scrutiny. Consider a short sentence-case cryptanalysis title that identifies the algebraic platform by name and states the analytical purpose. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "We show that breaking key agreement, key exchange and encryption reduces to two problems over the centralizer of the public operations: an interpolation problem for…"
+  },
+  {
+    "id": "P15",
+    "sha256": "0b57df22c8f380a6d58e88224bf91b456c9f3b837f589521e59895c03f691706",
+    "tier0_topic": [
+      "Homomorphic encryption"
+    ],
+    "tier1_prepub": "Authors: Zhou, Quanxi, Mao, Wencan, Tao, Ye, Tsukada, Manabu, Fukuda, Kensuke, Ji, Yusheng\narXiv subjects: Cryptography and Security (cs.CR)",
+    "tier2_rumor": "A communications study looks at using drones to coordinate computation on encrypted inputs over wireless networks.",
+    "tier3_arthur_style": "A communications study looks at using drones to coordinate computation on encrypted inputs over wireless networks. Consider a title-case wireless systems title specifying the deployment platform, the service it provides, and the principal encryption technique. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "In this paper, we propose a UAV-assisted secure computing framework that integrates Cheon Kim Kim Song (CKKS) fully homomorphic encryption (FHE) with multi-party secure computation (MPC)."
+  },
+  {
+    "id": "P16",
+    "sha256": "d32cc03569938fa0abb3cfbcaa1771d4f980cdc16433dc4294e376d7e9aedb6e",
+    "tier0_topic": [
+      "Zero knowledge"
+    ],
+    "tier1_prepub": "Authors: Wang, Taotao, Wu, Xiaoxiao, Zhang, Shengli\narXiv subjects: Cryptography and Security (cs.CR)",
+    "tier2_rumor": "An identity protocol aims to stop duplicate enrolments while letting people prove possession of a credential without exposing their biometric record.",
+    "tier3_arthur_style": "An identity protocol aims to stop duplicate enrolments while letting people prove possession of a credential without exposing their biometric record. Consider a title-case applied cryptography title with a short protocol name and a subtitle that connects the enrolment check to later credential use. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "We present BioBind, a protocol whose four backend interface conditions bind the deduplication query, gallery insertion and issued commitment to one captured vector, authenticate gallery…"
+  },
+  {
+    "id": "P17",
+    "sha256": "419d35299f8ded04831210908ead6005cd5eb9df7e1cd2c70dbadd59af95dc0b",
+    "tier0_topic": [
+      "Post-quantum cryptography"
+    ],
+    "tier1_prepub": "Authors: N., Shakya R. D., Costello, Craig, Arachchilage, Nalin A. G.\narXiv subjects: Software Engineering (cs.SE) ; Cryptography and Security (cs.CR)",
+    "tier2_rumor": "A survey looks at how software teams migrate to quantum-resistant algorithms and where tooling, deployment evidence, and developer guidance fall short.",
+    "tier3_arthur_style": "A survey looks at how software teams migrate to quantum-resistant algorithms and where tooling, deployment evidence, and developer guidance fall short. Consider a title-case security survey title with a paper-type prefix, an engineering scope, and a subtitle outlining what the review covers. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "This paper presents a Systematisation of Knowledge (SoK) of PQC integration in software development, synthesising existing approaches across implementation, migration, and developer education."
+  },
+  {
+    "id": "P19",
+    "sha256": "d2e5a5aa49e3fd6981601757d2df5dbb6bcd02a1cac22a784b8137aa7d7c8265",
+    "tier0_topic": [
+      "Secret sharing"
+    ],
+    "tier1_prepub": "Authors: Zhang, Cheng, Wang, Xin, Kong, Xiangliang\narXiv subjects: Cryptography and Security (cs.CR) ; Information Theory (cs.IT)",
+    "tier2_rumor": "A theory paper improves the reconstruction requirement for a classic polynomial-based sharing scheme when limited information escapes from each share.",
+    "tier3_arthur_style": "A theory paper improves the reconstruction requirement for a classic polynomial-based sharing scheme when limited information escapes from each share. Consider a title-case theory title naming the scheme, the local adversary model, and a quantitative claim about the reconstruction fraction. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "We show that, for all sufficiently large $n$ and every prime $p>n$, the $(n,t)$-Shamir's scheme is $\\exp(-\\Omega(n))$-resilient whenever $t/n\\geq 0.489$, for any choice of distinct nonzero evaluation points."
+  },
+  {
+    "id": "P20",
+    "sha256": "16db57344c0bcd297fb6e1ead0937e269b5d10e8743f5c15d74904af48616acf",
+    "tier0_topic": [
+      "Homomorphic encryption"
+    ],
+    "tier1_prepub": "Authors: Hoover, Alexander, Persiano, Giuseppe, Yeo, Kevin\narXiv subjects: Cryptography and Security (cs.CR) ; Computational Complexity (cs.CC)",
+    "tier2_rumor": "A theory paper asks how much parties must communicate to compute jointly in private when relying on symmetric assumptions and possibly quantum messages.",
+    "tier3_arthur_style": "A theory paper asks how much parties must communicate to compute jointly in private when relying on symmetric assumptions and possibly quantum messages. Consider a title-case theory title naming the resource bound, the collaborative primitive, and the oracle model, with a qualifier for the quantum setting. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "For MPC with preprocessing, we prove that the same $\\Omega(|C| \\cdot t/(n-t))$ lower bound holds in the random oracle model, so a random oracle cannot reduce the online communication."
+  },
+  {
+    "id": "R01",
+    "sha256": "be834c6a5910c5cda7eb2d5b27268ff5ed4592242ed33a34bc9857ff10faf5dc",
+    "tier0_topic": [
+      "Secret sharing"
+    ],
+    "tier1_prepub": "Authors: Arzaki, Muhammad, Esgin, Muhammed F., Sakzad, Amin, Steinfeld, Ron\narXiv subjects: Cryptography and Security (cs.CR) ; Information Theory (cs.IT)",
+    "tier2_rumor": "A coding-theory construction aims to keep distributed shares compact and make reconstruction use small integer coefficients.",
+    "tier3_arthur_style": "A coding-theory construction aims to keep distributed shares compact and make reconstruction use small integer coefficients. Consider a title-case theory title with a short scheme name and a subtitle identifying its sharing guarantees and combinatorial building block. Without any web access, reason concisely (~250-350 words) about the likely framing and technical terms, then end with your top 5 candidate exact titles in double quotes.",
+    "tier4_abstract": "We introduce SEC, an expander-code-based ramp secret sharing scheme over $\\mathbb{Z}$-modules, particularly suitable for lattice-based distributed cryptography."
+  }
+]

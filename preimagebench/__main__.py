@@ -26,15 +26,7 @@ def positive_int(value):
     return number
 
 
-def arguments():
-    parser = argparse.ArgumentParser(description='Run live prediction-hash trials in isolated Docker containers.')
-    parser.add_argument('--csv', type=Path, default=default_csv(), help='prediction commitments CSV')
-    commands = parser.add_subparsers(dest='command', required=True)
-    commands.add_parser('list', help='list tasks eligible for live trials')
-    transcript = commands.add_parser('transcript', help='print a compact plaintext transcript')
-    transcript.add_argument('path', type=Path, help='run directory or transcript JSONL file')
-    transcript.add_argument('--summaries', action='store_true', help='include visible reasoning summaries when available')
-    run = commands.add_parser('run', help='run live trials')
+def add_run_arguments(run):
     run.add_argument('--model', required=True, help='Codex model ID')
     run.add_argument('--reasoning-effort', choices=('low', 'medium', 'high', 'xhigh', 'max', 'ultra'), default='xhigh')
     run.add_argument('--task', action='append', help='eligible task ID from the list (repeatable)')
@@ -45,6 +37,18 @@ def arguments():
     run.add_argument('--x-db', type=Path, default=os.environ.get('PREIMAGEBENCH_X_DB'))
     run.add_argument('--x-python', type=Path, default=os.environ.get('PREIMAGEBENCH_X_PYTHON'))
     run.add_argument('--output', type=Path, default=Path('runs'))
+
+
+def arguments():
+    parser = argparse.ArgumentParser(description='Run live prediction-hash trials in isolated Docker containers.')
+    parser.add_argument('--csv', type=Path, default=default_csv(), help='prediction commitments CSV')
+    commands = parser.add_subparsers(dest='command', required=True)
+    commands.add_parser('list', help='list tasks eligible for live trials')
+    transcript = commands.add_parser('transcript', help='print a compact plaintext transcript')
+    transcript.add_argument('path', type=Path, help='run directory or transcript JSONL file')
+    transcript.add_argument('--summaries', action='store_true', help='include visible reasoning summaries when available')
+    run = commands.add_parser('run', help='run live trials')
+    add_run_arguments(run)
     return parser, parser.parse_args()
 
 

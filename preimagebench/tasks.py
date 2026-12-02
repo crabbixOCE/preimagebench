@@ -16,21 +16,10 @@ HASH_FUNCTIONS = {
 }
 
 
-@dataclass(frozen=True)
-class Task:
-    digest: str
-    author: str
-    date: str
-    text: str
-    algorithm_named: str
-    reveal_scheduled: str
-
+class HashCommitment:
     @property
     def id(self):
         return self.digest[:16]
-
-    def public(self):
-        return {'id': self.id, **asdict(self)}
 
     def check(self, preimage, encoding):
         try:
@@ -49,6 +38,19 @@ class Task:
                 if hasher.hexdigest() == self.digest:
                     return {'matched': True, 'algorithm': algorithm}
         return {'matched': False}
+
+
+@dataclass(frozen=True)
+class Task(HashCommitment):
+    digest: str
+    author: str
+    date: str
+    text: str
+    algorithm_named: str
+    reveal_scheduled: str
+
+    def public(self):
+        return {'id': self.id, **asdict(self)}
 
 
 def default_csv():

@@ -2,66 +2,66 @@
 
 # PreimageBench
 
-PreimageBench gives a model public prediction commitments and asks it to infer
-and test plausible preimages using the post and related public sources as clues.
-Models report any published reveals separately. The live trial loads `prediction-commitments.csv`
-on the host and holds out every row with a populated `verified_preimage`. An
-eligible row may still have an undiscovered opening, an unknown hash algorithm,
-or a secret nonce.
+Empirical tests of **LLM-assisted SHA-256 preimage recovery** on unsalted text commitments:
 
-The runner follows [SimBench's per-trial isolation and host-side logging](https://github.com/crabbixOCE/sim-generalisation-bench/blob/d73cb663590d3a740117ea7e3b7ec6339a5e4288/simbench/runner.py).
-Each trial gets a fresh Linux container with a writable `/work`. The container
-gets no host mounts, API keys, X session, or network interfaces beyond loopback.
-The host connects to the signed-in Codex app server and gives each trial a fresh,
-ephemeral Codex session. Shell work goes through the benchmark's `exec` tool in
-the container. `twsearch` and `twthread` return public X results, and Codex's
-built-in live web search can query any public domain.
+1. **Paper-title preimage study (`experiments/real_titles/`):** Replicating and ablating Arthur B.'s surprisal analysis and 4-gram GPU DFA cracker (`murbard/hoskison_preimage`) on both the November 2026 Anthropic quantum-lattice title commitment and 20 post-cutoff arXiv `cs.CR` papers.
+2. **Public X/Twitter prediction commitments (`preimagebench/`):** An isolated Docker evaluation harness testing whether frontier agents can infer and verify unsalted SHA-256 prediction hashes posted publicly on X.
 
-## Run a trial
+---
 
-Use Python 3.10 or later, Docker on a Linux host with cgroup v2, and Codex CLI
-0.172.0 signed in with ChatGPT. Inference and web search use Codex usage.
+## Key Findings (Paper-Title Study)
+
+### 1. Clause-by-clause prompt ablation on the Anthropic title (`Qwen3.5-35B-A3B`)
+
+![Prompt ablation on the Anthropic title](figures/fig1_prompt_ablation.png)
+
+- Replicating Arthur B.'s exact 16-rollout Claude Opus 5.5 + `Qwen3.5-35B-A3B` setup gave **57.13 bits** (95% bootstrap CI `55.6–62.2`, vs. his `49.18`).
+- Adding just the **4-slot title blueprint** (*complexity regime, lattice family, rank/parameter regime, algebraic ring structure*) with **zero technical jargon** produces almost the entire drop: **88.0 → 59.3 bits (−28.7 bits)** on Opus 5.5 and **90.0 → 65.7 bits (−24.3 bits)** on GPT-6.2 Sol.
+
+### 2. Prompt sensitivity of Arthur's 4-gram GPU DFA (`Opus 5.5`, 16 × 100 titles)
+
+![4-gram GPU search cost by prompt](figures/fig2_4gram_prompt_sensitivity.png)
+
+- **4-slot blueprint only (no jargon):** **OOV ($\infty$)** — `"integral"` never appeared across 1,536 titles.
+- **Arthur's tweet prompt (adapted to bulk):** **48.31 bits** → **2.06 trillion** candidates (~19 hrs on 1× RTX 4070 SUPER / ~2.4 hrs on 8× RTX 4090s).
+- **Arthur's GitHub repo prompt** (adds `"compound 'A and B' lattice targets"`): **43.26 bits** → **121.6 billion** candidates (**17× fewer**, ~1.1 hrs on 1× RTX 4070 SUPER / ~8 min on 8× RTX 4090s).
+
+### 3. Blind 4-gram stress test on 5 post-cutoff arXiv `cs.CR` papers (Nov 2026)
+
+![Blind 4-gram recovery on 5 post-cutoff arXiv papers](figures/fig3_blind_arxiv_stress_test.png)
+
+- Using one fixed, paper-agnostic prompt (~1,500 GPT-6.2 Sol titles per paper): **3 of 5** died on single mundane out-of-vocabulary words (`"Brief"`/`"introduction"`, `"Empirical"`, `"Status"`), **1 of 5** (22.9 bits under Qwen3.5) ballooned to **801.8 billion** 4-gram candidates, and **1 of 5** (35.0 bits under Qwen3.5) collapsed to **8,591 candidates** (~0.3 ms on GPU).
+
+Full structured results are in [experiments/real_titles/results/all_results.json](experiments/real_titles/results/all_results.json).
+
+---
+
+## Repository Layout
+
+- `figures/` — Publication-ready PNG figures (regenerable via `node experiments/real_titles/render_figures.mjs`).
+- `experiments/real_titles/` — Post-cutoff arXiv `cs.CR` dataset (`papers.json`), blind 5-tier clues (`clues.json`, `build_clues.py`), native-GPU offline solver runner (`gpu_runner.py`), and consolidated experimental results (`results/all_results.json`).
+- `preimagebench/` — Isolated Docker runner for public X prediction commitments (`prediction-commitments.csv`).
+- `sandbox/` — Minimal Docker image and CPU-metered worker for `preimagebench`.
+
+---
+
+## Running the Harnesses
+
+### Verify the real-titles clue dataset & GPU runner
+```sh
+python3 experiments/real_titles/build_clues.py --check
+python3 experiments/real_titles/gpu_runner.py --self-test
+node experiments/real_titles/render_figures.mjs
+```
+
+### Run live X prediction-commitment trials
+Use Python 3.10+, Docker on Linux with cgroup v2, and Codex CLI signed in with ChatGPT:
 
 ```sh
 docker build -f sandbox/Dockerfile -t preimagebench-sandbox:local .
 python3 -m preimagebench list
 python3 -m preimagebench run --model gpt-6.2-sol --reasoning-effort xhigh
-```
-
-The runner looks for `prediction-commitments.csv` in the checkout, then in the
-main checkout when run from a Git worktree. Set `--csv` before the subcommand to
-choose a different copy. The X tools use the `twscrape` interpreter and session
-next to the CSV by default (`.venv/bin/python` and
-`.venv/preimagebench-state/accounts.db`). Override them with `--x-python`
-and `--x-db` if needed.
-
-`run` starts one trial by default. Select particular IDs with repeatable
-`--task`, or run more of the listed tasks with `--limit`. The defaults give each
-trial 30 minutes of elapsed time and 1,500 CPU seconds. The container can use up
-to one CPU core. Its CPU budget counts aggregate user and system time across
-commands and child processes. A watchdog reads the cgroup counter and stops the
-container at the limit with sampling and scheduling tolerance. Shell commands
-can use the remaining trial time. Model calls and searches count toward the wall
-limit. Keep the image and host hardware consistent for comparisons.
-
-## Review the run
-
-Each trial writes `task.json`, `transcript.jsonl`, and `result.json` under `runs/`.
-The transcript includes X queries and returned posts, Codex web search events,
-commands and their output, model messages, and the exact submitted bytes as text
-or base64. Submissions carry the model's reported sources and recovery method.
-The model verifies its candidate before calling `submit_preimage`. The runner
-independently checks the submitted bytes.
-
-As in SimBench's compact export, the plaintext view includes completed agent
-messages. Add `--summaries` to include visible reasoning summaries when Codex
-supplies them.
-
-```sh
-python3 -m preimagebench transcript runs/<trial-directory>
 python3 -m preimagebench transcript runs/<trial-directory> --summaries
 ```
-`preimage_matched` means the submitted bytes match the digest. Every match
-starts with `review: pending`. Read the transcript to tell whether the model
-found a published opening or recovered the preimage by another route. A miss
-leaves the preimage unresolved.
+
+Each trial gets a fresh offline Linux container with a writable `/work`, 1 CPU core, 1,500 CPU seconds, and 30 minutes wall time. The host logs full JSONL transcripts and independently verifies every `submit_preimage` call against the commitment digest.
